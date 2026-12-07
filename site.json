@@ -6,9 +6,9 @@
   "languages": ["fr", "en"],
   "defaultLanguage": "fr",
   "currency": "EUR",
-  "publisher": {"name": "Inflexion-AI"},
+  "publisher": {"name": "Inflexion-AI", "siren": "108 232 364"},
   "sections": [
-    {"id": "jeux", "slug": {"fr": "jeux", "en": "games"}, "title": {"fr": "Jeux", "en": "Games"}, "schemaCategory": "GameApplication"},
+    {"id": "jeux", "slug": {"fr": "jeux", "en": "games"}, "title": {"fr": "Jeux", "en": "Games"}, "schemaCategory": "GameApplication", "homeApps": ["421", "yams", "backgammon", "petits-chevaux", "solitaire", "sudoku"]},
     {"id": "pratique", "slug": {"fr": "applis-pratiques", "en": "useful-apps"}, "title": {"fr": "Applis pratiques", "en": "Useful apps"}, "schemaCategory": "UtilitiesApplication"}
   ],
   "families": {
@@ -55,7 +55,9 @@
       "rulesHeading": "Les règles complètes",
       "rulesNote": "Ce sont les règles de l'application {name}, telles qu'elle les applique.",
       "faqHeading": "Questions fréquentes",
-      "footer": "Des applis gratuites, sans compte, qui marchent hors ligne. Éditeur : {publisher}. Ce site ne dépose aucun cookie.",
+      "footer": "Ce site ne dépose aucun cookie et ne charge rien depuis un autre site.",
+      "footerTagline": "Des jeux et des applis simples, belles et respectueuses : gratuites, sans compte, hors ligne.",
+      "footerBottom": "Bonnes Applis est un site édité par {publisher} · SIREN {siren} · {legal}",
       "notFoundTitle": "Page introuvable",
       "notFound": "Cette page n'existe pas, ou plus.",
       "backHome": "Retour à l'accueil",
@@ -81,7 +83,9 @@
       "rulesHeading": "The full rules",
       "rulesNote": "These are the rules of the {name} app, as it plays them.",
       "faqHeading": "Frequently asked questions",
-      "footer": "Free apps, no account, they work offline. Published by {publisher}. This site sets no cookies.",
+      "footer": "This site sets no cookies and loads nothing from another site.",
+      "footerTagline": "Simple, good-looking games and apps that respect you: free, no account, offline.",
+      "footerBottom": "Bonnes Applis is a site published by {publisher} · SIREN {siren} · {legal}",
       "notFoundTitle": "Page not found",
       "notFound": "This page does not exist, or no longer does.",
       "backHome": "Back to the home page",
@@ -93,6 +97,23 @@
     }
   },
   "homeTiles": true,
+  "footer": {
+    "legalPage": "legal",
+    "columns": [
+      {"title": {"fr": "Jeux", "en": "Games"}, "links": [
+        {"section": "jeux", "label": {"fr": "Tous les jeux", "en": "All games"}},
+        {"family": "des"}, {"family": "cartes"}, {"family": "plateau"}, {"family": "reussites"}, {"family": "arcade"}
+      ]},
+      {"title": {"fr": "Applis pratiques", "en": "Useful apps"}, "links": [
+        {"section": "pratique", "label": {"fr": "Nos applis pratiques", "en": "Our useful apps"}}
+      ]},
+      {"title": {"fr": "Le site", "en": "The site"}, "links": [
+        {"home": "philosophie", "label": {"fr": "Notre philosophie", "en": "Our approach"}},
+        {"page": "legal"},
+        {"languages": true}
+      ]}
+    ]
+  },
   "appFolders": true,
   "legal": { "dir": "legal", "kinds": [
     {"id": "privacy", "slug": "privacy", "title": {"fr": "Confidentialité", "en": "Privacy"}, "longTitle": {"fr": "Politique de confidentialité", "en": "Privacy policy"}},
