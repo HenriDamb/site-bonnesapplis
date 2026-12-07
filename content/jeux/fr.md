@@ -2,6 +2,7 @@
 title: Jeux de dés, de plateau et casse-têtes gratuits sur téléphone | Bonnes Applis
 description: Les règles complètes et les applis gratuites du 421, du Yams, du backgammon, des petits chevaux, des dames, du solitaire, du sudoku, du démineur et d'autres classiques, sans compte et hors ligne.
 h1: Nos jeux
+homeTitle: Les jeux
 summary: Les grands classiques, avec leurs vraies règles.
 cta: Découvrir les jeux
 more: Tous les jeux

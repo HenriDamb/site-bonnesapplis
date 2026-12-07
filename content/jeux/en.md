@@ -2,6 +2,7 @@
 title: Free dice, board and puzzle games for your phone | Bonnes Applis
 description: Full rules and free apps for 421, Yams, backgammon, petits chevaux, draughts, solitaire, sudoku, minesweeper and other classics, with no account and offline play.
 h1: Our games
+homeTitle: The games
 summary: The great classics, with their real rules.
 cta: Discover the games
 more: All games

@@ -1,10 +1,11 @@
 ---
 title: Bonnes Applis: free games and apps, no account, offline
 description: Classic games and simple apps, free, with no account and offline play, few ads and never during a game. Full rules for 421, Yams, backgammon, solitaire, sudoku and other classics.
-h1: Bonnes Applis
-lead: Simple, good-looking games and apps that respect you.
+eyebrow: Free · No account · Offline
+h1: Simple, good-looking apps that respect you.
+lead: Le 421 from the bar counter, Le Yam’s from the holidays, the great classics: games you know, made with care. And soon tools for everyday life.
+markers: No ads during play | Your data stays on your phone | No account to create
 ---
-The games you already know, and soon tools for everyday life. Free and with no account, they work offline. We make them the way we would like to find them.
 
 ## How we make them {#philosophie}
 
