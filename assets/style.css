@@ -1,0 +1,100 @@
+/* Bonnes Applis: one hand-written stylesheet, light and dark, system fonts, phone first. */
+:root {
+  --bg: #fbf8f3;
+  --surface: #ffffff;
+  --text: #1f1d1a;
+  --muted: #5a554d;
+  --line: #e4ddd2;
+  --accent: #b4441f;
+  --accent-text: #ffffff;
+  --link: #9a3412;
+  --soft: #f3ece2;
+  --radius: 14px;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161412;
+    --surface: #211e1b;
+    --text: #f1ece4;
+    --muted: #b9b1a5;
+    --line: #3a352f;
+    --accent: #f08a5d;
+    --accent-text: #1a1412;
+    --link: #f5a47f;
+    --soft: #2a2622;
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.1rem; }
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3, h4 { line-height: 1.25; }
+h1 { font-size: 2rem; margin: 1.2rem 0 0.8rem; }
+h2 { font-size: 1.45rem; margin: 2.2rem 0 0.7rem; }
+h3 { font-size: 1.15rem; margin: 1.6rem 0 0.5rem; }
+h4 { font-size: 1rem; margin: 1.2rem 0 0.4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+li { margin: 0.25rem 0; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 1.8rem 0; }
+code { background: var(--soft); padding: 0.1em 0.35em; border-radius: 4px; }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--surface); padding: 0.5rem 0.8rem; z-index: 10; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+header.site { border-bottom: 1px solid var(--line); background: var(--surface); }
+header.site .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 1rem; padding-top: 0.7rem; padding-bottom: 0.7rem; }
+.brand { font-weight: 800; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+header.site nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; }
+header.site nav a { text-decoration: none; font-weight: 600; padding: 0.3rem 0; }
+header.site nav a:hover { text-decoration: underline; }
+
+.crumbs { font-size: 0.9rem; color: var(--muted); margin-top: 1rem; }
+.promise ul { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
+.promise li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.6rem 0.9rem; margin: 0; }
+.section h2 a { color: var(--text); text-decoration: none; }
+.section h2 a:hover { text-decoration: underline; }
+.soon { color: var(--muted); font-style: italic; }
+
+.cards { display: grid; gap: 1rem; }
+@media (min-width: 40rem) { .cards { grid-template-columns: 1fr 1fr; } }
+.card, .app {
+  display: flex; gap: 1rem; align-items: flex-start;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem;
+}
+.card h3 { margin: 0 0 0.3rem; font-size: 1.15rem; }
+.card h3 a { color: var(--text); text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.card p { margin: 0 0 0.5rem; }
+.card .more { font-size: 0.95rem; }
+.icon { flex: none; border-radius: 22%; width: 4.5rem; height: 4.5rem; }
+.app { margin: 1.5rem 0; background: var(--soft); }
+.app .app-name { font-weight: 700; margin-bottom: 0.2rem; }
+.app p { margin: 0 0 0.5rem; }
+
+.stores { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.6rem 0 0; }
+a.store {
+  display: inline-block; padding: 0.5rem 0.85rem; border-radius: 999px;
+  background: var(--accent); color: var(--accent-text); font-weight: 700; font-size: 0.92rem; text-decoration: none;
+}
+a.store:hover { filter: brightness(1.08); }
+.stores.soon { font-size: 0.95rem; }
+
+.table { overflow-x: auto; margin: 0 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; background: var(--surface); }
+th, td { border: 1px solid var(--line); padding: 0.35rem 0.6rem; text-align: left; }
+th { background: var(--soft); }
+.rules .note { color: var(--muted); font-size: 0.95rem; }
+.faq h3 { margin-top: 1.4rem; }
+
+footer.site { margin-top: 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
+footer.site .wrap { padding-top: 1rem; padding-bottom: 2rem; }
+footer.site p { margin: 0.4rem 0; }

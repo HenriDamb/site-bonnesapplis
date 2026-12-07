@@ -1,0 +1,73 @@
+{
+  "_doc": "Built by ~/projects/app-all-share/tools/site/build.mjs; see its README.md. One line per app in \"apps\".",
+  "name": "Bonnes Applis",
+  "baseUrl": "https://bonnesapplis.fr",
+  "cname": "bonnesapplis.fr",
+  "languages": ["fr", "en"],
+  "defaultLanguage": "fr",
+  "currency": "EUR",
+  "publisher": { "name": "Inflexion-AI" },
+  "sections": [
+    { "id": "jeux", "slug": { "fr": "jeux", "en": "games" }, "title": { "fr": "Jeux", "en": "Games" }, "schemaCategory": "GameApplication" },
+    { "id": "pratique", "slug": { "fr": "applis-pratiques", "en": "useful-apps" }, "title": { "fr": "Applis pratiques", "en": "Useful apps" }, "schemaCategory": "UtilitiesApplication" }
+  ],
+  "families": {
+    "des": { "fr": "Jeux de dés", "en": "Dice games" },
+    "cartes": { "fr": "Jeux de cartes", "en": "Card games" },
+    "plateau": { "fr": "Jeux de plateau", "en": "Board games" },
+    "reussites": { "fr": "Réussites et casse-têtes", "en": "Solitaire and puzzles" },
+    "pratique": { "fr": "Applis pratiques", "en": "Useful apps" }
+  },
+  "pages": [
+    { "id": "legal", "slug": { "fr": "mentions-legales", "en": "legal-notice" }, "title": { "fr": "Mentions légales", "en": "Legal notice" } }
+  ],
+  "apps": [
+    { "id": "421", "repo": "~/projects/app-421", "ref": "main", "store": "Le 421", "section": "jeux", "family": "des", "slug": { "fr": "regles-du-421", "en": "421-dice-game-rules" }, "rules": { "fr": "assets/regles-421.md", "en": "assets/rules-421-en.md" }, "icon": "assets/app-icon-512.png" },
+    { "id": "yams", "repo": "~/projects/app-yams", "store": "Le Yam's", "section": "jeux", "family": "des", "slug": { "fr": "regles-du-yams", "en": "yams-dice-game-rules" } },
+    { "id": "mahjong", "repo": "~/projects/app-mahjong", "store": "Le Mahjong", "section": "jeux", "family": "reussites", "slug": { "fr": "mahjong-solitaire", "en": "mahjong-solitaire-rules" }, "rulesOmit": { "fr": ["le bouton ci-dessous"], "en": ["the button below"] } }
+  ],
+  "strings": {
+    "fr": {
+      "languageName": "Français",
+      "navLabel": "Menu principal",
+      "breadcrumb": "Fil d'Ariane",
+      "skip": "Aller au contenu",
+      "home": "Accueil",
+      "appStore": "Télécharger sur l'App Store",
+      "googlePlay": "Disponible sur Google Play",
+      "notYet": "Bientôt sur les stores.",
+      "soon": "Bientôt.",
+      "iconAlt": "Icône de l'application {name}",
+      "cardLink": "Règles et astuces",
+      "playOnPhone": "Jouer sur votre téléphone : {name}",
+      "rulesHeading": "Les règles complètes",
+      "rulesNote": "Ce sont les règles de l'application {name}, telles qu'elle les applique.",
+      "faqHeading": "Questions fréquentes",
+      "footer": "Des applis gratuites, sans compte, qui marchent hors ligne. Éditeur : {publisher}. Ce site ne dépose aucun cookie.",
+      "notFoundTitle": "Page introuvable",
+      "notFound": "Cette page n'existe pas, ou plus.",
+      "backHome": "Retour à l'accueil"
+    },
+    "en": {
+      "languageName": "English",
+      "navLabel": "Main menu",
+      "breadcrumb": "Breadcrumb",
+      "skip": "Skip to content",
+      "home": "Home",
+      "appStore": "Download on the App Store",
+      "googlePlay": "Get it on Google Play",
+      "notYet": "Coming soon to the stores.",
+      "soon": "Coming soon.",
+      "iconAlt": "{name} app icon",
+      "cardLink": "Rules and tips",
+      "playOnPhone": "Play on your phone: {name}",
+      "rulesHeading": "The full rules",
+      "rulesNote": "These are the rules of the {name} app, as it plays them.",
+      "faqHeading": "Frequently asked questions",
+      "footer": "Free apps, no account, they work offline. Published by {publisher}. This site sets no cookies.",
+      "notFoundTitle": "Page not found",
+      "notFound": "This page does not exist, or no longer does.",
+      "backHome": "Back to the home page"
+    }
+  }
+}

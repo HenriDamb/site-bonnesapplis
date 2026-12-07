@@ -1,0 +1,12 @@
+.DS_Store
+
+# Secrets never enter git (Henri, 2026-12-02)
+.env
+.env.*
+!.env.example
+key.properties
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem

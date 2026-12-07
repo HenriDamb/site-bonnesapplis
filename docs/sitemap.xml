@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://bonnesapplis.fr/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/"/></url>
+<url><loc>https://bonnesapplis.fr/en/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/"/></url>
+<url><loc>https://bonnesapplis.fr/jeux/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/jeux/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/games/"/></url>
+<url><loc>https://bonnesapplis.fr/en/games/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/jeux/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/games/"/></url>
+<url><loc>https://bonnesapplis.fr/applis-pratiques/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/applis-pratiques/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/useful-apps/"/></url>
+<url><loc>https://bonnesapplis.fr/en/useful-apps/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/applis-pratiques/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/useful-apps/"/></url>
+<url><loc>https://bonnesapplis.fr/regles-du-421/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/regles-du-421/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/421-dice-game-rules/"/></url>
+<url><loc>https://bonnesapplis.fr/en/421-dice-game-rules/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/regles-du-421/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/421-dice-game-rules/"/></url>
+<url><loc>https://bonnesapplis.fr/regles-du-yams/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/regles-du-yams/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/yams-dice-game-rules/"/></url>
+<url><loc>https://bonnesapplis.fr/en/yams-dice-game-rules/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/regles-du-yams/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/yams-dice-game-rules/"/></url>
+<url><loc>https://bonnesapplis.fr/mahjong-solitaire/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/mahjong-solitaire/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/mahjong-solitaire-rules/"/></url>
+<url><loc>https://bonnesapplis.fr/en/mahjong-solitaire-rules/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/mahjong-solitaire/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/mahjong-solitaire-rules/"/></url>
+<url><loc>https://bonnesapplis.fr/mentions-legales/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/mentions-legales/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/legal-notice/"/></url>
+<url><loc>https://bonnesapplis.fr/en/legal-notice/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/mentions-legales/"/><xhtml:link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/legal-notice/"/></url>
+</urlset>
