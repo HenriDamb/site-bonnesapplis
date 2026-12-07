@@ -11,7 +11,7 @@
   "colorScheme": "light",
   "nav": [{"section": "jeux"}, {"section": "pratique"}, {"home": "philosophie", "label": {"fr": "Notre façon de faire", "en": "How we make them"}}, {"languages": "others", "short": true}],
   "homeScreens": [{"app": "yams"}, {"app": "421", "main": true}, {"app": "mosaique"}],
-  "publisher": {"name": "Inflexion-AI", "siren": "108 232 364"},
+  "publisher": {"name": "Inflexion-AI", "siren": "108 232 364", "url": "https://www.inflexion-ai.com/"},
   "sections": [
     {"id": "jeux", "slug": {"fr": "jeux", "en": "games"}, "title": {"fr": "Jeux", "en": "Games"}, "schemaCategory": "GameApplication", "homeApps": ["421", "yams", "backgammon", "petits-chevaux", "dames", "awale", "solitaire", "mahjong", "sudoku", "mosaique"]},
     {"id": "pratique", "slug": {"fr": "applis-pratiques", "en": "useful-apps"}, "title": {"fr": "Applis pratiques", "en": "Useful apps"}, "schemaCategory": "UtilitiesApplication"}
