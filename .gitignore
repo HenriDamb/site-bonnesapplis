@@ -10,3 +10,8 @@ key.properties
 *.p8
 *.p12
 *.pem
+
+# Art candidates stay out of git
+tool/art/candidates/
+tool/art/logo-source.jpg
+tool/art/logo.jpg

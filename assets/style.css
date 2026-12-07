@@ -244,3 +244,4 @@ footer.site .footer-heading { font-weight: 700; color: var(--text); margin-botto
 .footer-bottom { border-top: 1px solid var(--line); padding-top: 1.25rem; font-size: 0.8125rem; line-height: 1.6; color: var(--faint); }
 .footer-bottom p { display: inline; }
 .footer-bottom p + p::before { content: " · "; }
+.brand-logo { width: 2.5rem; height: 2.5rem; flex: none; display: block; }

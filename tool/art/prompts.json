@@ -1,0 +1,13 @@
+{
+  "_doc": "Art jobs for the site, run with ~/projects/app-all-share/tools/art/generate.mjs tool/art. logo-source.jpg: Henri's ChatGPT logo (2026-12-07), which held third-party game designs.",
+  "style": "",
+  "palettes": { "site": "" },
+  "subjects": {
+    "logo": {
+      "aspectRatio": "1:1",
+      "edit": true,
+      "reference": "logo-source.jpg",
+      "prompt": "Edit this app-icon picture. Keep exactly the same rounded-square frame, green felt background, lighting, camera angle and realistic wooden/plastic toy style, and keep the wooden chess knight, the red wooden pawn and the cream die exactly as they are. Remove the yellow cartoon astronaut figure on the left and replace it with a classic white domino tile with black pips standing upright, slightly turned, in the same place and at a similar size. Remove the pixel-art grass cube with the game controller on it and replace it with a flat stack of two or three classic playing cards (an ace of hearts on top) and one round black-and-white checkers piece resting beside them, in the same place. No video-game characters, no logos, no text, no letters, no controller. Same high quality, photorealistic toy render."
+    }
+  }
+}
