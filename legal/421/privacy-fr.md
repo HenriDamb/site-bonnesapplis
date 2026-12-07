@@ -1,6 +1,6 @@
 ---
 title: Jeu de Dés 421 — Politique de confidentialité
-updated: Dernière mise à jour : 23 novembre 2026
+updated: Dernière mise à jour : 7 décembre 2026
 ---
 
 ## Votre vie privée, expliquée simplement
@@ -11,17 +11,17 @@ updated: Dernière mise à jour : 23 novembre 2026
 
 ## Introduction
 
-Le Jeu de Dés 421 (« l'Application », « le Jeu ») est développé et exploité par Inflexion AI (SASU), 47 rue Vivienne, 75002 Paris, France. Cette politique de confidentialité explique comment l'Application traite vos informations sur le web, Android et iOS.
+Le Jeu de Dés 421 (« l'Application », « le Jeu ») est développé et exploité par Inflexion AI (SASU), 47 rue Vivienne, 75002 Paris, France. Cette politique de confidentialité explique comment l'Application traite vos informations sur Android et iOS.
 
-En résumé : le jeu fonctionne entièrement sur votre appareil et Inflexion AI ne collecte rien. Les applications gratuites Android et iOS sont financées par de la publicité fournie par Google AdMob, qui traite certaines données de l'appareil pour afficher les annonces, comme décrit ci-dessous. La version web n'affiche aucune publicité.
+En résumé : le jeu fonctionne entièrement sur votre appareil et Inflexion AI ne collecte rien. Les applications gratuites Android et iOS sont financées par de la publicité fournie par Google AdMob, qui traite certaines données de l'appareil pour afficher les annonces, comme décrit ci-dessous.
 
 ## Informations stockées localement
 
 L'Application stocke uniquement les éléments suivants sur votre appareil :
 
-- **Les noms des joueurs et les réglages du jeu** — saisis par vous pour jouer. Ils sont stockés localement (dans le stockage de l'application sur mobile, dans le stockage local du navigateur sur le web) et ne sont jamais envoyés à un serveur.
+- **Les noms des joueurs et les réglages du jeu** — saisis par vous pour jouer. Ils sont stockés localement dans le stockage de l'application sur votre appareil et ne sont jamais envoyés à un serveur.
 
-Vous pouvez supprimer ces données à tout moment en désinstallant l'application ou, sur le web, en effaçant les données de ce site dans votre navigateur.
+Vous pouvez supprimer ces données à tout moment en désinstallant l'application.
 
 ## Ce qu'Inflexion AI ne collecte pas
 
@@ -35,7 +35,7 @@ Inflexion AI ne collecte, ne reçoit ni ne stocke :
 
 ## Publicité (applications Android et iOS)
 
-Les applications Android et iOS affichent une publicité plein écran après certaines parties, jamais pendant une partie. Les annonces sont fournies par Google AdMob, proposé par Google Ireland Limited pour les utilisateurs de l'Espace économique européen, du Royaume-Uni et de la Suisse, et par Google LLC ailleurs. La version web n'affiche aucune publicité.
+Les applications Android et iOS affichent une publicité plein écran après certaines parties, jamais pendant une partie. Les annonces sont fournies par Google AdMob, proposé par Google Ireland Limited pour les utilisateurs de l'Espace économique européen, du Royaume-Uni et de la Suisse, et par Google LLC ailleurs.
 
 Pour afficher les annonces, les mesurer et lutter contre la fraude, le logiciel publicitaire de Google intégré à l'application peut collecter et traiter :
 

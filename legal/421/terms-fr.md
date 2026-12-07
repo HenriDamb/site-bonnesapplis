@@ -1,11 +1,11 @@
 ---
 title: Jeu de Dés 421 — Conditions d'utilisation
-updated: Dernière mise à jour : 15 novembre 2026
+updated: Dernière mise à jour : 7 décembre 2026
 ---
 
 ## À propos de ces conditions
 
-Les présentes conditions d'utilisation régissent votre utilisation du Jeu de Dés 421 (« l'Application ») sur Android, iOS et le web. L'Application est éditée par Inflexion AI (SASU), 47 rue Vivienne, 75002 Paris, France (« nous »).
+Les présentes conditions d'utilisation régissent votre utilisation du Jeu de Dés 421 (« l'Application ») sur Android et iOS. L'Application est éditée par Inflexion AI (SASU), 47 rue Vivienne, 75002 Paris, France (« nous »).
 
 En téléchargeant ou en utilisant l'Application, vous acceptez ces conditions. Si vous ne les acceptez pas, merci de ne pas utiliser l'Application.
 
@@ -30,7 +30,7 @@ Le 421 est un jeu de dés traditionnel joué pour le plaisir. L'Application ne f
 
 ## Publicité
 
-Les applications Android et iOS sont financées par des publicités plein écran de Google AdMob, affichées après certaines parties. Ces annonces proviennent d'annonceurs tiers : nous les limitons à des contenus adaptés aux adolescents et excluons certaines catégories sensibles, mais nous n'en contrôlons pas le contenu et ne sommes pas responsables des produits, services ou sites des annonceurs. La version web n'affiche aucune publicité.
+Les applications Android et iOS sont financées par des publicités plein écran de Google AdMob, affichées après certaines parties. Ces annonces proviennent d'annonceurs tiers : nous les limitons à des contenus adaptés aux adolescents et excluons certaines catégories sensibles, mais nous n'en contrôlons pas le contenu et ne sommes pas responsables des produits, services ou sites des annonceurs.
 
 Le traitement des données liées à la publicité est expliqué dans notre [politique de confidentialité](/421/privacy/).
 

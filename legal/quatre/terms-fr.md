@@ -1,6 +1,6 @@
 ---
 title: Quatre en ligne — Conditions d'utilisation
-updated: Dernière mise à jour : 4 décembre 2026
+updated: Dernière mise à jour : 7 décembre 2026
 ---
 
 ## À propos de ces conditions
@@ -33,7 +33,7 @@ Deux joueurs peuvent s'affronter sur le même appareil, et l'Application indique
 
 ## Confidentialité
 
-L'Application n'affiche aucune publicité et n'envoie aucune donnée. La manière dont elle traite vos informations est expliquée dans notre [politique de confidentialité](/quatre/privacy/).
+À partir de la version 1.1, l'Application affiche des publicités interstitielles via Google AdMob ; l'Application elle-même n'envoie aucune donnée. Le traitement des données liées à la publicité est expliqué dans notre [politique de confidentialité](/quatre/privacy/).
 
 ## Propriété intellectuelle
 

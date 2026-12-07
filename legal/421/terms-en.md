@@ -1,11 +1,11 @@
 ---
 title: 421 Dice Game — Terms of Use
-updated: Last updated: November 15, 2026
+updated: Last updated: December 7, 2026
 ---
 
 ## About These Terms
 
-These Terms of Use govern your use of 421 Dice Game ("the App") on Android, iOS and the web. The App is published by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France ("we", "us").
+These Terms of Use govern your use of 421 Dice Game ("the App") on Android and iOS. The App is published by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France ("we", "us").
 
 By downloading or using the App, you agree to these Terms. If you do not agree, please do not use the App.
 
@@ -30,7 +30,7 @@ You agree not to:
 
 ## Advertising
 
-The Android and iOS apps are funded by full-screen ads from Google AdMob, shown after some games. The ads come from third-party advertisers: we restrict them to content suitable for teens and exclude certain sensitive categories, but we do not control their content and are not responsible for advertisers' products, services or websites. The web version shows no ads.
+The Android and iOS apps are funded by full-screen ads from Google AdMob, shown after some games. The ads come from third-party advertisers: we restrict them to content suitable for teens and exclude certain sensitive categories, but we do not control their content and are not responsible for advertisers' products, services or websites.
 
 How ad-related data is handled is explained in our [Privacy Policy](/421/privacy/).
 

@@ -1,6 +1,6 @@
 ---
 title: 421 Dice Game — Privacy Policy
-updated: Last updated: November 23, 2026
+updated: Last updated: December 7, 2026
 ---
 
 ## Your privacy, simply explained
@@ -11,17 +11,17 @@ updated: Last updated: November 23, 2026
 
 ## Introduction
 
-421 Dice Game ("the App", "the Game") is developed and operated by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France. This Privacy Policy explains how the App handles your information on the web, Android and iOS.
+421 Dice Game ("the App", "the Game") is developed and operated by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France. This Privacy Policy explains how the App handles your information on Android and iOS.
 
-The short version: the game itself runs entirely on your device and Inflexion AI collects nothing. The free Android and iOS apps are funded by advertising provided by Google AdMob, which processes some device data to show ads, as described below. The web version shows no ads.
+The short version: the game itself runs entirely on your device and Inflexion AI collects nothing. The free Android and iOS apps are funded by advertising provided by Google AdMob, which processes some device data to show ads, as described below.
 
 ## Information Stored Locally
 
 The App stores only the following on your device:
 
-- **Player names and game settings** — entered by you to play. They are stored locally (in the app's storage on mobile, in browser local storage on the web) and are never sent to any server.
+- **Player names and game settings** — entered by you to play. They are stored locally in the app's storage on your device and are never sent to any server.
 
-You can delete this data at any time by uninstalling the app or, on the web, by clearing this site's data in your browser.
+You can delete this data at any time by uninstalling the app.
 
 ## What Inflexion AI Doesn't Collect
 
@@ -35,7 +35,7 @@ Inflexion AI does not collect, receive or store:
 
 ## Advertising (Android and iOS apps)
 
-The Android and iOS apps display a full-screen ad after some games, never during a game. Ads are served by Google AdMob, provided by Google Ireland Limited for users in the European Economic Area, the UK and Switzerland, and by Google LLC elsewhere. The web version shows no ads.
+The Android and iOS apps display a full-screen ad after some games, never during a game. Ads are served by Google AdMob, provided by Google Ireland Limited for users in the European Economic Area, the UK and Switzerland, and by Google LLC elsewhere.
 
 To show ads, measure them and prevent fraud, Google's advertising software in the app may collect and process:
 

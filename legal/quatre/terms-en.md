@@ -1,6 +1,6 @@
 ---
 title: Quatre en ligne — Terms of Use
-updated: Last updated: December 4, 2026
+updated: Last updated: December 7, 2026
 ---
 
 ## About These Terms
@@ -33,7 +33,7 @@ Two players may play against each other on the same device, and the App shows wh
 
 ## Privacy
 
-The App shows no ads and sends no data. How it handles your information is explained in our [Privacy Policy](/quatre/privacy/).
+From version 1.1, the App shows interstitial ads through Google AdMob; the App itself sends no data. How ad-related data is handled is explained in our [Privacy Policy](/quatre/privacy/).
 
 ## Intellectual Property
 
