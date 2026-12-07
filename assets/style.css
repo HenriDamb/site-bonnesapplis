@@ -1,5 +1,5 @@
 /* Bonnes Applis: one hand-written stylesheet, phone first, system fonts, nothing loaded from another site.
-   Direction « D · Épuré + écrans de B » (Henri, 2026-12-07): white, sober greys, one blue accent, black pills,
+   Direction « D · Épuré + écrans de B »: white, sober greys, one blue accent, black pills,
    so the apps' own screens and icons carry the colour. */
 :root {
   --bg: #ffffff;
