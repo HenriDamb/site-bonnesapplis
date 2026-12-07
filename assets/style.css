@@ -61,7 +61,7 @@ header.site .wrap { display: flex; flex-wrap: wrap; align-items: center; justify
 .brand { display: inline-flex; align-items: center; gap: 0.625rem; min-height: 2.75rem; color: var(--text); font-weight: 800; font-size: 1.25rem; letter-spacing: -0.02em; text-decoration: none; }
 .brand:hover { color: var(--text); }
 .brand-mark { width: 1.875rem; height: 1.875rem; border-radius: 0.5625rem; background: var(--ink); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 0.9375rem; }
-header.site nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; width: 100%; font-size: 0.875rem; font-weight: 500; }
+header.site nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 0.75rem; width: 100%; font-size: clamp(0.8125rem, 3.6vw, 0.875rem); font-weight: 500; }
 @media (min-width: 40rem) { header.site nav { width: auto; font-size: 0.9375rem; gap: 0 1.75rem; } }
 header.site nav a, header.site nav span { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--nav); text-decoration: none; }
 header.site nav a:hover { color: var(--accent); }
