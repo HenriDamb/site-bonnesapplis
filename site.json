@@ -1,6 +1,7 @@
 {
   "_doc": "Built by ~/projects/app-all-share/tools/site/build.mjs; see its README.md. One line per app in \"apps\".",
   "name": "Bonnes Applis",
+  "indexNowKey": "32c10c79eae34ca9a36ba678d97b9d00",
   "baseUrl": "https://bonnesapplis.fr",
   "cname": "bonnesapplis.fr",
   "languages": ["fr", "en"],
