@@ -29,7 +29,7 @@ Pixel Mystère est un jeu de logique auquel on joue pour s'amuser : on retrouve 
 
 ## Confidentialité
 
-L'Application ne contient pas de publicité et n'envoie aucune donnée. Le traitement des informations conservées sur votre appareil est expliqué dans notre [politique de confidentialité](/nonogramme/privacy/).
+L'Application ne contient pas de publicité et n'envoie aucune donnée. Le traitement des informations conservées sur votre appareil est expliqué dans notre [politique de confidentialité](/pixelmystere/privacy/).
 
 ## Propriété intellectuelle
 

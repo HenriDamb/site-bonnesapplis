@@ -29,7 +29,7 @@ Pixel Mystery is a logic puzzle played for fun: you uncover a hidden picture fro
 
 ## Privacy
 
-The App contains no ads and sends no data. How the information stored on your device is handled is explained in our [Privacy Policy](/nonogramme/privacy/).
+The App contains no ads and sends no data. How the information stored on your device is handled is explained in our [Privacy Policy](/pixelmystere/privacy/).
 
 ## Intellectual Property
 
