@@ -1,11 +1,11 @@
 ---
-title: Pixel Mystery — Terms of Use
+title: Pixel Mystère — Terms of Use
 updated: Last updated: December 7, 2026
 ---
 
 ## About These Terms
 
-These Terms of Use govern your use of Pixel Mystery ("the App") on Android and iOS. The App is published by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France ("we", "us").
+These Terms of Use govern your use of Pixel Mystère ("the App") on Android and iOS. The App is published by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France ("we", "us").
 
 By downloading or using the App, you agree to these Terms. If you do not agree, please do not use the App.
 
@@ -25,7 +25,7 @@ You agree not to:
 
 ## Entertainment Only
 
-Pixel Mystery is a logic puzzle played for fun: you uncover a hidden picture from the numbers given beside the grid. The App involves no real money, no betting and no prizes of any kind.
+Pixel Mystère is a logic puzzle played for fun: you uncover a hidden picture from the numbers given beside the grid. The App involves no real money, no betting and no prizes of any kind.
 
 ## Privacy
 

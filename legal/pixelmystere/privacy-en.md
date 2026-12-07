@@ -1,5 +1,5 @@
 ---
-title: Pixel Mystery — Privacy Policy
+title: Pixel Mystère — Privacy Policy
 updated: Last updated: 7 December 2026
 ---
 
@@ -11,7 +11,7 @@ updated: Last updated: 7 December 2026
 
 ## Introduction
 
-Pixel Mystery ("the App", "the Game") is developed and operated by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France. This Privacy Policy explains how the App handles your information on Android and iOS.
+Pixel Mystère ("the App", "the Game") is developed and operated by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France. This Privacy Policy explains how the App handles your information on Android and iOS.
 
 The short version: the game runs entirely on your device, works offline, shows no ads and contains no analytics. Neither Inflexion AI nor anyone else receives any data from the App.
 
@@ -33,7 +33,7 @@ Under the GDPR you have the right to access, correct and erase your personal dat
 
 ## Children's Privacy
 
-Pixel Mystery is a pixel-picture logic puzzle for a general audience. It collects no information from anyone, children included.
+Pixel Mystère is a pixel-picture logic puzzle for a general audience. It collects no information from anyone, children included.
 
 ## Changes to This Policy
 
