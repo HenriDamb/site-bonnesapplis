@@ -1,6 +1,6 @@
 ---
 title: Applis pratiques gratuites, sans compte | Bonnes Applis
-description: Des applis pratiques gratuites, sans compte et hors ligne, pour les petites choses du quotidien, qui gardent vos données sur votre téléphone. Bientôt sur Bonnes Applis.
+description: Des applis pratiques gratuites, sans compte et hors ligne, pour les petites choses du quotidien, qui gardent vos données sur votre téléphone. Bientôt ici.
 h1: Applis pratiques
 homeTitle: Des applis pratiques, dans le même esprit
 homeText: Des outils simples pour le quotidien. Vos données restent sur votre téléphone, sans compte ni abonnement.

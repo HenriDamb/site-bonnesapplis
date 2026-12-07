@@ -1,5 +1,5 @@
 ---
-title: Yams dice game rules: points, bonus, full house and straights | Bonnes Applis
+title: Yams dice game rules: scoring and bonus | Bonnes Applis
 description: The full rules of Yams (Yam's), the five-dice game: the score sheet, the 35-point bonus at 63, full house, straights, and the Yams worth 50 points. Tips and FAQ.
 h1: Yams dice game rules
 tagline: Yams with its score sheet, a daily challenge, bots and games with friends.

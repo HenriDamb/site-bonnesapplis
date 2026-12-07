@@ -1,8 +1,9 @@
 ---
-title: Règles du 421 : charge, décharge, nénette et jetons | Bonnes Applis
-description: Les règles complètes du 421, le jeu de dés du comptoir : table des combinaisons, charge et décharge, nénette, main chaude, fiche du couillon. Astuces et questions fréquentes.
+title: Règles du 421 : charge, décharge, nénette | Bonnes Applis
+description: Les règles du 421, le jeu de dés du comptoir : combinaisons, charge et décharge, nénette, main chaude, fiche du couillon. Astuces et FAQ.
 h1: Règles du 421
 tagline: Le jeu de dés du comptoir, avec les vraies règles, face à 1 à 4 adversaires.
+appDescription: Le 421, appli gratuite pour iPhone et Android : le jeu de dés du comptoir avec ses vraies règles, face à 1 à 4 adversaires, sans compte.
 ---
 Le **421** (on dit « quatre-deux-un » ou « quatre cent vingt et un ») est le jeu de dés des cafés et des bistrots français. On le joue avec **trois dés** et une poignée de **jetons**, qu'on appelle aussi des **fiches**, souvent au comptoir, à l'apéro ou en famille. Le principe tient en une phrase : **le perdant est celui qui finit avec tous les jetons**.
 

@@ -1,6 +1,6 @@
 ---
 title: Legal notice | Bonnes Applis
-description: Publisher, contact and host of the Bonnes Applis site. The site sets no cookies and collects no data.
+description: Legal notice of the Bonnes Applis site: its publisher, how to contact us and its host. The site sets no cookies and collects no data.
 h1: Legal notice
 ---
 ## Publisher

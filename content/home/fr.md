@@ -1,6 +1,6 @@
 ---
 title: Bonnes Applis : jeux et applis gratuits, sans compte, hors ligne
-description: Des jeux classiques et des applis simples, gratuits, sans compte et hors ligne, avec peu de publicité et jamais pendant le jeu. Règles complètes du 421, du Yams, du backgammon, du solitaire, du sudoku et d'autres classiques.
+description: Des jeux classiques et des applis simples, gratuits, sans compte et hors ligne, jamais de pub pendant le jeu. Règles du 421, du Yams, du backgammon et plus.
 eyebrow: Gratuites · Sans compte · Hors ligne
 h1: Des applis simples, belles et respectueuses.
 lead: Le 421 du comptoir, le Yam’s des vacances, les grands classiques : des jeux que vous connaissez, faits avec soin. Et bientôt des outils pour le quotidien.

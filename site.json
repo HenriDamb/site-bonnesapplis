@@ -20,7 +20,7 @@
     "cartes": {"fr": "Jeux de cartes", "en": "Card games"},
     "plateau": {"fr": "Jeux de plateau", "en": "Board games"},
     "reussites": {"fr": "Réussites et casse-têtes", "en": "Solitaire and puzzles"},
-    "arcade": {"fr": "Arcade", "en": "Arcade"},
+    "arcade": {"fr": "Arcade", "en": "Arcade", "related": {"fr": "Autres jeux d'arcade", "en": "More arcade games"}},
     "pratique": {"fr": "Applis pratiques", "en": "Useful apps"}
   },
   "pages": [
@@ -72,7 +72,13 @@
       "appH1": "{name} : les règles du jeu",
       "rulesLink": "Les règles du jeu",
       "footerAppLegal": "{name} : {links}",
-      "otherVersion": "Version française"
+      "otherVersion": "Version française",
+      "appPageLink": "Tout sur l'appli {name}",
+      "related": "Autres {family}",
+      "relatedMixed": "D'autres jeux à découvrir",
+      "folderTitle": "{name} : l'appli gratuite | {site}",
+      "folderDescription": "{name}, appli gratuite pour iPhone et Android, sans compte et hors ligne. {tagline} Règles du jeu et liens App Store et Google Play.",
+      "legalDescription": "{kind} de l'appli {name}, éditée par {publisher}, en français et en anglais. {updated}."
     },
     "en": {
       "languageName": "English",
@@ -103,7 +109,10 @@
       "appH1": "{name}: the rules",
       "rulesLink": "The rules of the game",
       "footerAppLegal": "{name}: {links}",
-      "otherVersion": "English version"
+      "otherVersion": "English version",
+      "appPageLink": "{name}: the app page",
+      "related": "More {family}",
+      "relatedMixed": "More games to discover"
     }
   },
   "homeTiles": true,

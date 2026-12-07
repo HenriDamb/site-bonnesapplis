@@ -3,21 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Le Sudoku: the rules | Bonnes Applis</title>
-<meta name="description" content="Puzzles at every level, with hints that explain.">
+<title>Sudoku rules and solving techniques | Bonnes Applis</title>
+<meta name="description" content="Sudoku rules: fill the 9×9 grid with 1 to 9, once in every row, column and box. Difficulty levels, solving techniques (singles, pairs, X-Wing) and a free app.">
 <link rel="canonical" href="https://bonnesapplis.fr/en/sudoku-rules/">
 <link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/regles-du-sudoku/">
 <link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/sudoku-rules/">
 <link rel="alternate" hreflang="x-default" href="https://bonnesapplis.fr/regles-du-sudoku/">
-<meta property="og:title" content="Le Sudoku: the rules | Bonnes Applis">
-<meta property="og:description" content="Puzzles at every level, with hints that explain.">
+<meta property="og:title" content="Sudoku rules and solving techniques | Bonnes Applis">
+<meta property="og:description" content="Sudoku rules: fill the 9×9 grid with 1 to 9, once in every row, column and box. Difficulty levels, solving techniques (singles, pairs, X-Wing) and a free app.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bonnesapplis.fr/en/sudoku-rules/">
 <meta property="og:site_name" content="Bonnes Applis">
 <meta name="color-scheme" content="light">
 <link rel="stylesheet" href="/style.css">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Le Sudoku","description":"Puzzles at every level, with hints that explain.","operatingSystem":"iOS, Android","applicationCategory":"GameApplication","inLanguage":"en","url":"https://bonnesapplis.fr/en/sudoku-rules/","image":"https://bonnesapplis.fr/icons/sudoku.png","sameAs":["https://apps.apple.com/app/id6840146714","https://play.google.com/store/apps/details?id=com.inflexionai.sudoku"],"downloadUrl":["https://apps.apple.com/app/id6840146714","https://play.google.com/store/apps/details?id=com.inflexionai.sudoku"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Inflexion-AI"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Le Sudoku","description":"Puzzles at every level, with hints that explain.","operatingSystem":"iOS, Android","applicationCategory":"GameApplication","inLanguage":"en","url":"https://bonnesapplis.fr/en/sudoku-rules/","image":"https://bonnesapplis.fr/icons/sudoku.png","installUrl":["https://apps.apple.com/app/id6840146714","https://play.google.com/store/apps/details?id=com.inflexionai.sudoku"],"downloadUrl":["https://apps.apple.com/app/id6840146714","https://play.google.com/store/apps/details?id=com.inflexionai.sudoku"],"sameAs":["https://apps.apple.com/app/id6840146714","https://play.google.com/store/apps/details?id=com.inflexionai.sudoku"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Inflexion-AI"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bonnesapplis.fr/en/"},{"@type":"ListItem","position":2,"name":"Games","item":"https://bonnesapplis.fr/en/games/"},{"@type":"ListItem","position":3,"name":"Sudoku rules","item":"https://bonnesapplis.fr/en/sudoku-rules/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What are the rules of sudoku?","acceptedAnswer":{"@type":"Answer","text":"Fill the 9 × 9 grid with the digits 1 to 9 so that every row, every column and every 3 × 3 box holds each digit exactly once. The digits given at the start do not move."}},{"@type":"Question","name":"Does a sudoku have only one solution?","acceptedAnswer":{"@type":"Answer","text":"A well-made grid has exactly one solution. In the Le Sudoku app, every grid has one solution and is solved by logic, with no guessing."}},{"@type":"Question","name":"How do you start a sudoku?","acceptedAnswer":{"@type":"Answer","text":"Look for singles: a cell where only one digit is still possible, or a digit with only one place left in a box, a row or a column. On an easy grid, that is enough to the end."}},{"@type":"Question","name":"How are sudoku levels graded?","acceptedAnswer":{"@type":"Answer","text":"In the app, by the techniques the grid needs, never by the number of given digits: Easy and Medium with singles, Hard with pairs and box-line interactions, Expert with triples, X-Wing and Swordfish, Diabolical with short chains such as the XY-Wing."}},{"@type":"Question","name":"What is an X-Wing in sudoku?","acceptedAnswer":{"@type":"Answer","text":"An Expert technique: a digit has only two possible places in each of two rows, and those places fall in the same two columns. The digit must sit in two opposite corners of that rectangle, so it leaves the rest of those two columns. The other techniques are explained under &quot;The techniques&quot;, below."}},{"@type":"Question","name":"Can you lose a sudoku grid?","acceptedAnswer":{"@type":"Answer","text":"In the app, no: there is no mistake limit, unless you turn on the &quot;Limit of 3 mistakes&quot; in Settings. Hints are unlimited."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -29,9 +31,10 @@
 <a href="/regles-du-sudoku/" hreflang="fr" lang="fr">FR<span class="sr"> – Français</span></a></nav>
 </div></header>
 <main id="main" class="wrap article rules-page">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">Home</a> › <a href="/en/games/">Games</a> › <span aria-current="page">Le Sudoku: the rules</span></nav>
-<h1>Le Sudoku: the rules</h1>
-<p>Classic sudoku, as in a fine puzzle book: ivory paper, digits in blue ink, pencil notes. Free, no account, and it works offline. Very little advertising, and never during a grid.</p>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">Home</a> › <a href="/en/games/">Games</a> › <span aria-current="page">Sudoku rules</span></nav>
+<h1>Sudoku rules</h1>
+<p><strong>Sudoku</strong> is a one-player logic puzzle on a grid of <strong>9 × 9 cells</strong> split into nine 3 × 3 <strong>boxes</strong>. A few digits are given at the start; you fill every other cell with the digits <strong>1 to 9</strong>, so that every <strong>row</strong>, every <strong>column</strong> and every <strong>box</strong> holds each digit <strong>exactly once</strong>.</p>
+<p>There is no arithmetic: the digits are only symbols, and everything is done by deduction. A good grid has <strong>exactly one solution</strong> and can be solved without ever guessing. Easy grids ask you to spot the cells where only one digit fits; the hardest ask for finer techniques, described further down this page.</p>
 <aside class="app top" aria-label="Le Sudoku">
 <img class="icon" src="/icons/sudoku.png" width="80" height="80" alt="Le Sudoku app icon">
 <div>
@@ -153,7 +156,30 @@
 <li><strong>Colour trap:</strong> a cell that sees both colours cannot hold the digit.</li>
 </ul>
 </section>
-
+<section>
+<h2>Tips</h2>
+<ul>
+<li><strong>Start with the most common digits.</strong> A digit already placed six or seven times often leaves a single place in the boxes still missing it.</li>
+<li><strong>Sweep box by box.</strong> For each box, ask where each missing digit can go: that is the hidden single, the most useful technique.</li>
+<li><strong>Take notes.</strong> Pencil in the digits still possible in the hard cells: pairs and interactions then show at a glance.</li>
+<li><strong>Don't guess.</strong> On a grid with one solution, there is always a deduction that moves you forward; a guessed digit can spoil everything after it.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Frequently asked questions</h2>
+<h3>What are the rules of sudoku?</h3>
+<p>Fill the <strong>9 × 9</strong> grid with the digits <strong>1 to 9</strong> so that every row, every column and every 3 × 3 box holds each digit <strong>exactly once</strong>. The digits given at the start do not move.</p>
+<h3>Does a sudoku have only one solution?</h3>
+<p>A well-made grid has <strong>exactly one solution</strong>. In the Le Sudoku app, every grid has one solution and is solved by logic, <strong>with no guessing</strong>.</p>
+<h3>How do you start a sudoku?</h3>
+<p>Look for <strong>singles</strong>: a cell where only one digit is still possible, or a digit with only one place left in a box, a row or a column. On an easy grid, that is enough to the end.</p>
+<h3>How are sudoku levels graded?</h3>
+<p>In the app, by the <strong>techniques the grid needs</strong>, never by the number of given digits: <strong>Easy</strong> and <strong>Medium</strong> with singles, <strong>Hard</strong> with pairs and box-line interactions, <strong>Expert</strong> with triples, X-Wing and Swordfish, <strong>Diabolical</strong> with short chains such as the XY-Wing.</p>
+<h3>What is an X-Wing in sudoku?</h3>
+<p>An Expert technique: a digit has only two possible places in each of two rows, and those places fall in the same two columns. The digit must sit in two opposite corners of that rectangle, so it leaves the rest of those two columns. The other techniques are explained under &quot;The techniques&quot;, below.</p>
+<h3>Can you lose a sudoku grid?</h3>
+<p>In the app, no: there is <strong>no mistake limit</strong>, unless you turn on the &quot;Limit of 3 mistakes&quot; in Settings. Hints are unlimited.</p>
+</section>
 <aside class="app bottom" aria-label="Le Sudoku">
 <img class="icon" src="/icons/sudoku.png" width="80" height="80" alt="Le Sudoku app icon">
 <div>
@@ -161,8 +187,17 @@
 <p>Puzzles at every level, with hints that explain.</p>
 <p class="stores"><a class="store apple" href="https://apps.apple.com/app/id6840146714" rel="noopener">Download on the App Store<span class="sr"> – Le Sudoku</span></a>
 <a class="store play" href="https://play.google.com/store/apps/details?id=com.inflexionai.sudoku" rel="noopener">Get it on Google Play<span class="sr"> – Le Sudoku</span></a></p>
+<p class="more"><a href="/sudoku/#en">Le Sudoku: the app page</a></p>
 </div>
 </aside>
+<section class="related">
+<h2>More solitaire and puzzles</h2>
+<ul class="tiles">
+<li><a href="/en/minesweeper-rules/"><img class="icon" src="/icons/demineur.png" width="64" height="64" alt="Le Démineur app icon"><span><strong>Le Démineur</strong><br><span class="line">The classic logic puzzle, with boards you can always solve without guessing.</span></span></a></li>
+<li><a href="/en/klondike-solitaire-rules/"><img class="icon" src="/icons/solitaire.png" width="64" height="64" alt="Le Solitaire app icon"><span><strong>Le Solitaire</strong><br><span class="line">The classic patience, Klondike.</span></span></a></li>
+<li><a href="/en/mahjong-solitaire-rules/"><img class="icon" src="/icons/mahjong.png" width="64" height="64" alt="Le Mahjong app icon"><span><strong>Le Mahjong</strong><br><span class="line">A calm Mahjong solitaire where every board can be won, in large print if you like.</span></span></a></li>
+</ul>
+</section>
 </main>
 <footer class="site"><div class="wrap">
 <p class="app-legal"><a href="/sudoku/">Le Sudoku</a>: <a href="/sudoku/privacy/#en">Privacy</a> · <a href="/sudoku/terms/#en">Terms of use</a></p>

@@ -1,6 +1,6 @@
 ---
-title: 421 dice game rules: charge, décharge, nénette and chips | Bonnes Applis
-description: The full rules of 421, the French bar dice game: the combination table, the charge and the décharge, the nénette, the main chaude and the fiche du couillon. Tips and FAQ.
+title: 421 dice game rules: charge, décharge, nénette | Bonnes Applis
+description: The full rules of 421, the French bar dice game: the combinations, the charge and décharge, the nénette, the main chaude. Tips and FAQ.
 h1: 421 dice game rules
 tagline: The French bar dice game, with the real rules, against 1 to 4 opponents.
 ---

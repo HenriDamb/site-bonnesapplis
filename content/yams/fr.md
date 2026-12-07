@@ -3,6 +3,7 @@ title: Règles du Yams : points, bonus, full et suites | Bonnes Applis
 description: Les règles complètes du Yams (Yam's) : la feuille de score, le bonus de 35 points à 63, le full, les suites, le Yam's à 50 points. Astuces et questions fréquentes.
 h1: Règles du Yams
 tagline: Le Yams avec sa feuille de score, un défi du jour, des bots et le jeu entre amis.
+appDescription: Le Yam's, appli gratuite pour iPhone et Android : cinq dés, la feuille de score, un défi du jour, des bots et le jeu entre amis, sans compte.
 ---
 Le **Yams**, qu'on écrit aussi **Yam's**, est un jeu de dés qui se joue avec **cinq dés** et une **feuille de score**. C'est un grand classique des soirées en famille et des vacances : à chaque tour, on lance les dés jusqu'à trois fois pour faire une combinaison, puis on l'inscrit dans l'une des **13 cases** de la feuille. Quand toutes les cases sont remplies, celui qui a le plus de points a gagné.
 

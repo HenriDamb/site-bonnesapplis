@@ -3,21 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Le Sudoku : les règles du jeu | Bonnes Applis</title>
-<meta name="description" content="Des grilles de tous niveaux, avec des astuces qui expliquent.">
+<title>Règles du sudoku et techniques de résolution | Bonnes Applis</title>
+<meta name="description" content="Les règles du sudoku : remplir la grille 9×9 de 1 à 9, une fois par ligne, colonne et bloc. Niveaux, techniques (singleton, paire, X-Wing) et appli gratuite.">
 <link rel="canonical" href="https://bonnesapplis.fr/regles-du-sudoku/">
 <link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/regles-du-sudoku/">
 <link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/sudoku-rules/">
 <link rel="alternate" hreflang="x-default" href="https://bonnesapplis.fr/regles-du-sudoku/">
-<meta property="og:title" content="Le Sudoku : les règles du jeu | Bonnes Applis">
-<meta property="og:description" content="Des grilles de tous niveaux, avec des astuces qui expliquent.">
+<meta property="og:title" content="Règles du sudoku et techniques de résolution | Bonnes Applis">
+<meta property="og:description" content="Les règles du sudoku : remplir la grille 9×9 de 1 à 9, une fois par ligne, colonne et bloc. Niveaux, techniques (singleton, paire, X-Wing) et appli gratuite.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bonnesapplis.fr/regles-du-sudoku/">
 <meta property="og:site_name" content="Bonnes Applis">
 <meta name="color-scheme" content="light">
 <link rel="stylesheet" href="/style.css">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Le Sudoku","description":"Des grilles de tous niveaux, avec des astuces qui expliquent.","operatingSystem":"iOS, Android","applicationCategory":"GameApplication","inLanguage":"fr","url":"https://bonnesapplis.fr/regles-du-sudoku/","image":"https://bonnesapplis.fr/icons/sudoku.png","sameAs":["https://apps.apple.com/app/id6840146714","https://play.google.com/store/apps/details?id=com.inflexionai.sudoku"],"downloadUrl":["https://apps.apple.com/app/id6840146714","https://play.google.com/store/apps/details?id=com.inflexionai.sudoku"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Inflexion-AI"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Le Sudoku","description":"Des grilles de tous niveaux, avec des astuces qui expliquent.","operatingSystem":"iOS, Android","applicationCategory":"GameApplication","inLanguage":"fr","url":"https://bonnesapplis.fr/regles-du-sudoku/","image":"https://bonnesapplis.fr/icons/sudoku.png","installUrl":["https://apps.apple.com/app/id6840146714","https://play.google.com/store/apps/details?id=com.inflexionai.sudoku"],"downloadUrl":["https://apps.apple.com/app/id6840146714","https://play.google.com/store/apps/details?id=com.inflexionai.sudoku"],"sameAs":["https://apps.apple.com/app/id6840146714","https://play.google.com/store/apps/details?id=com.inflexionai.sudoku"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Inflexion-AI"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://bonnesapplis.fr/"},{"@type":"ListItem","position":2,"name":"Jeux","item":"https://bonnesapplis.fr/jeux/"},{"@type":"ListItem","position":3,"name":"Règles du sudoku","item":"https://bonnesapplis.fr/regles-du-sudoku/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Quelle est la règle du sudoku ?","acceptedAnswer":{"@type":"Answer","text":"Remplir la grille de 9 × 9 avec les chiffres de 1 à 9, de façon que chaque ligne, chaque colonne et chaque bloc de 3 × 3 contienne chaque chiffre une seule fois. Les chiffres donnés au départ ne bougent pas."}},{"@type":"Question","name":"Un sudoku a-t-il une seule solution ?","acceptedAnswer":{"@type":"Answer","text":"Une grille bien faite n'a qu'une solution. Dans l'appli Le Sudoku, chaque grille a une seule solution et se résout par la logique, sans deviner."}},{"@type":"Question","name":"Comment commencer un sudoku ?","acceptedAnswer":{"@type":"Answer","text":"Cherchez les singletons : une case où un seul chiffre est encore possible, ou un chiffre qui n'a plus qu'une place dans un bloc, une ligne ou une colonne. Sur une grille facile, cela suffit jusqu'au bout."}},{"@type":"Question","name":"Comment sont classés les niveaux de sudoku ?","acceptedAnswer":{"@type":"Answer","text":"Dans l'appli, par les techniques que la grille demande, jamais par le nombre de chiffres donnés : Facile et Moyen avec les singletons, Difficile avec les paires et les interactions bloc-ligne, Expert avec les triplets, le X-Wing et le Swordfish, Diabolique avec des chaînes courtes comme le XY-Wing."}},{"@type":"Question","name":"Qu'est-ce qu'un X-Wing au sudoku ?","acceptedAnswer":{"@type":"Answer","text":"Une technique de niveau Expert : un chiffre n'a que deux places possibles dans deux lignes, et ces places tombent dans les deux mêmes colonnes. Le chiffre occupe forcément deux coins opposés de ce rectangle, et quitte donc le reste de ces deux colonnes. Les autres techniques sont détaillées dans « Les techniques », plus bas."}},{"@type":"Question","name":"Peut-on perdre une grille de sudoku ?","acceptedAnswer":{"@type":"Answer","text":"Dans l'appli, non : il n'y a pas de limite d'erreurs, sauf si vous activez la « Limite de 3 erreurs » dans les Réglages. Les indices sont sans limite."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
@@ -29,9 +31,10 @@
 <a href="/en/sudoku-rules/" hreflang="en" lang="en">EN<span class="sr"> – English</span></a></nav>
 </div></header>
 <main id="main" class="wrap article rules-page">
-<nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/jeux/">Jeux</a> › <span aria-current="page">Le Sudoku : les règles du jeu</span></nav>
-<h1>Le Sudoku : les règles du jeu</h1>
-<p>Le sudoku classique, comme dans un beau carnet de grilles : papier ivoire, chiffres à l'encre bleue, notes au crayon. Gratuit, sans compte, et il marche hors ligne. Très peu de publicité, et jamais pendant une grille.</p>
+<nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/jeux/">Jeux</a> › <span aria-current="page">Règles du sudoku</span></nav>
+<h1>Règles du sudoku</h1>
+<p>Le <strong>sudoku</strong> est un casse-tête de logique qui se joue seul, sur une grille de <strong>9 × 9 cases</strong> découpée en neuf <strong>blocs</strong> de 3 × 3. Quelques chiffres sont donnés au départ ; il faut remplir toutes les autres cases avec les chiffres de <strong>1 à 9</strong>, de sorte que chaque <strong>ligne</strong>, chaque <strong>colonne</strong> et chaque <strong>bloc</strong> contienne chaque chiffre <strong>une seule fois</strong>.</p>
+<p>Il n'y a aucun calcul à faire : les chiffres ne sont que des symboles, et tout se joue par déduction. Une bonne grille a <strong>une seule solution</strong> et se résout sans jamais deviner. Les grilles faciles demandent de repérer les cases où un seul chiffre est possible ; les plus difficiles demandent des techniques plus fines, décrites plus bas sur cette page.</p>
 <aside class="app top" aria-label="Le Sudoku">
 <img class="icon" src="/icons/sudoku.png" width="80" height="80" alt="Icône de l'application Le Sudoku">
 <div>
@@ -153,7 +156,30 @@
 <li><strong>Case piégée :</strong> une case qui voit les deux couleurs ne peut pas contenir ce chiffre.</li>
 </ul>
 </section>
-
+<section>
+<h2>Astuces</h2>
+<ul>
+<li><strong>Commencez par les chiffres les plus présents.</strong> Un chiffre déjà placé six ou sept fois ne laisse souvent qu'une place possible dans les blocs qui lui manquent.</li>
+<li><strong>Balayez bloc par bloc.</strong> Pour chaque bloc, demandez-vous où peut aller chaque chiffre manquant : c'est le singleton caché, la technique la plus utile.</li>
+<li><strong>Prenez des notes.</strong> Écrivez au crayon les chiffres encore possibles dans les cases difficiles : les paires et les interactions se voient alors d'un coup d'œil.</li>
+<li><strong>Ne devinez pas.</strong> Sur une grille à solution unique, il y a toujours un raisonnement qui fait avancer ; un chiffre deviné peut fausser toute la suite.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Questions fréquentes</h2>
+<h3>Quelle est la règle du sudoku ?</h3>
+<p>Remplir la grille de <strong>9 × 9</strong> avec les chiffres de <strong>1 à 9</strong>, de façon que chaque ligne, chaque colonne et chaque bloc de 3 × 3 contienne chaque chiffre <strong>une seule fois</strong>. Les chiffres donnés au départ ne bougent pas.</p>
+<h3>Un sudoku a-t-il une seule solution ?</h3>
+<p>Une grille bien faite n'a <strong>qu'une solution</strong>. Dans l'appli Le Sudoku, chaque grille a une seule solution et se résout par la logique, <strong>sans deviner</strong>.</p>
+<h3>Comment commencer un sudoku ?</h3>
+<p>Cherchez les <strong>singletons</strong> : une case où un seul chiffre est encore possible, ou un chiffre qui n'a plus qu'une place dans un bloc, une ligne ou une colonne. Sur une grille facile, cela suffit jusqu'au bout.</p>
+<h3>Comment sont classés les niveaux de sudoku ?</h3>
+<p>Dans l'appli, par les <strong>techniques que la grille demande</strong>, jamais par le nombre de chiffres donnés : <strong>Facile</strong> et <strong>Moyen</strong> avec les singletons, <strong>Difficile</strong> avec les paires et les interactions bloc-ligne, <strong>Expert</strong> avec les triplets, le X-Wing et le Swordfish, <strong>Diabolique</strong> avec des chaînes courtes comme le XY-Wing.</p>
+<h3>Qu'est-ce qu'un X-Wing au sudoku ?</h3>
+<p>Une technique de niveau Expert : un chiffre n'a que deux places possibles dans deux lignes, et ces places tombent dans les deux mêmes colonnes. Le chiffre occupe forcément deux coins opposés de ce rectangle, et quitte donc le reste de ces deux colonnes. Les autres techniques sont détaillées dans « Les techniques », plus bas.</p>
+<h3>Peut-on perdre une grille de sudoku ?</h3>
+<p>Dans l'appli, non : il n'y a <strong>pas de limite d'erreurs</strong>, sauf si vous activez la « Limite de 3 erreurs » dans les Réglages. Les indices sont sans limite.</p>
+</section>
 <aside class="app bottom" aria-label="Le Sudoku">
 <img class="icon" src="/icons/sudoku.png" width="80" height="80" alt="Icône de l'application Le Sudoku">
 <div>
@@ -161,8 +187,17 @@
 <p>Des grilles de tous niveaux, avec des astuces qui expliquent.</p>
 <p class="stores"><a class="store apple" href="https://apps.apple.com/app/id6840146714" rel="noopener">Télécharger sur l'App Store<span class="sr"> – Le Sudoku</span></a>
 <a class="store play" href="https://play.google.com/store/apps/details?id=com.inflexionai.sudoku" rel="noopener">Disponible sur Google Play<span class="sr"> – Le Sudoku</span></a></p>
+<p class="more"><a href="/sudoku/">Tout sur l'appli Le Sudoku</a></p>
 </div>
 </aside>
+<section class="related">
+<h2>Autres réussites et casse-têtes</h2>
+<ul class="tiles">
+<li><a href="/regles-du-demineur/"><img class="icon" src="/icons/demineur.png" width="64" height="64" alt="Icône de l'application Le Démineur"><span><strong>Le Démineur</strong><br><span class="line">Le jeu de logique classique, avec des grilles toujours solubles sans deviner.</span></span></a></li>
+<li><a href="/regles-du-solitaire/"><img class="icon" src="/icons/solitaire.png" width="64" height="64" alt="Icône de l'application Le Solitaire"><span><strong>Le Solitaire</strong><br><span class="line">La patience classique, le Klondike.</span></span></a></li>
+<li><a href="/mahjong-solitaire/"><img class="icon" src="/icons/mahjong.png" width="64" height="64" alt="Icône de l'application Le Mahjong"><span><strong>Le Mahjong</strong><br><span class="line">Un mahjong solitaire calme où chaque plateau se gagne, en gros caractères si vous voulez.</span></span></a></li>
+</ul>
+</section>
 </main>
 <footer class="site"><div class="wrap">
 <p class="app-legal"><a href="/sudoku/">Le Sudoku</a> : <a href="/sudoku/privacy/">Confidentialité</a> · <a href="/sudoku/terms/">Conditions d'utilisation</a></p>

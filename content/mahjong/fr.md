@@ -3,6 +3,7 @@ title: Mahjong solitaire : règles et astuces | Bonnes Applis
 description: Comment jouer au mahjong solitaire : les 144 tuiles, les tuiles libres, les Fleurs et les Saisons, des astuces pour vider le plateau et les questions fréquentes.
 h1: Mahjong solitaire : règles et astuces
 tagline: Un mahjong solitaire calme où chaque plateau se gagne, en gros caractères si vous voulez.
+appDescription: Le Mahjong, appli gratuite pour iPhone et Android : un mahjong solitaire calme où chaque plateau se gagne, en gros caractères si vous voulez.
 ---
 Le **mahjong solitaire** est un jeu de réussite qui se joue seul avec les **144 tuiles du mahjong**. Les tuiles sont empilées en une disposition, la plus connue étant **la Tortue**, et le but est de vider le plateau en retirant les tuiles **par paires identiques**. On ne peut prendre que les tuiles **libres**, celles qui ne sont ni recouvertes ni coincées des deux côtés.
 
