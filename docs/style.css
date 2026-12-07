@@ -98,3 +98,27 @@ th { background: var(--soft); }
 footer.site { margin-top: 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
 footer.site .wrap { padding-top: 1rem; padding-bottom: 2rem; }
 footer.site p { margin: 0.4rem 0; }
+
+/* Home: every game as a compact tile. */
+.tiles { list-style: none; padding: 0; display: grid; gap: 0.6rem; }
+@media (min-width: 40rem) { .tiles { grid-template-columns: 1fr 1fr; } }
+.tiles li { margin: 0; }
+.tiles a {
+  display: flex; gap: 0.75rem; align-items: center; height: 100%;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.6rem 0.8rem;
+  color: var(--text); text-decoration: none;
+}
+.tiles a:hover strong { text-decoration: underline; }
+.tiles .icon { width: 3rem; height: 3rem; }
+.tiles .line { color: var(--muted); font-size: 0.92rem; line-height: 1.35; }
+
+/* App folder (/<id>/) and its legal pages: the default language first, the others under #<lang>. */
+.jump { margin: 0.8rem 0 0; font-size: 0.95rem; }
+.app-head { display: flex; gap: 1rem; align-items: center; margin-top: 1rem; }
+.app-head h1, .app-head h2 { margin: 0 0 0.3rem; }
+.app-head p { margin: 0; }
+.app-links { margin-top: 1rem; }
+.other-lang { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.legal .updated, .other-lang .updated { color: var(--muted); font-size: 0.95rem; }
+.legal h3 { font-size: 1.25rem; }
+footer.site .app-legal { font-weight: 600; }

@@ -17,7 +17,7 @@ Le site est hébergé par GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Stre
 
 Ce site ne dépose aucun cookie, n'utilise aucun outil de mesure d'audience et ne collecte aucune donnée personnelle. Il ne charge aucune ressource externe.
 
-Les liens vers l'App Store et Google Play mènent aux sites d'Apple et de Google, qui ont leurs propres règles de confidentialité. Chaque application a sa propre politique de confidentialité, accessible depuis sa fiche sur les stores.
+Les liens vers l'App Store et Google Play mènent aux sites d'Apple et de Google, qui ont leurs propres règles de confidentialité. Chaque application a sa propre politique de confidentialité et ses conditions d'utilisation, sur sa page de ce site et depuis sa fiche sur les stores.
 
 ## Marques
 

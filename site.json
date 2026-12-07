@@ -6,25 +6,37 @@
   "languages": ["fr", "en"],
   "defaultLanguage": "fr",
   "currency": "EUR",
-  "publisher": { "name": "Inflexion-AI" },
+  "publisher": {"name": "Inflexion-AI"},
   "sections": [
-    { "id": "jeux", "slug": { "fr": "jeux", "en": "games" }, "title": { "fr": "Jeux", "en": "Games" }, "schemaCategory": "GameApplication" },
-    { "id": "pratique", "slug": { "fr": "applis-pratiques", "en": "useful-apps" }, "title": { "fr": "Applis pratiques", "en": "Useful apps" }, "schemaCategory": "UtilitiesApplication" }
+    {"id": "jeux", "slug": {"fr": "jeux", "en": "games"}, "title": {"fr": "Jeux", "en": "Games"}, "schemaCategory": "GameApplication"},
+    {"id": "pratique", "slug": {"fr": "applis-pratiques", "en": "useful-apps"}, "title": {"fr": "Applis pratiques", "en": "Useful apps"}, "schemaCategory": "UtilitiesApplication"}
   ],
   "families": {
-    "des": { "fr": "Jeux de dés", "en": "Dice games" },
-    "cartes": { "fr": "Jeux de cartes", "en": "Card games" },
-    "plateau": { "fr": "Jeux de plateau", "en": "Board games" },
-    "reussites": { "fr": "Réussites et casse-têtes", "en": "Solitaire and puzzles" },
-    "pratique": { "fr": "Applis pratiques", "en": "Useful apps" }
+    "des": {"fr": "Jeux de dés", "en": "Dice games"},
+    "cartes": {"fr": "Jeux de cartes", "en": "Card games"},
+    "plateau": {"fr": "Jeux de plateau", "en": "Board games"},
+    "reussites": {"fr": "Réussites et casse-têtes", "en": "Solitaire and puzzles"},
+    "arcade": {"fr": "Arcade", "en": "Arcade"},
+    "pratique": {"fr": "Applis pratiques", "en": "Useful apps"}
   },
   "pages": [
-    { "id": "legal", "slug": { "fr": "mentions-legales", "en": "legal-notice" }, "title": { "fr": "Mentions légales", "en": "Legal notice" } }
+    {"id": "legal", "slug": {"fr": "mentions-legales", "en": "legal-notice"}, "title": {"fr": "Mentions légales", "en": "Legal notice"}}
   ],
   "apps": [
-    { "id": "421", "repo": "~/projects/app-421", "ref": "main", "store": "Le 421", "section": "jeux", "family": "des", "slug": { "fr": "regles-du-421", "en": "421-dice-game-rules" }, "rules": { "fr": "assets/regles-421.md", "en": "assets/rules-421-en.md" }, "icon": "assets/app-icon-512.png" },
-    { "id": "yams", "repo": "~/projects/app-yams", "store": "Le Yam's", "section": "jeux", "family": "des", "slug": { "fr": "regles-du-yams", "en": "yams-dice-game-rules" } },
-    { "id": "mahjong", "repo": "~/projects/app-mahjong", "store": "Le Mahjong", "section": "jeux", "family": "reussites", "slug": { "fr": "mahjong-solitaire", "en": "mahjong-solitaire-rules" }, "rulesOmit": { "fr": ["le bouton ci-dessous"], "en": ["the button below"] } }
+    {"id": "421", "repo": "~/projects/app-421", "ref": "main", "store": "Le 421", "section": "jeux", "family": "des", "slug": {"fr": "regles-du-421", "en": "421-dice-game-rules"}, "tagline": {"fr": "Le jeu de dés des comptoirs, avec ses règles.", "en": "The French bar dice game, with its rules."}, "rules": {"fr": "assets/regles-421.md", "en": "assets/rules-421-en.md"}, "icon": "assets/app-icon-512.png"},
+    {"id": "yams", "repo": "~/projects/app-yams", "ref": "main", "store": "Le Yam's", "section": "jeux", "family": "des", "slug": {"fr": "regles-du-yams", "en": "yams-dice-game-rules"}, "tagline": {"fr": "Cinq dés, trois lancers, et la feuille de score.", "en": "Five dice, three rolls, and the score sheet."}},
+    {"id": "backgammon", "repo": "~/projects/app-backgammon", "ref": "main", "store": "Le Backgammon", "section": "jeux", "family": "plateau", "slug": {"fr": "regles-du-backgammon", "en": "backgammon-rules"}, "tagline": {"fr": "Le jeu de dés et de stratégie, contre l’ordinateur.", "en": "The dice and strategy game, against the computer."}},
+    {"id": "petits-chevaux", "repo": "~/projects/app-petits-chevaux", "ref": "main", "store": "Les Petits Chevaux", "section": "jeux", "family": "plateau", "slug": {"fr": "regles-des-petits-chevaux", "en": "petits-chevaux-rules"}, "tagline": {"fr": "La course de chevaux en famille, avec les vraies règles françaises.", "en": "The family horse race, with the real French rules."}},
+    {"id": "dames", "repo": "~/projects/app-dames", "ref": "main", "store": "Les Dames", "section": "jeux", "family": "plateau", "slug": {"fr": "regles-des-dames", "en": "draughts-rules"}, "tagline": {"fr": "Les dames internationales sur 10 × 10 et les dames anglaises sur 8 × 8.", "en": "International draughts on 10 × 10 and English checkers on 8 × 8."}},
+    {"id": "awale", "repo": "~/projects/app-awale", "ref": "main", "store": "L'Awalé", "section": "jeux", "family": "plateau", "slug": {"fr": "regles-de-l-awale", "en": "awale-oware-rules"}, "tagline": {"fr": "Le jeu de semailles africain, contre l’ordinateur ou à deux.", "en": "The African sowing game, against the computer or with a friend."}},
+    {"id": "dominos", "repo": "~/projects/app-dominos", "ref": "main", "store": "Les Dominos", "section": "jeux", "family": "plateau", "slug": {"fr": "regles-des-dominos", "en": "dominoes-rules"}, "tagline": {"fr": "Les trois jeux de dominos que l’on joue en France.", "en": "The three dominoes games played in France."}},
+    {"id": "quatre", "repo": "~/projects/app-quatre", "ref": "main", "store": "Quatre en ligne", "section": "jeux", "family": "plateau", "slug": {"fr": "regles-du-quatre-en-ligne", "en": "four-in-a-row-rules"}},
+    {"id": "solitaire", "repo": "~/projects/app-solitaire", "ref": "main", "store": "Le Solitaire", "section": "jeux", "family": "reussites", "slug": {"fr": "regles-du-solitaire", "en": "klondike-solitaire-rules"}, "tagline": {"fr": "La patience classique, le Klondike.", "en": "The classic patience, Klondike."}},
+    {"id": "mahjong", "repo": "~/projects/app-mahjong", "ref": "main", "store": "Le Mahjong", "section": "jeux", "family": "reussites", "slug": {"fr": "mahjong-solitaire", "en": "mahjong-solitaire-rules"}, "tagline": {"fr": "Le solitaire de tuiles : retrouvez les paires.", "en": "The tile solitaire: find the pairs."}, "rulesOmit": {"fr": ["le bouton ci-dessous"], "en": ["the button below"]}},
+    {"id": "sudoku", "repo": "~/projects/app-sudoku", "ref": "main", "store": "Le Sudoku", "section": "jeux", "family": "reussites", "slug": {"fr": "regles-du-sudoku", "en": "sudoku-rules"}, "tagline": {"fr": "Des grilles de tous niveaux, avec des astuces qui expliquent.", "en": "Puzzles at every level, with hints that explain."}, "extras": [{"fr": "assets/techniques-fr.md", "en": "assets/techniques-en.md"}]},
+    {"id": "demineur", "repo": "~/projects/app-demineur", "ref": "main", "store": "Le Démineur", "section": "jeux", "family": "reussites", "slug": {"fr": "regles-du-demineur", "en": "minesweeper-rules"}, "tagline": {"fr": "Le jeu de logique classique, avec des grilles toujours solubles sans deviner.", "en": "The classic logic puzzle, with boards you can always solve without guessing."}},
+    {"id": "serpent", "repo": "~/projects/app-serpent", "ref": "main", "store": "Le Serpent", "section": "jeux", "family": "arcade", "slug": {"fr": "regles-du-jeu-du-serpent", "en": "snake-game-rules"}, "tagline": {"fr": "Le jeu du serpent qui grandit, simple et rétro.", "en": "The growing snake game, simple and retro."}},
+    {"id": "mosaique", "repo": "~/projects/app-mosaique", "ref": "main", "store": "La Mosaïque", "section": "jeux", "family": "arcade", "slug": {"fr": "la-mosaique", "en": "la-mosaique-block-puzzle"}, "tagline": {"fr": "Alignez les bonbons de verre et colorez la mosaïque.", "en": "Match the glass sweets and colour in the mosaic."}}
   ],
   "strings": {
     "fr": {
@@ -46,7 +58,12 @@
       "footer": "Des applis gratuites, sans compte, qui marchent hors ligne. Éditeur : {publisher}. Ce site ne dépose aucun cookie.",
       "notFoundTitle": "Page introuvable",
       "notFound": "Cette page n'existe pas, ou plus.",
-      "backHome": "Retour à l'accueil"
+      "backHome": "Retour à l'accueil",
+      "cardLinkRules": "Les règles du jeu",
+      "appH1": "{name} : les règles du jeu",
+      "rulesLink": "Les règles du jeu",
+      "footerAppLegal": "{name} : {links}",
+      "otherVersion": "Version française"
     },
     "en": {
       "languageName": "English",
@@ -67,7 +84,18 @@
       "footer": "Free apps, no account, they work offline. Published by {publisher}. This site sets no cookies.",
       "notFoundTitle": "Page not found",
       "notFound": "This page does not exist, or no longer does.",
-      "backHome": "Back to the home page"
+      "backHome": "Back to the home page",
+      "cardLinkRules": "The rules",
+      "appH1": "{name}: the rules",
+      "rulesLink": "The rules of the game",
+      "footerAppLegal": "{name}: {links}",
+      "otherVersion": "English version"
     }
-  }
+  },
+  "homeTiles": true,
+  "appFolders": true,
+  "legal": { "dir": "legal", "kinds": [
+    {"id": "privacy", "slug": "privacy", "title": {"fr": "Confidentialité", "en": "Privacy"}, "longTitle": {"fr": "Politique de confidentialité", "en": "Privacy policy"}},
+    {"id": "terms", "slug": "terms", "title": {"fr": "Conditions d'utilisation", "en": "Terms of use"}}
+  ] }
 }

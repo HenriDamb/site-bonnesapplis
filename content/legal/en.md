@@ -17,7 +17,7 @@ The site is hosted by GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, 
 
 This site sets no cookies, uses no analytics and collects no personal data. It loads no external resources.
 
-The links to the App Store and Google Play lead to Apple's and Google's sites, which have their own privacy rules. Each app has its own privacy policy, linked from its store page.
+The links to the App Store and Google Play lead to Apple's and Google's sites, which have their own privacy rules. Each app has its own privacy policy and terms of use, on its page of this site and linked from its store page.
 
 ## Trademarks
 

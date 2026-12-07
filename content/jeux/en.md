@@ -1,7 +1,7 @@
 ---
-title: Free dice and tile games for your phone | Bonnes Applis
-description: Full rules and free apps for 421, Yams and Mahjong solitaire, with no account and offline play. More classic games are on the way.
+title: Free dice, board and puzzle games for your phone | Bonnes Applis
+description: Full rules and free apps for 421, Yams, backgammon, petits chevaux, draughts, solitaire, sudoku, minesweeper and other classics, with no account and offline play.
 h1: Games
 summary: The great classics, with their real rules.
 ---
-Classic games on your phone: with their real rules and, when there are opponents, bots that play with the same dice as you, without cheating. Each page gives the full rules of the game as the app plays them, with tips and frequently asked questions.
+Classic games on your phone: with their real rules and, when there are opponents, a computer that plays fair, without cheating. Each page gives the full rules of the game as the app plays them, and for some games tips and frequently asked questions.
