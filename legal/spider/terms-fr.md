@@ -1,6 +1,6 @@
 ---
 title: Le Spider — Conditions d'utilisation
-updated: Dernière mise à jour : 7 décembre 2026
+updated: Dernière mise à jour : 9 décembre 2026
 ---
 
 ## À propos de ces conditions
@@ -11,7 +11,7 @@ En téléchargeant ou en utilisant l'Application, vous acceptez ces conditions. 
 
 ## Licence d'utilisation
 
-L'Application est gratuite. Nous vous accordons une licence personnelle, non exclusive, non transférable et révocable pour l'utiliser pour votre propre divertissement non commercial, sur tout appareil que vous possédez ou contrôlez.
+L'Application est gratuite, avec des publicités que vous pouvez retirer par un achat unique (voir « Achat intégré » ci-dessous). Nous vous accordons une licence personnelle, non exclusive, non transférable et révocable pour l'utiliser pour votre propre divertissement non commercial, sur tout appareil que vous possédez ou contrôlez.
 
 Si vous avez téléchargé l'Application sur l'App Store d'Apple ou sur Google Play, les conditions propres à cette boutique s'appliquent aussi, notamment, sur iOS, le contrat de licence standard d'Apple. Apple et Google ne sont pas parties à ces conditions et ne sont pas responsables de l'Application ni de son assistance.
 
@@ -33,7 +33,13 @@ L'Application peut suggérer un coup quand vous le demandez. Les suggestions son
 
 ## Confidentialité
 
-L'Application affiche des publicités interstitielles via Google AdMob ; l'Application elle-même n'envoie aucune donnée. Le traitement des données liées à la publicité est expliqué dans notre [politique de confidentialité](/spider/privacy/).
+L'Application affiche des publicités interstitielles via Google AdMob tant que vous ne les avez pas retirées ; l'Application elle-même n'envoie aucune donnée. Le traitement des données liées à la publicité est expliqué dans notre [politique de confidentialité](/spider/privacy/).
+
+## Achat intégré « Retirer les publicités »
+
+L'Application propose un achat unique de 2,99 € (« Retirer les publicités », identifiant com.inflexionai.spider.remove_ads), sans abonnement, qui supprime les publicités. Il est vendu et facturé par Apple (App Store) ou Google (Google Play), pas par nous : le paiement, la facture et les remboursements sont régis par les conditions de la boutique, et nous ne recevons aucune donnée de paiement. Le prix affiché dans l'Application est celui de la boutique, et peut varier selon le pays et les taxes.
+
+L'achat est lié à votre compte Apple ou Google. « Restaurer mes achats », dans les Réglages, le retrouve après une réinstallation ou sur un nouvel appareil du même compte. Pour un remboursement, adressez-vous à Apple ou à Google, selon leurs conditions et sans préjudice des droits que la loi vous donne comme consommateur. L'achat n'ajoute aucun autre contenu : le jeu est le même, sans publicité.
 
 ## Propriété intellectuelle
 
@@ -41,11 +47,11 @@ L'Application, y compris son graphisme, ses illustrations, ses sons, son code et
 
 ## Disponibilité et mises à jour
 
-Nous pouvons mettre à jour, modifier ou cesser de proposer l'Application, en tout ou en partie, à tout moment, par exemple pour corriger des bugs, ajouter des fonctions ou respecter la loi. Nous ne garantissons pas que l'Application sera toujours disponible ni exempte d'erreurs.
+Nous pouvons mettre à jour, modifier ou cesser de proposer l'Application, en tout ou en partie, à tout moment, par exemple pour corriger des bugs, ajouter des fonctions ou respecter la loi. Nous ne garantissons pas que l'Application sera toujours disponible ni exempte d'erreurs. Si vous changez d'appareil ou désinstallez l'Application, vos parties et statistiques ne sont pas récupérables ; seul l'achat l'est, par « Restaurer mes achats ».
 
 ## Responsabilité
 
-L'Application est fournie gratuitement et « en l'état ». Dans la mesure permise par la loi, Inflexion AI n'est pas responsable des pertes indirectes, de la perte de données conservées sur votre appareil (comme une partie en cours, des statistiques ou des réglages) ni des interruptions de l'Application.
+L'Application est fournie « en l'état ». Dans la mesure permise par la loi, Inflexion AI n'est pas responsable des pertes indirectes, de la perte de données conservées sur votre appareil (comme une partie en cours, des statistiques ou des réglages) ni des interruptions de l'Application.
 
 Rien dans ces conditions ne limite notre responsabilité là où la loi ne le permet pas, ni ne porte atteinte aux droits dont vous disposez en tant que consommateur.
 

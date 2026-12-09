@@ -1,6 +1,6 @@
 ---
 title: Le Spider — Terms of Use
-updated: Last updated: December 7, 2026
+updated: Last updated: December 9, 2026
 ---
 
 ## About These Terms
@@ -11,7 +11,7 @@ By downloading or using the App, you agree to these Terms. If you do not agree, 
 
 ## Licence to Use the App
 
-The App is free. We grant you a personal, non-exclusive, non-transferable and revocable licence to use it for your own non-commercial entertainment, on any device you own or control.
+The App is free, with ads that you can remove through a one-time purchase (see "In-app Purchase" below). We grant you a personal, non-exclusive, non-transferable and revocable licence to use it for your own non-commercial entertainment, on any device you own or control.
 
 If you downloaded the App from the Apple App Store or Google Play, that store's own terms also apply, including, on iOS, Apple's Standard End User Licence Agreement. Apple and Google are not parties to these Terms and are not responsible for the App or its support.
 
@@ -33,7 +33,13 @@ The App can suggest a move when you ask. Suggestions are computed on your device
 
 ## Privacy
 
-The App shows interstitial ads through Google AdMob; the App itself sends no data. How ad-related data is handled is explained in our [Privacy Policy](/spider/privacy/).
+The App shows interstitial ads through Google AdMob until you remove them; the App itself sends no data. How ad-related data is handled is explained in our [Privacy Policy](/spider/privacy/).
+
+## In-app Purchase "Remove ads"
+
+The App offers a one-time €2.99 purchase ("Remove ads", product com.inflexionai.spider.remove_ads), not a subscription, that removes the ads. It is sold and billed by Apple (App Store) or Google (Google Play), not by us: payment, invoicing and refunds are governed by the store's terms, and we receive no payment data. The price shown in the App is the store's, and may vary by country and taxes.
+
+The purchase is tied to your Apple or Google account. "Restore purchases", in Settings, finds it again after a reinstall or on a new device of the same account. For a refund, contact Apple or Google, under their terms and without prejudice to the rights the law gives you as a consumer. The purchase adds no other content: the game is the same, without ads.
 
 ## Intellectual Property
 
@@ -41,11 +47,11 @@ The App, including its design, artwork, sounds, code and text, belongs to Inflex
 
 ## Availability and Updates
 
-We may update, change or stop offering the App, in whole or in part, at any time, for example to fix bugs, add features or comply with the law. We do not guarantee that the App will always be available or free of errors.
+We may update, change or stop offering the App, in whole or in part, at any time, for example to fix bugs, add features or comply with the law. We do not guarantee that the App will always be available or free of errors. If you change device or uninstall the App, your games and statistics cannot be recovered; only the purchase can, through "Restore purchases".
 
 ## Liability
 
-The App is provided free of charge and "as is". To the extent permitted by law, Inflexion AI is not liable for indirect losses, for the loss of data stored on your device (such as a game in progress, statistics or settings), or for interruptions of the App.
+The App is provided "as is". To the extent permitted by law, Inflexion AI is not liable for indirect losses, for the loss of data stored on your device (such as a game in progress, statistics or settings), or for interruptions of the App.
 
 Nothing in these Terms limits our liability where the law does not allow it, or affects the rights you have as a consumer under applicable law.
 
