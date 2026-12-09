@@ -33,7 +33,7 @@ Every puzzle in the App has a single solution, checked by a program. Hints are f
 
 ## Privacy
 
-The App shows interstitial ads through Google AdMob until you remove them; the App itself sends no data. How ad-related data is handled is explained in our [Privacy Policy](/rami/privacy/).
+The App shows interstitial ads through Google AdMob until you remove them; the App itself sends no data. How ad-related data is handled is explained in our [Privacy Policy](/fils/privacy/).
 
 ## In-app Purchase "Remove ads"
 

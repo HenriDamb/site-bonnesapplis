@@ -33,7 +33,7 @@ Chaque puzzle de l'Application a une seule solution, vérifiée par un programme
 
 ## Confidentialité
 
-L'Application affiche des publicités interstitielles via Google AdMob tant que vous ne les avez pas retirées ; l'Application elle-même n'envoie aucune donnée. Le traitement des données liées à la publicité est expliqué dans notre [politique de confidentialité](/rami/privacy/).
+L'Application affiche des publicités interstitielles via Google AdMob tant que vous ne les avez pas retirées ; l'Application elle-même n'envoie aucune donnée. Le traitement des données liées à la publicité est expliqué dans notre [politique de confidentialité](/fils/privacy/).
 
 ## Achat intégré « Retirer les publicités »
 
