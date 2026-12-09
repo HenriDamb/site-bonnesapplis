@@ -133,6 +133,7 @@
       {"title": {"fr": "Le site", "en": "The site"}, "links": [
         {"home": "philosophie", "label": {"fr": "Notre philosophie", "en": "Our approach"}},
         {"page": "legal"},
+        {"url": "https://www.facebook.com/bonnesapplis.fr", "label": {"fr": "Suivez-nous sur Facebook", "en": "Follow us on Facebook"}},
         {"languages": true}
       ]}
     ]
