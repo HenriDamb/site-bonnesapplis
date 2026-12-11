@@ -181,11 +181,15 @@ p.soon { background: var(--band); border-radius: 1.25rem; padding: 1.25rem 1.5re
 .card a.store:hover { background: var(--band); color: var(--ink); }
 
 /* Rules page: the app block, the rules, tables. */
-.app { display: flex; gap: 1.25rem; align-items: flex-start; background: var(--band); border-radius: 1.25rem; padding: 1.25rem; margin: 2rem 0; }
-@media (max-width: 29.99rem) { .app { flex-direction: column; gap: 0.9rem; } }
-@media (min-width: 40rem) { .app { padding: 1.5rem 1.75rem; } }
-.app .icon { width: 5rem; height: 5rem; }
-.app > div { min-width: 0; }
+.app { display: grid; grid-template-columns: auto 1fr; column-gap: 0.9rem; align-content: start; align-items: center; background: var(--band); border-radius: 1rem; padding: 0.9rem; margin: 1rem 0 1.75rem; }
+@media (min-width: 40rem) { .app { padding: 1.1rem 1.25rem; } }
+.app > div { display: contents; }
+.app .icon { grid-column: 1; width: 3.75rem; height: 3.75rem; }
+.app.bottom .icon { grid-row: 1 / span 2; }
+.app p { grid-column: 2; min-width: 0; }
+.app p.stores, .app p.more { grid-column: 1 / -1; }
+.app .stores { flex-wrap: nowrap; margin-top: 0.75rem; }
+.app a.store { flex: 1 1 0; max-width: 13rem; justify-content: center; text-align: center; white-space: nowrap; padding: 0.6rem 0.5rem; }
 .app .app-name { font-weight: 700; font-size: 1.125rem; margin: 0 0 0.2rem; line-height: 1.35; }
 .app p { margin: 0; line-height: 1.5; }
 .app p:not(.app-name):not(.stores) { color: var(--muted); }
