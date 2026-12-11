@@ -1,6 +1,6 @@
 ---
 title: Le Mahjong — Privacy Policy
-updated: Last updated: December 1, 2026
+updated: Last updated: December 11, 2026
 ---
 
 ## Your privacy, simply explained
@@ -8,6 +8,7 @@ updated: Last updated: December 1, 2026
 - Your games, statistics and settings stay on your device.
 - No account and no server: Inflexion AI receives none of your data.
 - Ads from Google AdMob, only after a finished game, with your consent where the law requires it.
+- You can remove the ads with a one-time €2.99 « No ads » purchase, handled by Apple or Google; no data is sent to us.
 
 ## Introduction
 
@@ -20,6 +21,7 @@ The short version: the game itself runs entirely on your device and works offlin
 The App stores only the following on your device:
 
 - **Your game in progress, your statistics (levels finished, games won, best times, daily streak, assists used), your daily challenge results and your settings**. They are stored locally, in the app's storage, and are never sent anywhere.
+- **The state of your "Remove ads" purchase** (bought or not), so that no ad is shown once you have bought it.
 
 You can delete this data at any time by uninstalling the App.
 

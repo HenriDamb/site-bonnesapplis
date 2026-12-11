@@ -1,6 +1,6 @@
 ---
 title: Le Démineur — Politique de confidentialité
-updated: Dernière mise à jour : 6 décembre 2026
+updated: Dernière mise à jour : 11 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -8,6 +8,7 @@ updated: Dernière mise à jour : 6 décembre 2026
 - Vos parties, statistiques et réglages restent sur votre appareil.
 - L'Application elle-même n'envoie rien. Seul le logiciel publicitaire de Google se connecte au réseau, pour afficher les annonces.
 - Des publicités via Google AdMob à la fin d'une partie, avec votre consentement lorsque la loi l'exige.
+- Vous pouvez retirer les publicités pour 2,99 € par un achat unique « Sans publicité », traité par Apple ou Google ; aucune donnée ne nous est transmise.
 
 ## Introduction
 
@@ -20,6 +21,7 @@ En bref : le jeu lui-même fonctionne sur votre appareil et Inflexion AI ne coll
 L'Application ne conserve sur votre appareil que ce qui suit :
 
 - **Votre partie en cours, les grilles déjà jouées, vos résultats et votre série de la grille du jour, vos statistiques et vos réglages** (langue, apparence, mode sans hasard, commandes, accord rapide, sons, vibrations). Ils sont conservés localement, dans l'espace de stockage de l'application, et ne sont jamais envoyés nulle part.
+- **L'état de votre achat « Retirer les publicités »** (acheté ou non), pour ne plus afficher de publicité une fois l'achat fait.
 
 Vous pouvez effacer ces données à tout moment en désinstallant l'Application.
 

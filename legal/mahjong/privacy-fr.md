@@ -1,6 +1,6 @@
 ---
 title: Le Mahjong — Politique de confidentialité
-updated: Dernière mise à jour : 1er décembre 2026
+updated: Dernière mise à jour : 11 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -8,6 +8,7 @@ updated: Dernière mise à jour : 1er décembre 2026
 - Vos parties, statistiques et réglages restent sur votre appareil.
 - Ni compte ni serveur : Inflexion AI ne reçoit aucune de vos données.
 - Des publicités Google AdMob, seulement après une partie terminée, avec votre consentement quand la loi l'exige.
+- Vous pouvez retirer les publicités pour 2,99 € par un achat unique « Sans publicité », traité par Apple ou Google ; aucune donnée ne nous est transmise.
 
 ## Introduction
 
@@ -20,6 +21,7 @@ En bref : le jeu lui-même fonctionne entièrement sur votre appareil et hors li
 L'Application stocke uniquement les informations suivantes sur votre appareil :
 
 - **Votre partie en cours, vos statistiques (niveaux terminés, parties gagnées, meilleurs temps, série du défi du jour, aides utilisées), vos résultats au défi du jour et vos réglages**. Ils sont stockés localement, dans l'espace de l'application, et ne sont jamais envoyés nulle part.
+- **L'état de votre achat « Retirer les publicités »** (acheté ou non), pour ne plus afficher de publicité une fois l'achat fait.
 
 Vous pouvez supprimer ces données à tout moment en désinstallant l'Application.
 

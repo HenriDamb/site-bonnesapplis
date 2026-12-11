@@ -1,6 +1,6 @@
 ---
 title: Le Démineur — Privacy Policy
-updated: Last updated: December 6, 2026
+updated: Last updated: December 11, 2026
 ---
 
 ## Your privacy, simply explained
@@ -8,6 +8,7 @@ updated: Last updated: December 6, 2026
 - Your games, statistics and settings stay on your device.
 - The App itself sends nothing. Only Google's ad software contacts the network, to show ads.
 - Ads through Google AdMob at the end of a game, with your consent where the law requires it.
+- You can remove the ads with a one-time €2.99 « No ads » purchase, handled by Apple or Google; no data is sent to us.
 
 ## Introduction
 
@@ -20,6 +21,7 @@ The short version: the game itself runs on your device and Inflexion AI collects
 The App stores only the following on your device:
 
 - **Your game in progress, the boards you have played, your daily board results and streak, your statistics and your settings** (language, look, no-guess mode, controls, chording, sounds, haptics). They are stored locally, in the app's storage, and are never sent anywhere.
+- **The state of your "Remove ads" purchase** (bought or not), so that no ad is shown once you have bought it.
 
 You can delete this data at any time by uninstalling the App.
 
