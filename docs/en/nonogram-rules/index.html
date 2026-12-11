@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nonogram rules and solving techniques | Bonnes Applis</title>
+<meta name="description" content="Nonogram rules: fill cells from the row and column numbers to reveal a picture, with the techniques that get you through. And a free app.">
+<link rel="canonical" href="https://bonnesapplis.fr/en/nonogram-rules/">
+<link rel="alternate" hreflang="fr" href="https://bonnesapplis.fr/regles-du-nonogramme/">
+<link rel="alternate" hreflang="en" href="https://bonnesapplis.fr/en/nonogram-rules/">
+<link rel="alternate" hreflang="x-default" href="https://bonnesapplis.fr/regles-du-nonogramme/">
+<meta property="og:title" content="Nonogram rules and solving techniques | Bonnes Applis">
+<meta property="og:description" content="Nonogram rules: fill cells from the row and column numbers to reveal a picture, with the techniques that get you through. And a free app.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bonnesapplis.fr/en/nonogram-rules/">
+<meta property="og:site_name" content="Bonnes Applis">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/logo/favicon-48.png">
+<link rel="apple-touch-icon" href="/logo/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Pixel Mystère","description":"Numbers hide a picture: uncover it cell by cell.","operatingSystem":"iOS, Android","applicationCategory":"GameApplication","inLanguage":"en","url":"https://bonnesapplis.fr/en/nonogram-rules/","image":"https://bonnesapplis.fr/icons/pixelmystere.png","installUrl":["https://apps.apple.com/app/id6844102624","https://play.google.com/store/apps/details?id=com.inflexionai.pixelmystere"],"downloadUrl":["https://apps.apple.com/app/id6844102624","https://play.google.com/store/apps/details?id=com.inflexionai.pixelmystere"],"sameAs":["https://apps.apple.com/app/id6844102624","https://play.google.com/store/apps/details?id=com.inflexionai.pixelmystere"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Inflexion-AI","url":"https://www.inflexion-ai.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bonnesapplis.fr/en/"},{"@type":"ListItem","position":2,"name":"Games","item":"https://bonnesapplis.fr/en/games/"},{"@type":"ListItem","position":3,"name":"Nonogram rules","item":"https://bonnesapplis.fr/en/nonogram-rules/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do you ever have to guess?","acceptedAnswer":{"@type":"Answer","text":"No: every picture in the app has a single solution and is solved by logic."}},{"@type":"Question","name":"What does the \"Hint\" button do?","acceptedAnswer":{"@type":"Answer","text":"It points to a safe cell, names the technique and says why it works there."}},{"@type":"Question","name":"Does the app work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes, with no account: your grids and statistics stay on your phone."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/en/"><img class="brand-logo" src="/logo/logo-96.png" alt="" aria-hidden="true" width="40" height="40">Bonnes Applis</a>
+<nav aria-label="Main menu"><a href="/en/games/">Games</a>
+<a href="/en/useful-apps/">Useful apps</a>
+<a href="/en/#philosophie">How we make them</a>
+<a href="/regles-du-nonogramme/" hreflang="fr" lang="fr">FR<span class="sr"> – Français</span></a></nav>
+</div></header>
+<main id="main" class="wrap article rules-page">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">Home</a> › <a href="/en/games/">Games</a> › <span aria-current="page">Nonogram rules</span></nav>
+<h1>Nonogram rules</h1>
+<p>A <strong>nonogram</strong> is a logic puzzle where numbers hide a picture. You fill in the right cells from the clues on the rows and columns, and the drawing appears.</p>
+<p>Pixel Mystère has <strong>120 pictures</strong>, from 5×5 to 20×20, in five levels. Every picture has a single solution and is solved by logic.</p>
+<aside class="app top" aria-label="Pixel Mystère">
+<img class="icon" src="/icons/pixelmystere.png" width="80" height="80" alt="Pixel Mystère app icon">
+<div>
+<p class="app-name">Play on your phone: Pixel Mystère</p>
+<p>Numbers hide a picture: uncover it cell by cell.</p>
+<p class="stores"><a class="store apple" href="https://apps.apple.com/app/id6844102624" rel="noopener">Download on the App Store<span class="sr"> – Pixel Mystère</span></a>
+<a class="store play" href="https://play.google.com/store/apps/details?id=com.inflexionai.pixelmystere" rel="noopener">Get it on Google Play<span class="sr"> – Pixel Mystère</span></a></p>
+</div>
+</aside>
+
+
+<section>
+<h2>The rules</h2>
+<ul>
+<li>Every row and column gives the <strong>lengths of its runs</strong> of filled cells, in order, with <strong>at least one empty cell</strong> between them.</li>
+<li>Fill the cells that satisfy every clue: together they draw a picture.</li>
+<li>Cross out the cells you know stay empty.</li>
+</ul>
+</section>
+<section>
+<h2>The techniques</h2>
+<ul>
+<li><strong>Overlap</strong>: a block is longer than half the space it can take, so its middle cells are filled in every arrangement.</li>
+<li><strong>Finished line</strong>: every block of the line is placed, the rest is empty.</li>
+<li><strong>Edge</strong>: a block against an edge or a cross ends there, and the next cell is empty.</li>
+<li><strong>Finished block</strong>: the cells right before and after it are empty.</li>
+<li><strong>Too small gap</strong>: a gap too short for even the smallest block is empty.</li>
+<li><strong>Out of reach</strong>: if no block can reach a cell, it stays empty.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Frequently asked questions</h2>
+<h3>Do you ever have to guess?</h3>
+<p>No: every picture in the app has <strong>a single solution</strong> and is solved by logic.</p>
+<h3>What does the &quot;Hint&quot; button do?</h3>
+<p>It points to a <strong>safe cell</strong>, names the technique and says why it works there.</p>
+<h3>Does the app work offline?</h3>
+<p>Yes, with no account: your grids and statistics stay on your phone.</p>
+</section>
+<aside class="app bottom" aria-label="Pixel Mystère">
+<img class="icon" src="/icons/pixelmystere.png" width="80" height="80" alt="Pixel Mystère app icon">
+<div>
+<p class="app-name"><strong>Pixel Mystère</strong></p>
+<p>Numbers hide a picture: uncover it cell by cell.</p>
+<p class="stores"><a class="store apple" href="https://apps.apple.com/app/id6844102624" rel="noopener">Download on the App Store<span class="sr"> – Pixel Mystère</span></a>
+<a class="store play" href="https://play.google.com/store/apps/details?id=com.inflexionai.pixelmystere" rel="noopener">Get it on Google Play<span class="sr"> – Pixel Mystère</span></a></p>
+<p class="more"><a href="/pixelmystere/#en">Pixel Mystère: the app page</a></p>
+</div>
+</aside>
+<section class="related">
+<h2>More solitaire and puzzles</h2>
+<ul class="tiles">
+<li><a href="/en/potion-sort-rules/"><img class="icon" src="/icons/fioles.png" width="64" height="64" alt="Potion Shelf app icon"><span><strong>Potion Shelf</strong><br><span class="line">Sort the potions by colour, with help that is always free.</span></span></a></li>
+<li><a href="/en/klondike-solitaire-rules/"><img class="icon" src="/icons/solitaire.png" width="64" height="64" alt="Le Solitaire app icon"><span><strong>Le Solitaire</strong><br><span class="line">The classic patience, Klondike.</span></span></a></li>
+<li><a href="/en/mahjong-solitaire-rules/"><img class="icon" src="/icons/mahjong.png" width="64" height="64" alt="Le Mahjong app icon"><span><strong>Le Mahjong</strong><br><span class="line">A calm Mahjong solitaire where every board can be won, in large print if you like.</span></span></a></li>
+</ul>
+</section>
+</main>
+<footer class="site"><div class="wrap">
+<p class="app-legal"><a href="/pixelmystere/">Pixel Mystère</a>: <a href="/pixelmystere/privacy/#en">Privacy</a> · <a href="/pixelmystere/terms/#en">Terms of use</a></p>
+<div class="footer-grid">
+<div class="footer-brand">
+<p class="footer-name"><a href="/en/">Bonnes Applis</a></p>
+<p>Simple, good-looking games and apps that respect you: free, no account, offline.</p>
+</div>
+<div class="footer-col">
+<p class="footer-heading">Games</p>
+<ul>
+<li><a href="/en/games/">All games</a></li>
+<li><a href="/en/games/#dice-games">Dice games</a></li>
+<li><a href="/en/games/#card-games">Card games</a></li>
+<li><a href="/en/games/#board-games">Board games</a></li>
+<li><a href="/en/games/#solitaire-and-puzzles">Solitaire and puzzles</a></li>
+<li><a href="/en/games/#arcade">Arcade</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<p class="footer-heading">Useful apps</p>
+<ul>
+<li><a href="/en/useful-apps/">Our useful apps</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<p class="footer-heading">The site</p>
+<ul>
+<li><a href="/en/#philosophie">Our approach</a></li>
+<li><a href="/en/legal-notice/">Legal notice</a></li>
+<li><a href="https://www.facebook.com/bonnesapplis.fr" rel="noopener">Follow us on Facebook</a></li>
+<li><a href="/regles-du-nonogramme/" hreflang="fr" lang="fr">Français</a></li>
+<li><span aria-current="true" lang="en">English</span></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p class="publisher">Bonnes Applis is a site published by <a href="https://www.inflexion-ai.com/">Inflexion-AI</a> · SIREN 108 232 364 · <a href="/en/legal-notice/">Legal notice</a></p>
+<p>This site sets no cookies and loads nothing from another site.</p>
+</div>
+</div></footer>
+</body>
+</html>

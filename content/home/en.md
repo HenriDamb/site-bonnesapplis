@@ -17,7 +17,7 @@ The classics everyone knows, made the way you expect them, without the usual sma
 
 ### Few ads, never during play
 
-A full-screen ad now and then, at the end of a game. Never in the middle of a game, no banner, no video to watch before you can go on, no coins and no virtual currency.
+A full-screen ad now and then, at the end of a game. Never in the middle of a game (and in the useful apps, never while you are typing), no banner, no video to watch before you can go on, no coins and no virtual currency.
 
 ### Luck with no hidden tricks
 

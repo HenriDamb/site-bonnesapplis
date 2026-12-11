@@ -7,7 +7,7 @@ summary: The great classics, with their real rules.
 cta: Discover the games
 more: All games
 ---
-The games of all time, on your phone: dice games, board games, solitaire, puzzles and small arcade games. Each one follows its real rules, and house variants are chosen in the settings.
+The games of all time, on your phone: dice games, card games, board games, solitaire, puzzles and small arcade games. Each one follows its real rules, and house variants are chosen in the settings.
 
 All are free, with no account, and play offline. Ads stay rare and never come during a game; your statistics and your game in progress stay on your phone.
 

@@ -17,7 +17,7 @@ Les classiques que tout le monde connaît, faits comme on les attend, sans les p
 
 ### Peu de publicité, jamais pendant le jeu
 
-Une publicité plein écran de temps en temps, à la fin d'une partie. Jamais en pleine partie, pas de bannière, pas de vidéo à regarder pour continuer, ni pièces ni monnaie virtuelle.
+Une publicité plein écran de temps en temps, à la fin d'une partie. Jamais en pleine partie (et dans les applis pratiques, jamais pendant la saisie), pas de bannière, pas de vidéo à regarder pour continuer, ni pièces ni monnaie virtuelle.
 
 ### Un hasard sans surprise cachée
 

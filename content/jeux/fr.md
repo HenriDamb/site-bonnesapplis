@@ -7,7 +7,7 @@ summary: Les grands classiques, avec leurs vraies règles.
 cta: Découvrir les jeux
 more: Tous les jeux
 ---
-Les jeux de toujours, sur votre téléphone : jeux de dés, jeux de plateau, réussites, casse-têtes et petits jeux d'arcade. Chacun suit ses vraies règles, et les variantes se choisissent dans les réglages.
+Les jeux de toujours, sur votre téléphone : jeux de dés, jeux de cartes, jeux de plateau, réussites, casse-têtes et petits jeux d'arcade. Chacun suit ses vraies règles, et les variantes se choisissent dans les réglages.
 
 Tous sont gratuits, sans compte et jouables hors ligne. La publicité reste rare et n'arrive jamais pendant une partie ; vos statistiques et votre partie en cours restent sur votre téléphone.
 
