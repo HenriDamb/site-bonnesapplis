@@ -1,6 +1,6 @@
 ---
 title: Quatre en ligne — Privacy Policy
-updated: Last updated: December 7, 2026
+updated: Last updated: December 11, 2026
 ---
 
 ## Your privacy, simply explained
@@ -8,24 +8,26 @@ updated: Last updated: December 7, 2026
 - Your games, your daily results, your statistics and your settings stay on your device.
 - The App itself sends nothing. Only Google's ad software contacts the network, to show ads.
 - Ads through Google AdMob at the end of a game, with your consent where the law requires it.
+- You can remove the ads with a one-time €2.99 « No ads » purchase, handled by Apple or Google; no data is sent to us.
 
 ## Introduction
 
 Quatre en ligne ("the App", "the Game") is developed and operated by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France. This Privacy Policy explains how the App handles your information on Android and iOS.
 
-The short version: the game itself runs on your device and Inflexion AI collects nothing. From version 1.1, the free app is funded by interstitial ads provided by Google AdMob, which collects some data to show ads, as described below.
+The short version: the game itself runs on your device and Inflexion AI collects nothing. From version 1.1, the free App is funded by interstitial ads provided by Google AdMob, which collects some data to show ads, as described below.
 
 ## Information Stored Locally
 
 The App stores only the following on your device:
 
 - **Your game in progress, your daily puzzle results and streak, your statistics and your settings** (language, sounds, haptics, the first names you may type for the two players, the last level played and who starts). They are stored locally, in the app's storage, and are never sent anywhere. The first names are used only to show whose turn it is.
+- **The state of your "Remove ads" purchase** (bought or not), so that no ad is shown once you have bought it.
 
 You can delete this data at any time by uninstalling the App.
 
 ## Advertising
 
-From version 1.1, the App shows a full-screen (interstitial) ad at the end of a game, never during a game. Ads are served by Google AdMob, provided by Google Ireland Limited for users in the European Economic Area, the UK and Switzerland, and by Google LLC elsewhere.
+From version 1.1, the App shows a full-screen (interstitial) ad at the end of a game, never during a game, never after the very first one you finish, and at most once every 5 minutes of play. Ads are served by Google AdMob, provided by Google Ireland Limited for users in the European Economic Area, the UK and Switzerland, and by Google LLC elsewhere.
 
 The App itself sends nothing: it has no account, sign-in or form, and your games, statistics and settings stay on your device. Inflexion AI does not receive any of the data Google collects.
 

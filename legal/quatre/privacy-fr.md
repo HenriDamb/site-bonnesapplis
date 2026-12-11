@@ -1,6 +1,6 @@
 ---
 title: Quatre en ligne — Politique de confidentialité
-updated: Dernière mise à jour : 7 décembre 2026
+updated: Dernière mise à jour : 11 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -8,24 +8,26 @@ updated: Dernière mise à jour : 7 décembre 2026
 - Vos parties, vos résultats du jour, vos statistiques et vos réglages restent sur votre appareil.
 - L'Application elle-même n'envoie rien. Seul le logiciel publicitaire de Google se connecte au réseau, pour afficher les annonces.
 - Des publicités via Google AdMob à la fin d'une partie, avec votre consentement lorsque la loi l'exige.
+- Vous pouvez retirer les publicités pour 2,99 € par un achat unique « Sans publicité », traité par Apple ou Google ; aucune donnée ne nous est transmise.
 
 ## Introduction
 
 Quatre en ligne (« l'Application », « le Jeu ») est développé et exploité par Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France. Cette politique de confidentialité explique comment l'Application traite vos informations sur Android et iOS.
 
-En bref : le jeu lui-même fonctionne sur votre appareil et Inflexion AI ne collecte rien. À partir de la version 1.1, l'application gratuite est financée par des publicités interstitielles fournies par Google AdMob, qui collecte certaines données pour afficher les annonces, comme décrit ci-dessous.
+En bref : le jeu lui-même fonctionne sur votre appareil et Inflexion AI ne collecte rien. À partir de la version 1.1, l'Application gratuite est financée par des publicités interstitielles fournies par Google AdMob, qui collecte certaines données pour afficher les annonces, comme décrit ci-dessous.
 
 ## Informations conservées sur votre appareil
 
 L'Application ne conserve sur votre appareil que ce qui suit :
 
 - **Votre partie en cours, vos résultats et votre série de l'énigme du jour, vos statistiques et vos réglages** (langue, sons, vibrations, les prénoms que vous pouvez saisir pour les deux joueurs, le dernier niveau joué et qui commence). Ils sont conservés localement, dans l'espace de stockage de l'application, et ne sont jamais envoyés nulle part. Les prénoms servent seulement à indiquer à qui c'est le tour.
+- **L'état de votre achat « Retirer les publicités »** (acheté ou non), pour ne plus afficher de publicité une fois l'achat fait.
 
 Vous pouvez effacer ces données à tout moment en désinstallant l'Application.
 
 ## Publicité
 
-À partir de la version 1.1, l'Application affiche une publicité plein écran (interstitielle) à la fin d'une partie, jamais pendant une partie. Les annonces sont fournies par Google AdMob, proposé par Google Ireland Limited pour les utilisateurs de l'Espace économique européen, du Royaume-Uni et de la Suisse, et par Google LLC ailleurs.
+À partir de la version 1.1, l'Application affiche une publicité plein écran (interstitielle) à la fin d'une partie, jamais pendant une partie, jamais après la toute première que vous terminez et au plus une fois toutes les 5 minutes de jeu. Les annonces sont fournies par Google AdMob, proposé par Google Ireland Limited pour les utilisateurs de l'Espace économique européen, du Royaume-Uni et de la Suisse, et par Google LLC ailleurs.
 
 L'Application elle-même n'envoie rien : elle n'a ni compte, ni connexion, ni formulaire, et vos parties, statistiques et réglages restent sur votre appareil. Inflexion AI ne reçoit aucune des données collectées par Google.
 
