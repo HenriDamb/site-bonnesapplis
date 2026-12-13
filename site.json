@@ -143,6 +143,7 @@
         {"home": "philosophie", "label": {"fr": "Notre philosophie", "en": "Our approach"}},
         {"page": "legal"},
         {"url": "https://www.facebook.com/bonnesapplis.fr", "icon": "facebook", "label": {"fr": "Suivez-nous sur Facebook", "en": "Follow us on Facebook"}},
+        {"url": "https://www.youtube.com/@LesBonnesApplis", "icon": "youtube", "label": {"fr": "Notre chaîne YouTube", "en": "Our YouTube channel"}},
         {"languages": true}
       ]}
     ]
