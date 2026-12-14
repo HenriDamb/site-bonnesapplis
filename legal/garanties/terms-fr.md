@@ -1,6 +1,6 @@
 ---
 title: Track Garantie — Conditions d'utilisation
-updated: Dernière mise à jour : 7 décembre 2026
+updated: Dernière mise à jour : 14 décembre 2026
 ---
 
 ## À propos de ces conditions
@@ -11,7 +11,7 @@ En téléchargeant ou en utilisant l'Application, vous acceptez ces conditions. 
 
 ## Licence d'utilisation
 
-L'Application est gratuite. Nous vous accordons une licence personnelle, non exclusive, non transférable et révocable pour l'utiliser pour vos propres achats, sur tout appareil que vous possédez ou contrôlez.
+L'Application est gratuite. Nous vous accordons une licence personnelle, non exclusive, non transférable et révocable pour l'utiliser pour vos propres achats, sur tout appareil que vous possédez ou contrôlez. Un achat intégré facultatif, « Retirer les publicités » (2,99 €, paiement unique), est réglé auprès de l'App Store ou de Google Play.
 
 Si vous avez téléchargé l'Application sur l'App Store d'Apple ou sur Google Play, les conditions propres à cette boutique s'appliquent aussi, notamment, sur iOS, le contrat de licence standard d'Apple. Apple et Google ne sont pas parties à ces conditions et ne sont pas responsables de l'Application ni de son assistance.
 
@@ -29,7 +29,7 @@ Track Garantie vous aide à garder vos tickets et à compter les jours jusqu'à 
 
 ## Confidentialité
 
-L'Application ne contient pas de publicité et n'envoie aucune donnée. Le traitement des informations conservées sur votre appareil est expliqué dans notre [politique de confidentialité](/garanties/privacy/).
+À partir de la version 1.1, l'Application affiche des publicités interstitielles via Google AdMob ; l'Application elle-même n'envoie aucune donnée. Le traitement des données liées à la publicité est expliqué dans notre [politique de confidentialité](/garanties/privacy/).
 
 ## Propriété intellectuelle
 

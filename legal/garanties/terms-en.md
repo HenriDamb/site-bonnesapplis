@@ -1,6 +1,6 @@
 ---
 title: Track Warranty — Terms of Use
-updated: Last updated: December 7, 2026
+updated: Last updated: December 14, 2026
 ---
 
 ## About These Terms
@@ -11,7 +11,7 @@ By downloading or using the App, you agree to these Terms. If you do not agree, 
 
 ## Licence to Use the App
 
-The App is free. We grant you a personal, non-exclusive, non-transferable and revocable licence to use it for your own purchases, on any device you own or control.
+The App is free. We grant you a personal, non-exclusive, non-transferable and revocable licence to use it for your own purchases, on any device you own or control. An optional in-app purchase, "Remove ads" (€2.99, one-time), is paid through the App Store or Google Play.
 
 If you downloaded the App from the Apple App Store or Google Play, that store's own terms also apply, including, on iOS, Apple's Standard End User Licence Agreement. Apple and Google are not parties to these Terms and are not responsible for the App or its support.
 
@@ -29,7 +29,7 @@ Track Warranty helps you keep your receipts and count the days until a warranty 
 
 ## Privacy
 
-The App contains no ads and sends no data. How the information stored on your device is handled is explained in our [Privacy Policy](/garanties/privacy/).
+From version 1.1, the App shows interstitial ads through Google AdMob; the App itself sends no data. How advertising-related data is handled is explained in our [Privacy Policy](/garanties/privacy/).
 
 ## Intellectual Property
 
