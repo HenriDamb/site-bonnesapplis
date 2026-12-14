@@ -1,6 +1,6 @@
 ---
 title: Pixel Mystère — Conditions d'utilisation
-updated: Dernière mise à jour : 7 décembre 2026
+updated: Dernière mise à jour : 14 décembre 2026
 ---
 
 ## À propos de ces conditions
@@ -25,11 +25,11 @@ Vous vous engagez à ne pas :
 
 ## Divertissement uniquement
 
-Pixel Mystère est un jeu de logique auquel on joue pour s'amuser : on retrouve une image cachée à partir des nombres indiqués en marge de la grille. L'Application ne comporte ni argent réel, ni pari, ni gain d'aucune sorte.
+Pixel Mystère est un jeu de logique auquel on joue pour s'amuser : on retrouve une image cachée à partir des nombres indiqués en marge de la grille. L'Application ne comporte ni argent réel, ni pari, ni gain d'aucune sorte. Le seul achat est l'achat intégré facultatif « Retirer les publicités » (2,99 €, paiement unique), réglé auprès de l'App Store ou de Google Play.
 
 ## Confidentialité
 
-L'Application ne contient pas de publicité et n'envoie aucune donnée. Le traitement des informations conservées sur votre appareil est expliqué dans notre [politique de confidentialité](/pixelmystere/privacy/).
+À partir de la version 1.1, l'Application affiche des publicités interstitielles via Google AdMob ; l'Application elle-même n'envoie aucune donnée. Le traitement des données liées à la publicité est expliqué dans notre [politique de confidentialité](/pixelmystere/privacy/).
 
 ## Propriété intellectuelle
 

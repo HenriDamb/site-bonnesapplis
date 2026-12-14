@@ -1,6 +1,6 @@
 ---
 title: Pixel Mystère — Terms of Use
-updated: Last updated: December 7, 2026
+updated: Last updated: December 14, 2026
 ---
 
 ## About These Terms
@@ -25,11 +25,11 @@ You agree not to:
 
 ## Entertainment Only
 
-Pixel Mystère is a logic puzzle played for fun: you uncover a hidden picture from the numbers given beside the grid. The App involves no real money, no betting and no prizes of any kind.
+Pixel Mystère is a logic puzzle played for fun: you uncover a hidden picture from the numbers given beside the grid. The App involves no real money, no betting and no prizes of any kind. The only purchase is the optional in-app purchase "Remove ads" (€2.99, one-time), paid through the App Store or Google Play.
 
 ## Privacy
 
-The App contains no ads and sends no data. How the information stored on your device is handled is explained in our [Privacy Policy](/pixelmystere/privacy/).
+From version 1.1, the App shows interstitial ads through Google AdMob; the App itself sends no data. How advertising-related data is handled is explained in our [Privacy Policy](/pixelmystere/privacy/).
 
 ## Intellectual Property
 
