@@ -1,6 +1,6 @@
 ---
 title: Potion sort puzzle: the rules | Bonnes Applis
-description: Potion sort rules: pour colours from vial to vial until each holds just one. Potion Shelf, a free app on Google Play, with every level solvable.
+description: Potion sort rules: pour colours from vial to vial until each holds just one. Potion Shelf, a free app for iPhone and Android, with every level solvable.
 h1: Potion sort: the rules
 ---
 **Potion Shelf** is a sorting puzzle: you pour layers of colour from one vial to another until **each vial holds just one**. No account, no timer, and playable offline.

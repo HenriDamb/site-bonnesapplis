@@ -75,7 +75,7 @@ Les joueurs qui n'ont pas de fiche à l'issue de la charge sortent alors du jeu 
 <tr><td>18</td><td>664</td><td>1</td><td>-</td></tr>
 <tr><td>19 à 54</td><td>...</td><td>1</td><td>-</td></tr>
 <tr><td>55</td><td>322</td><td>1</td><td>-</td></tr>
-<tr><td>56</td><td>221</td><td>1</td><td>nénette</td></tr>
+<tr><td>56</td><td>221</td><td>≥2</td><td>nénette</td></tr>
 </tbody></table></div>
 <p>Note : s'il reste 10 fiches ou moins à distribuer à la charge, la
 combinaison 421 vaut toutes les fiches sauf une.</p>
@@ -105,11 +105,19 @@ s'ils sont satisfaits de leur combinaison).</li>
 forte donne autant de fiches que la valeur de sa combinaison au
 joueur ayant la combinaison la plus faible, cf. table des
 combinaisons.</li>
-<li>En cas d'égalité entre les deux joueurs ayant le plus mauvais score,
-il y a « main chaude ». Le dernier joueur décide si c'est « pour ce
-qui est » (le nombre de fiches de la combinaison la plus forte
-existante) ou « ce qui vient » (le nombre de fiches de la
-combinaison la plus forte à venir entre les deux joueurs).</li>
+<li>En cas d'égalité entre les joueurs ayant le plus mauvais score,
+il y a « main chaude ». Le dernier joueur du tour décide si c'est
+« pour ce qui est » (le nombre de fiches de la combinaison la plus
+forte existante) ou « ce qui vient » (le nombre de fiches de la
+combinaison la plus forte à venir entre les joueurs à égalité). Les
+joueurs à égalité relancent alors les trois dés une seule fois, et
+le plus faible reçoit les fiches.</li>
+<li>Pendant la décharge, il y a aussi « main chaude » en cas d'égalité
+entre les joueurs ayant le meilleur score : ils relancent de la
+même façon, une seule fois, pour savoir lequel donne les fiches au
+plus faible.</li>
+<li>Si les joueurs qui relancent sont encore à égalité, ceux qui le
+sont relancent à nouveau, et le choix déjà fait reste valable.</li>
 </ul>
 <hr>
 <h3>4. Combinaisons</h3>
@@ -132,8 +140,11 @@ Remarque : 6, 5, 4 sera plus fort que 3, 2, 1.</li>
 <li>Toutes les autres combinaisons ne valent que 1 fiche. On les classe
 grâce au chiffre le plus fort, puis le deuxième et le troisième. Cf.
 table des combinaisons.</li>
-<li>La « nénette » est la combinaison 2, 2, 1. c'est la plus faible de
-toutes et celui qui la fait reçoit d'office 2 fiches. 𝑃 = 1⁄72</li>
+<li>La « nénette » est la combinaison 2, 2, 1. C'est la plus faible de
+toutes, et celui qui la fait reçoit les fiches de la combinaison la
+plus forte du tour (6 face à un 666, 10 face à un 421, ou toutes
+sauf une à la charge s'il en reste 10 ou moins), et jamais moins de
+2 fiches. Seule exception : la nénette sur 421 (voir plus bas). 𝑃 = 1⁄72</li>
 </ul>
 <hr>
 <h3>5. Exceptions</h3>
@@ -150,6 +161,8 @@ joueur), le joueur à la nénette donne 1 fiche au joueur au 421.</p>
 Toutefois ce jet ne bat pas 421. S'il est fait pendant la décharge et
 que le joueur avait la main, le joueur suivant peut choisir le nombre de
 lancers.</p>
+<p>_Règle de la table réelle : dans l'application, les dés ne sortent
+jamais de la piste._</p>
 <p class="note">Ce sont les règles de l'application Le 421, telles qu'elle les applique.</p>
 </section>
 

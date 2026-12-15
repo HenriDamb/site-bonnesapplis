@@ -1,8 +1,8 @@
 ---
 title: Carnet d'entretien de la maison : appli gratuite | Bonnes Applis
-description: Entretien de la maison, appli gratuite sur Google Play : rappels pour la chaudière et les appareils, historique, coûts et factures en photo.
+description: Entretien de la maison, appli gratuite pour iPhone et Android : rappels pour la chaudière et les appareils, historique, coûts et factures en photo.
 h1: Entretien de la maison
-appDescription: Entretien de la maison, appli gratuite pour Android : rappels d'entretien, historique des interventions, coûts et factures en photo, sans compte.
+appDescription: Entretien de la maison, appli gratuite pour iPhone et Android : rappels d'entretien, historique des interventions, coûts et factures en photo, sans compte.
 ---
 **Entretien de la maison** garde la liste de ce qui demande de l'entretien chez vous, vous dit quand c'est à faire et conserve ce qui a été fait. Pas de compte : vos enregistrements restent sur votre téléphone.
 

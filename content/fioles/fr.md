@@ -1,8 +1,8 @@
 ---
 title: Tri de potions : les règles du jeu | Bonnes Applis
-description: Les règles du tri de potions : verser les couleurs d'une fiole à l'autre jusqu'à n'en avoir qu'une par fiole. Les Fioles, appli gratuite sur Google Play.
+description: Les règles du tri de potions : verser les couleurs d'une fiole à l'autre jusqu'à n'en avoir qu'une par fiole. Les Fioles, appli gratuite pour iPhone et Android.
 h1: Tri de potions : les règles du jeu
-appDescription: Les Fioles, appli gratuite pour Android : plus de 1 500 niveaux de tri de potions, tous solubles, annulation et indices gratuits, hors ligne.
+appDescription: Les Fioles, appli gratuite pour iPhone et Android : plus de 1 500 niveaux de tri de potions, tous solubles, annulation et indices gratuits, hors ligne.
 ---
 **Les Fioles** est un casse-tête de tri : on verse les couches de couleur d'une fiole à l'autre jusqu'à ce que **chaque fiole n'en contienne plus qu'une**. Pas de compte, pas de minuteur, et jouable hors ligne.
 

@@ -1,7 +1,7 @@
 ---
 name: Car Logbook
 title: Car logbook: a free app for fuel and costs | Bonnes Applis
-description: Car Logbook, a free app on Google Play: fill-ups, expenses, repairs, services, cost per kilometre and reminders, with no account.
+description: Car Logbook, a free app for iPhone and Android: fill-ups, expenses, repairs, services, cost per kilometre and reminders, with no account.
 h1: Car Logbook
 ---
 **Car Logbook** is the notebook where you write down every fill-up, expense, repair and service of your vehicles, in seconds. No account: your logbook stays on your phone.

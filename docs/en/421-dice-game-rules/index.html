@@ -75,7 +75,7 @@ Players who have no chips at the end of the charge phase are eliminated, and the
 <tr><td>18</td><td>664</td><td>1</td><td>-</td></tr>
 <tr><td>19-54</td><td>...</td><td>1</td><td>-</td></tr>
 <tr><td>55</td><td>322</td><td>1</td><td>-</td></tr>
-<tr><td>56</td><td>221</td><td>1</td><td>nenette</td></tr>
+<tr><td>56</td><td>221</td><td>≥2</td><td>nenette</td></tr>
 </tbody></table></div>
 <p>Note: if 10 chips or fewer remain to distribute during the charge phase,
 the 421 combination is worth all chips except one.</p>
@@ -105,11 +105,17 @@ if they are satisfied with their combination).</li>
 combination gives as many chips as their combination's value to
 the player with the weakest combination, see the
 combination table.</li>
-<li>In case of a tie between the two players with the worst score,
-there is a &quot;main chaude&quot; (hot hand). The last player decides
-whether it's &quot;keep current&quot; (the chip count of the current best
-combination) or &quot;new round&quot; (the chip count of the best
-combination to come between the two tied players).</li>
+<li>In case of a tie between the players with the worst score,
+there is a &quot;main chaude&quot; (hot hand). The last player of the round
+decides whether it's &quot;keep current&quot; (the chip count of the current
+best combination) or &quot;new round&quot; (the chip count of the best
+combination to come between the tied players). The tied players
+then roll all three dice once, and the weakest receives the chips.</li>
+<li>During the discharge, there is also a &quot;main chaude&quot; when the
+players with the best score are tied: they roll again the same
+way, once, to decide which of them gives the chips to the weakest.</li>
+<li>If the players rolling again are still tied, those still tied roll
+again, and the choice already made still holds.</li>
 </ul>
 <hr>
 <h3>4. Combinations</h3>
@@ -132,8 +138,11 @@ Note: 6, 5, 4 is stronger than 3, 2, 1.</li>
 <li>All other combinations are worth only 1 chip. They are ranked
 by the highest die, then the second, then the third. See the
 combination table.</li>
-<li>&quot;Nenette&quot; is the combination 2, 2, 1. It is the weakest of
-all, and the player who rolls it automatically receives 2 chips. 𝑃 = 1⁄72</li>
+<li>&quot;Nenette&quot; is the combination 2, 2, 1. It is the weakest of all,
+and the player who rolls it receives the chips of the round's
+strongest combination (6 against a 666, 10 against a 421, or all
+but one during the charge if 10 or fewer remain), and never fewer
+than 2 chips. The only exception: nenette beats 421 (see below). 𝑃 = 1⁄72</li>
 </ul>
 <hr>
 <h3>5. Exceptions</h3>
@@ -150,6 +159,7 @@ player instead gives 1 chip to the 421 player.</p>
 However, this roll does not beat 421. If it happens during the discharge
 and the player had the lead, the next player can choose the number of
 rolls.</p>
+<p>_Real-table rule: in the app, the dice never leave the track._</p>
 <p class="note">These are the rules of the Le 421 app, as it plays them.</p>
 </section>
 

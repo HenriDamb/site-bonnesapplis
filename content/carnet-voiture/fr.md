@@ -1,8 +1,8 @@
 ---
 title: Carnet d'entretien auto : appli gratuite | Bonnes Applis
-description: Carnet de la voiture, appli gratuite sur Google Play : pleins, dépenses, réparations, entretiens, coût au kilomètre et rappels, sans compte.
+description: Carnet de la voiture, appli gratuite pour iPhone et Android : pleins, dépenses, réparations, entretiens, coût au kilomètre et rappels, sans compte.
 h1: Carnet de la voiture
-appDescription: Carnet de la voiture, appli gratuite pour Android : notez pleins, dépenses et entretiens, voyez le coût au kilomètre et recevez des rappels, sans compte.
+appDescription: Carnet de la voiture, appli gratuite pour iPhone et Android : notez pleins, dépenses et entretiens, voyez le coût au kilomètre et recevez des rappels, sans compte.
 ---
 **Carnet de la voiture** est le carnet où l'on note chaque plein, chaque dépense, chaque réparation et chaque entretien de ses véhicules, en quelques secondes. Pas de compte : votre carnet reste sur votre téléphone.
 

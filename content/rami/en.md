@@ -1,6 +1,6 @@
 ---
 title: Rummy rules: Rami 51 and classic rummy | Bonnes Applis
-description: Rummy rules: sets and runs, jokers, opening with 51 points and a pure run, and how to count the score. With a free app on Google Play.
+description: Rummy rules: sets and runs, jokers, opening with 51 points and a pure run, and how to count the score. With a free app for iPhone and Android.
 h1: Rummy rules
 ---
 **Rummy** is a family card game: you draw, lay down **runs** and **sets**, add to those on the table, then discard. The first player with no cards left wins the round, and at the end of the game **the lowest total wins**.

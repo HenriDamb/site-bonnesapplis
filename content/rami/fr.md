@@ -1,8 +1,8 @@
 ---
 title: Rami : les règles du jeu de cartes | Bonnes Applis
-description: Les règles du rami : combinaisons, jokers, ouverture à 51 points avec une tierce franche, compte des points. Et une appli gratuite sur Google Play.
+description: Les règles du rami : combinaisons, jokers, ouverture à 51 points avec une tierce franche, compte des points. Et une appli gratuite pour iPhone et Android.
 h1: Les règles du rami
-appDescription: Le Rami, appli gratuite pour Android : Rami 51 ou classique, de 2 à 4 joueurs contre l'ordinateur, avec une donne par jour, sans compte et hors ligne.
+appDescription: Le Rami, appli gratuite pour iPhone et Android : Rami 51 ou classique, de 2 à 4 joueurs contre l'ordinateur, avec une donne par jour, sans compte et hors ligne.
 ---
 Le **rami** est un jeu de cartes que l'on joue en famille : on pioche, on pose des **suites** et des **brelans**, on complète ceux de la table, puis on défausse. Le premier qui n'a plus de cartes gagne la manche, et à la fin de la partie **le total le plus bas l'emporte**.
 
