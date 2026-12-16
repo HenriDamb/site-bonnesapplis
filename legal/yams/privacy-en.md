@@ -1,6 +1,6 @@
 ---
 title: Le Yam's — Privacy Policy
-updated: Last updated: November 23, 2026
+updated: Last updated: December 16, 2026
 ---
 
 ## Your privacy, simply explained
@@ -53,6 +53,10 @@ On Android, you can reset or delete your advertising ID at any time in your devi
 We restrict ads to content suitable for teens and exclude certain sensitive categories.
 
 Google processes this data as an independent controller; Inflexion AI does not receive it. To learn more, see [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites) and [Google's Privacy Policy](https://policies.google.com/privacy).
+
+## Videos of our other games
+
+From time to time, the app presents another of our games with a short video, in place of an ad. It downloads the video from our website bonnesapplis.fr (hosted by GitHub Pages), on Wi-Fi only, and keeps it on the device. As for any web page, the host then sees the phone's IP address; the app sends no personal data and Inflexion AI receives nothing.
 
 ## Your Rights
 

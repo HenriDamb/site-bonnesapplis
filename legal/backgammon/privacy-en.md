@@ -1,6 +1,6 @@
 ---
 title: Le Backgammon — Privacy Policy
-updated: Last updated: November 25, 2026
+updated: Last updated: December 16, 2026
 ---
 
 ## Your privacy, simply explained
@@ -59,6 +59,10 @@ Google processes this data as an independent controller; Inflexion AI does not r
 ## Sharing and Links
 
 When you share your daily puzzle result, the App opens your device's share menu with a one-line text; you choose whether and where to send it. The links to this policy and to the terms of use open in your browser, under that browser's own privacy rules.
+
+## Videos of our other games
+
+From time to time, the app presents another of our games with a short video, in place of an ad. It downloads the video from our website bonnesapplis.fr (hosted by GitHub Pages), on Wi-Fi only, and keeps it on the device. As for any web page, the host then sees the phone's IP address; the app sends no personal data and Inflexion AI receives nothing.
 
 ## Your Rights
 

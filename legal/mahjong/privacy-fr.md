@@ -1,6 +1,6 @@
 ---
 title: Le Mahjong — Politique de confidentialité
-updated: Dernière mise à jour : 11 décembre 2026
+updated: Dernière mise à jour : 16 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -59,6 +59,10 @@ Google traite ces données en tant que responsable de traitement indépendant ; 
 ## Partage et liens
 
 Quand vous partagez votre résultat au défi du jour, l'Application ouvre le menu de partage de votre appareil avec un court texte ; vous choisissez de l'envoyer ou non, et à qui. Les liens vers cette politique et vers les conditions d'utilisation s'ouvrent dans votre navigateur, selon les règles de confidentialité de ce navigateur.
+
+## Vidéos de nos autres jeux
+
+De temps en temps, l'application présente un autre de nos jeux avec une courte vidéo, à la place d'une publicité. Elle télécharge cette vidéo depuis notre site bonnesapplis.fr (hébergé par GitHub Pages), en Wi-Fi seulement, puis la garde sur l'appareil. Comme pour toute page web, l'hébergeur voit alors l'adresse IP du téléphone ; l'application n'envoie aucune donnée personnelle et Inflexion AI ne reçoit rien.
 
 ## Vos droits
 

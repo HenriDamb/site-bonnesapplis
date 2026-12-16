@@ -1,6 +1,6 @@
 ---
 title: Jeu de Dés 421 — Politique de confidentialité
-updated: Dernière mise à jour : 7 décembre 2026
+updated: Dernière mise à jour : 16 décembre 2026
 ---
 
 ## Votre vie privée, expliquée simplement
@@ -53,6 +53,10 @@ Sur Android, vous pouvez réinitialiser ou supprimer votre identifiant publicita
 Nous limitons les annonces à des contenus adaptés aux adolescents et excluons certaines catégories sensibles.
 
 Google traite ces données en tant que responsable de traitement indépendant ; Inflexion AI ne les reçoit pas. Pour en savoir plus, consultez [comment Google utilise les informations des applications qui utilisent ses services](https://policies.google.com/technologies/partner-sites) et les [Règles de confidentialité de Google](https://policies.google.com/privacy).
+
+## Vidéos de nos autres jeux
+
+De temps en temps, l'application présente un autre de nos jeux avec une courte vidéo, à la place d'une publicité. Elle télécharge cette vidéo depuis notre site bonnesapplis.fr (hébergé par GitHub Pages), en Wi-Fi seulement, puis la garde sur l'appareil. Comme pour toute page web, l'hébergeur voit alors l'adresse IP du téléphone ; l'application n'envoie aucune donnée personnelle et Inflexion AI ne reçoit rien.
 
 ## Vos droits
 
