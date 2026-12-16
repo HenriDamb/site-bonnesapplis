@@ -12,6 +12,7 @@
   "favicon": "logo/favicon-48.png",
   "appleTouchIcon": "logo/apple-touch-icon.png",
   "colorScheme": "light",
+  "verification": {"p:domain_verify": "162d18ff7255407d928977f4fbaee6d4"},
   "nav": [{"section": "jeux"}, {"section": "pratique"}, {"home": "philosophie", "label": {"fr": "Notre façon de faire", "en": "How we make them"}}, {"languages": "others", "short": true}],
   "homeScreens": [{"app": "yams"}, {"app": "421", "main": true}, {"app": "mosaique"}],
   "publisher": {"name": "Inflexion-AI", "siren": "108 232 364", "url": "https://www.inflexion-ai.com/"},
