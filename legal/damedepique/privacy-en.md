@@ -1,6 +1,6 @@
 ---
 title: La Dame de pique — Privacy Policy
-updated: Last updated: December 16, 2026
+updated: Last updated: December 17, 2026
 ---
 
 ## Your privacy, simply explained
@@ -51,6 +51,8 @@ Google processes this data as an independent controller. To learn more, see [how
 ## The "Remove ads" purchase
 
 The App offers a one-time €2.99 purchase ("Remove ads", not a subscription) that removes the ads. It is made only through Apple's App Store or Google Play:
+
+The « No ads » purchase is handled by Apple or Google; no data is sent to us.
 
 - Payment is handled by Apple or Google, under their own privacy rules. Inflexion AI does not see, receive or keep any payment data (card, billing address, identity).
 - On your device, the App keeps only the state of the purchase (bought or not), so that no ad is shown.

@@ -52,6 +52,8 @@ Google traite ces données en tant que responsable de traitement indépendant. P
 
 L'Application propose un achat unique de 2,99 € (« Retirer les publicités », sans abonnement) qui supprime les publicités. Il se fait uniquement par l'App Store d'Apple ou par Google Play :
 
+L'achat « Sans publicité » est traité par Apple ou Google ; aucune donnée ne nous est transmise.
+
 - Le paiement est traité par Apple ou Google, selon leurs propres règles de confidentialité. Inflexion AI ne voit, ne reçoit et ne conserve aucune donnée de paiement (carte, adresse de facturation, identité).
 - Sur votre appareil, l'Application ne conserve que l'état de l'achat (acheté ou non), pour ne plus afficher de publicité.
 - « Restaurer mes achats », dans les Réglages, demande à la boutique de confirmer votre achat, par exemple après une réinstallation ou sur un nouvel appareil, avec le même compte Apple ou Google.

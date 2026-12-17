@@ -52,6 +52,8 @@ Google processes this data as an independent controller. To learn more, see [how
 
 The App offers a one-time €2.99 purchase ("Remove ads", not a subscription) that removes the ads. It is made only through Apple's App Store or Google Play:
 
+The « No ads » purchase is handled by Apple or Google; no data is sent to us.
+
 - Payment is handled by Apple or Google, under their own privacy rules. Inflexion AI does not see, receive or keep any payment data (card, billing address, identity).
 - On your device, the App keeps only the state of the purchase (bought or not), so that no ad is shown.
 - "Restore purchases", in Settings, asks the store to confirm your purchase, for example after a reinstall or on a new device, with the same Apple or Google account.
