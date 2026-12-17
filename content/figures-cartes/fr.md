@@ -13,9 +13,9 @@ Les valets, dames et rois de nos jeux de cartes viennent des figures françaises
 
 - Couleurs remplacées par la palette de nos jeux : rouge #b52626, jaune #d9ae4c, bleu #3f4c86, noir #221e1c, blanc inchangé.
 - Contour et cadre d'origine retirés, un cadre fin redessiné au même retrait, interrompu aux coins des index, avec des coins arrondis.
-- Format de la carte passé en 2:3 ; la figure et son cadre réduits à 87 % autour du centre, pour que l'index du coin se place à côté du dessin sans le couvrir.
+- Format de la carte passé en 2:3 ; la figure gardée à sa taille d'origine, déplacée de 2,655 unités vers la gauche.
 - Noms des personnages masqués.
-- Index d'origine (lettre et symbole) retiré du dessin et remplacé par le nôtre (police Playfair Display, licence OFL, convertie en tracés).
+- Index d'origine (lettre, symbole et cartouche blanc) retiré du dessin et remplacé par le nôtre (police Playfair Display, licence OFL, convertie en tracés), posé sur la figure avec un fin liseré blanc.
 - Neuf figures légèrement tournées (de 1,5 à 4,5 degrés) pour laisser de l'espace entre la tête et le symbole du coin.
 
 ## Les fichiers modifiés (SVG)

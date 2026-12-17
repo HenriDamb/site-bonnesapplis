@@ -11,9 +11,9 @@ The jacks, queens and kings of our card games come from the French court cards d
 
 - Colours mapped to our games' palette: red #b52626, yellow #d9ae4c, blue #3f4c86, black #221e1c, white unchanged.
 - Original outline and frame removed; one thin frame redrawn at the same inset, broken at the index corners, with rounded corners.
-- Card set to a 2:3 ratio; the figure and its frame scaled to 87% about the centre, so the corner index sits beside the drawing without covering it.
+- Card set to a 2:3 ratio; the figure kept at its original size, moved 2.655 units to the left.
 - Character names hidden.
-- Original corner index (letter and suit) removed from the drawing and replaced by ours (Playfair Display, OFL licence, converted to outlines).
+- Original corner index (letter, suit and white box) removed from the drawing and replaced by ours (Playfair Display, OFL licence, converted to outlines), laid over the figure with a thin white outline.
 - Nine figures turned slightly (1.5 to 4.5 degrees) to leave room between the head and the corner symbol.
 
 ## The modified files (SVG)
