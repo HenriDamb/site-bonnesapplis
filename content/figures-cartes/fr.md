@@ -11,18 +11,24 @@ Les valets, dames et rois de nos jeux de cartes viennent des figures françaises
 
 ## Nos modifications
 
-- Couleurs remplacées par la palette de nos jeux : rouge #b52626, jaune #d9ae4c, bleu #3f4c86, noir #221e1c, blanc inchangé.
-- Contour et cadre d'origine retirés, un cadre fin redessiné au même retrait, interrompu aux coins des index, avec des coins arrondis.
-- Format de la carte passé en 2:3 ; la figure gardée à sa taille d'origine, déplacée de 2,655 unités vers la gauche.
-- Noms des personnages masqués.
-- Index d'origine (lettre, symbole et cartouche blanc) retiré du dessin et remplacé par le nôtre (police Playfair Display, licence OFL, convertie en tracés), posé sur la figure avec un fin liseré blanc.
-- Neuf figures légèrement tournées (de 1,5 à 4,5 degrés) pour laisser de l'espace entre la tête et le symbole du coin.
+- Noms des personnages et index d'origine (lettre et symbole) retirés du dessin ; rien d'autre n'est changé : couleurs d'origine, figures ni tournées ni agrandies, cadre intérieur d'origine conservé.
+- Format de la carte passé en 2:3 (161,78 × 242,67) ; la figure gardée à sa taille d'origine, déplacée de 2,655 unités vers la gauche, coins arrondis, fond blanc ; le contour de carte d'origine n'est pas repris.
+- Notre index (lettre puis symbole) ajouté en haut à gauche et, retourné, en bas à droite, par-dessus la figure et son cadre, sans boîte ni liseré : police Playfair Display (licence OFL) convertie en tracés, même taille, même place et mêmes couleurs que sur nos cartes de l'as au 10 (rouge #b52526, noir #221e1c).
+- Deux jeux : français (V D R) et anglais (J Q K), mêmes figures.
 
 ## Les fichiers modifiés (SVG)
+
+Jeu français (V D R) :
 
 - Valet : [cœur](/figures-cartes/svg/Jack_of_hearts_fr.svg) [carreau](/figures-cartes/svg/Jack_of_diamonds_fr.svg) [trèfle](/figures-cartes/svg/Jack_of_clubs_fr.svg) [pique](/figures-cartes/svg/Jack_of_spades_fr.svg)
 - Dame : [cœur](/figures-cartes/svg/Queen_of_hearts_fr.svg) [carreau](/figures-cartes/svg/Queen_of_diamonds_fr.svg) [trèfle](/figures-cartes/svg/Queen_of_clubs_fr.svg) [pique](/figures-cartes/svg/Queen_of_spades_fr.svg)
 - Roi : [cœur](/figures-cartes/svg/King_of_hearts_fr.svg) [carreau](/figures-cartes/svg/King_of_diamonds_fr.svg) [trèfle](/figures-cartes/svg/King_of_clubs_fr.svg) [pique](/figures-cartes/svg/King_of_spades_fr.svg)
+
+Jeu anglais (J Q K) :
+
+- Valet : [cœur](/figures-cartes/svg/Jack_of_hearts_en.svg) [carreau](/figures-cartes/svg/Jack_of_diamonds_en.svg) [trèfle](/figures-cartes/svg/Jack_of_clubs_en.svg) [pique](/figures-cartes/svg/Jack_of_spades_en.svg)
+- Dame : [cœur](/figures-cartes/svg/Queen_of_hearts_en.svg) [carreau](/figures-cartes/svg/Queen_of_diamonds_en.svg) [trèfle](/figures-cartes/svg/Queen_of_clubs_en.svg) [pique](/figures-cartes/svg/Queen_of_spades_en.svg)
+- Roi : [cœur](/figures-cartes/svg/King_of_hearts_en.svg) [carreau](/figures-cartes/svg/King_of_diamonds_en.svg) [trèfle](/figures-cartes/svg/King_of_clubs_en.svg) [pique](/figures-cartes/svg/King_of_spades_en.svg)
 
 ## La licence
 
