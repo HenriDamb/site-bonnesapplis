@@ -19,7 +19,7 @@ In short: the game itself runs on your device, offline, with no account and no s
 
 The App keeps only the following on your device:
 
-- **Your game in progress, your records and statistics, the daily game and whether you have started it, your settings (including the language, the computer's level, the pace, the card size, the four-colour deck, forcing yourself to play, the hint button, the left-handed hand, vibrations, sounds and the rule options) and the counter that decides when to invite you to rate the App.** They are stored locally, in the app's own storage, and are never sent anywhere.
+- **Your game in progress, your records and statistics, the daily game and whether you have started it, your settings (including the language, the computer's level, the pace, the card size, the four-colour deck, playing your forced cards yourself, the hint button, the left-handed hand, vibrations, sounds and the rule options) and the counter that decides when to invite you to rate the App.** They are stored locally, in the app's own storage, and are never sent anywhere.
 - **Advertising counters**: whether a first ad has been shown, the number of games finished and of short games since the last ad, and a short pause after the rating invitation, used only to space the ads out. They stay on your device.
 - **The state of your "Remove ads" purchase** (bought or not), so that no ad is shown once you have bought it.
 

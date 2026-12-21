@@ -19,7 +19,7 @@ En bref : le jeu lui-même fonctionne sur votre appareil, hors connexion, sans c
 
 L'Application ne conserve sur votre appareil que ce qui suit :
 
-- **Votre partie en cours, vos records et statistiques, la partie du jour et le fait de l'avoir commencée, vos réglages (dont la langue, le niveau de l'ordinateur, le rythme, la taille des cartes, le jeu en quatre couleurs, l'obligation de jouer vous-même, le bouton d'indice, la main pour gaucher, les vibrations, les sons et les options de règles) et le compteur qui décide quand vous inviter à noter l'Application.** Ils sont conservés localement, dans l'espace de stockage de l'application, et ne sont jamais envoyés nulle part.
+- **Votre partie en cours, vos records et statistiques, la partie du jour et le fait de l'avoir commencée, vos réglages (dont la langue, le niveau de l'ordinateur, le rythme, la taille des cartes, le jeu en quatre couleurs, le choix de jouer vous-même vos cartes forcées, le bouton d'indice, la main pour gaucher, les vibrations, les sons et les options de règles) et le compteur qui décide quand vous inviter à noter l'Application.** Ils sont conservés localement, dans l'espace de stockage de l'application, et ne sont jamais envoyés nulle part.
 - **Des compteurs publicitaires** : si une première publicité a déjà été affichée, le nombre de parties terminées et de parties courtes depuis la dernière, et une courte pause après l'invitation à noter, utilisés uniquement pour espacer les annonces. Ils restent sur votre appareil.
 - **L'état de votre achat « Retirer les publicités »** (acheté ou non), pour ne plus afficher de publicité une fois l'achat fait.
 
