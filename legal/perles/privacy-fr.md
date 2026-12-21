@@ -5,9 +5,9 @@ updated: Dernière mise à jour : 21 décembre 2026
 
 ## Votre vie privée, simplement
 
-- Votre partie en cours, vos statistiques, vos réglages, votre choix de langue et l'état de votre achat restent sur votre appareil. Le jeu fonctionne hors connexion.
+- Votre image en cours, vos statistiques, vos réglages, votre choix de langue et l'état de votre achat restent sur votre appareil. Le jeu fonctionne hors connexion.
 - L'Application elle-même n'envoie rien. Seul le logiciel publicitaire de Google se connecte au réseau, pour afficher les annonces.
-- Des publicités via Google AdMob à la fin de certaines parties, avec votre consentement lorsque la loi l'exige, que vous pouvez retirer pour 2,99 € par un achat unique, géré par Apple ou Google : nous ne recevons aucune donnée de paiement.
+- Des publicités via Google AdMob à la fin de certaines images, avec votre consentement lorsque la loi l'exige, que vous pouvez retirer pour 2,99 € par un achat unique, géré par Apple ou Google : nous ne recevons aucune donnée de paiement.
 
 ## Introduction
 
@@ -22,16 +22,16 @@ L'Application ne conserve sur votre appareil que ce qui suit :
 - **Vos images en cours et terminées, vos temps et statistiques, l'image du jour et son résultat, les grilles de vos propres photos, vos réglages (dont Langue, Sons, Vibrations, Colorier en glissant, Couleur suivante automatique, Signaler les erreurs, Aide à la couleur, Lignes de la grille et la taille de vos images tirées de photos) et le compteur qui décide quand vous inviter à noter l'Application.** Ils sont conservés localement, dans l'espace de stockage de l'application, et ne sont jamais envoyés nulle part.
 - **Vos photos** : « Colorier une photo » vous permet de prendre une photo avec l'appareil photo (« Prendre une photo ») ou d'en choisir une (« Choisir dans mes photos »). La photo est transformée en grille de perles sur votre appareil ; elle n'est jamais envoyée nulle part et l'Application ne la garde pas : seule sa grille (les couleurs des perles) est conservée, dans « Mes photos ». L'autorisation de l'appareil photo n'est demandée par votre appareil que si vous prenez une photo, et le sélecteur de photos ne donne à l'Application accès qu'à la photo que vous choisissez. Supprimer une image dans « Mes photos » efface sa grille.
 - **Le partage** : « Enregistrer / Partager » et le bouton « Partager » de l'image du jour ouvrent le menu de partage de votre appareil avec l'image et un court texte ; ils ne partent que là où vous le choisissez, par l'application que vous désignez, jamais par l'Application elle-même.
-- **Des compteurs publicitaires** : si une première publicité a déjà été affichée, le nombre de parties terminées et de parties courtes depuis la dernière, et une courte pause après l'invitation à noter, utilisés uniquement pour espacer les annonces. Ils restent sur votre appareil.
+- **Des compteurs publicitaires** : si une première publicité a déjà été affichée, le nombre d'images terminées et d'images rapides depuis la dernière, et une courte pause après l'invitation à noter, utilisés uniquement pour espacer les annonces. Ils restent sur votre appareil.
 - **L'état de votre achat « Retirer les publicités »** (acheté ou non), pour ne plus afficher de publicité une fois l'achat fait.
 
 Vous pouvez effacer ces données à tout moment en désinstallant l'Application. Si vous la réinstallez, « Restaurer mes achats » (dans les Réglages) retrouve votre achat auprès de la boutique.
 
 ## Publicité
 
-Tant que vous n'avez pas retiré les publicités, l'Application affiche une publicité plein écran (interstitielle) de temps à autre, lorsque vous quittez l'écran de résultat d'une partie terminée, jamais pendant une partie. Les annonces sont fournies par Google AdMob, proposé par Google Ireland Limited pour les utilisateurs de l'Espace économique européen, du Royaume-Uni et de la Suisse, et par Google LLC ailleurs.
+Tant que vous n'avez pas retiré les publicités, l'Application affiche une publicité plein écran (interstitielle) de temps à autre, lorsque vous quittez l'écran de résultat d'une image terminée, jamais pendant le coloriage. Les annonces sont fournies par Google AdMob, proposé par Google Ireland Limited pour les utilisateurs de l'Espace économique européen, du Royaume-Uni et de la Suisse, et par Google LLC ailleurs.
 
-L'Application elle-même n'envoie rien : elle n'a ni compte, ni connexion, ni formulaire, et vos parties, vos statistiques et vos réglages restent sur votre appareil. Inflexion AI ne reçoit aucune des données collectées par Google.
+L'Application elle-même n'envoie rien : elle n'a ni compte, ni connexion, ni formulaire, et vos images, vos statistiques et vos réglages restent sur votre appareil. Inflexion AI ne reçoit aucune des données collectées par Google.
 
 Pour afficher les annonces, les mesurer et lutter contre la fraude, le logiciel publicitaire de Google intégré à l'Application collecte, à des fins de publicité, d'analyse et de prévention de la fraude :
 

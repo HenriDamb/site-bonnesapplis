@@ -5,9 +5,9 @@ updated: Last updated: December 21, 2026
 
 ## Your privacy, simply explained
 
-- Your game in progress, your statistics, your settings, your language choice and the state of your purchase stay on your device. The game works offline.
+- Your picture in progress, your statistics, your settings, your language choice and the state of your purchase stay on your device. The game works offline.
 - The App itself sends nothing. Only Google's ad software contacts the network, to show ads.
-- Ads through Google AdMob at the end of some games, with your consent where the law requires it, which you can remove with a one-time €2.99 purchase handled by Apple or Google: we receive no payment data.
+- Ads through Google AdMob at the end of some pictures, with your consent where the law requires it, which you can remove with a one-time €2.99 purchase handled by Apple or Google: we receive no payment data.
 
 ## Introduction
 
@@ -22,16 +22,16 @@ The App keeps only the following on your device:
 - **Your pictures in progress and finished, your times and statistics, the daily picture and its result, the grids of your own photos, your settings (including Language, Sounds, Vibrations, Paint by dragging, Automatic next colour, Show mistakes, Colour help, Grid lines and the size of your photo pictures) and the counter that decides when to invite you to rate the App.** They are stored locally, in the app's own storage, and are never sent anywhere.
 - **Your photos**: "Colour a photo" lets you take a photo with the camera ("Take a photo") or choose one ("Choose from my photos"). The photo is turned into a bead grid on your device; it is never sent anywhere and the App does not keep it, only its grid (the colours of the beads) is stored, in "My photos". The camera permission is asked by your device only if you take a photo, and the photo picker gives the App access only to the photo you choose. Deleting a picture in "My photos" erases its grid.
 - **Sharing**: "Save / Share" and the daily picture's "Share" button open your device's share sheet with the picture and a short text; it goes only where you choose, through the app you pick, never by the App itself.
-- **Advertising counters**: whether a first ad has been shown, the number of games finished and of short games since the last ad, and a short pause after the rating invitation, used only to space the ads out. They stay on your device.
+- **Advertising counters**: whether a first ad has been shown, the number of pictures finished and of quick ones since the last ad, and a short pause after the rating invitation, used only to space the ads out. They stay on your device.
 - **The state of your "Remove ads" purchase** (bought or not), so that no ad is shown once you have bought it.
 
 You can erase this data at any time by uninstalling the App. If you reinstall it, "Restore purchases" (in Settings) finds your purchase again with the store.
 
 ## Advertising
 
-Until you remove the ads, the App shows a full-screen (interstitial) ad from time to time when you leave the result screen of a finished game, never during a game. Ads are provided by Google AdMob, offered by Google Ireland Limited to users in the European Economic Area, the United Kingdom and Switzerland, and by Google LLC elsewhere.
+Until you remove the ads, the App shows a full-screen (interstitial) ad from time to time when you leave the result screen of a finished picture, never while you colour. Ads are provided by Google AdMob, offered by Google Ireland Limited to users in the European Economic Area, the United Kingdom and Switzerland, and by Google LLC elsewhere.
 
-The App itself sends nothing: it has no account, no sign-in and no form, and your games, statistics and settings stay on your device. Inflexion AI receives none of the data collected by Google.
+The App itself sends nothing: it has no account, no sign-in and no form, and your pictures, statistics and settings stay on your device. Inflexion AI receives none of the data collected by Google.
 
 To show ads, measure them and prevent fraud, the Google advertising software built into the App collects, for advertising, analytics and fraud-prevention purposes:
 
