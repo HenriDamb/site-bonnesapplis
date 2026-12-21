@@ -1,6 +1,6 @@
 ---
 title: Pixel Mystère — Politique de confidentialité
-updated: Dernière mise à jour : 14 décembre 2026
+updated: Dernière mise à jour : 21 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -52,6 +52,10 @@ L'achat intégré « Retirer les publicités » (2,99 €, paiement unique) supp
 ## Partage et liens
 
 Quand vous partagez le résultat de l'image du jour, l'Application remet une ligne de texte à la feuille de partage de votre appareil (le numéro de l'image, le temps, les indices utilisés et votre série, jamais la solution) ; vous choisissez vous-même où l'envoyer, et rien ne quitte l'Application de lui-même. Les liens vers cette politique et vers les conditions d'utilisation s'ouvrent dans votre navigateur, selon ses propres règles de confidentialité.
+
+## Vidéos de nos autres jeux
+
+Lorsque l'application télécharge une vidéo promotionnelle de nos autres jeux (en Wi-Fi seulement), le serveur de notre site voit l'adresse IP du téléphone, comme pour toute requête web. L'application n'envoie aucun identifiant ni aucune donnée, et Inflexion AI ne reçoit rien.
 
 ## Vos droits
 

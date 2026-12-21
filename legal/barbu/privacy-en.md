@@ -62,6 +62,10 @@ The « No ads » purchase is handled by Apple or Google; no data is sent to us.
 After the purchase, the App no longer shows ads, nor asks for advertising consent in order to show them.
 
 
+## Videos of our other games
+
+When the app downloads a promotional video of our other games (on Wi-Fi only), our website's server sees the phone's IP address, as in any web request. The app sends no identifier and no data, and Inflexion AI receives nothing.
+
 ## Your rights
 
 Under the GDPR, you have the right to access, correct and erase your personal data, and to withdraw your consent at any time (in the App: Settings → Privacy and ads). Inflexion AI holds no personal data about you; requests about advertising data should therefore go to Google through the links above, those about your payment to Apple or Google, and the data kept on your device is yours to erase. You may also lodge a complaint with the [CNIL](https://www.cnil.fr).

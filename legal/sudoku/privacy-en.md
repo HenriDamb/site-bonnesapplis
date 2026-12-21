@@ -1,6 +1,6 @@
 ---
 title: Le Sudoku — Privacy Policy
-updated: Last updated: December 1, 2026
+updated: Last updated: December 21, 2026
 ---
 
 ## Your privacy, simply explained
@@ -57,6 +57,10 @@ Google processes this data as an independent controller; Inflexion AI does not r
 ## Sharing and Links
 
 When you share a result, the App opens your device's share menu with a one-line text (the date or level, your time and the hints used, never the grid); you choose whether and where to send it. The links to this policy and to the terms of use open in your browser, under that browser's own privacy rules.
+
+## Videos of our other games
+
+When the app downloads a promotional video of our other games (on Wi-Fi only), our website's server sees the phone's IP address, as in any web request. The app sends no identifier and no data, and Inflexion AI receives nothing.
 
 ## Your Rights
 

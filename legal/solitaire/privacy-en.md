@@ -1,6 +1,6 @@
 ---
 title: Le Solitaire — Privacy Policy
-updated: Last updated: November 26, 2026
+updated: Last updated: December 21, 2026
 ---
 
 ## Your privacy, simply explained
@@ -57,6 +57,10 @@ Google processes this data as an independent controller; Inflexion AI does not r
 ## Sharing and Links
 
 When you share your daily deal result, the App opens your device's share menu with a short text; you choose whether and where to send it. Any link to this policy or to the terms of use opens in your browser, under that browser's own privacy rules.
+
+## Videos of our other games
+
+When the app downloads a promotional video of our other games (on Wi-Fi only), our website's server sees the phone's IP address, as in any web request. The app sends no identifier and no data, and Inflexion AI receives nothing.
 
 ## Your Rights
 

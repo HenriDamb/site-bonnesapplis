@@ -1,6 +1,6 @@
 ---
 title: Pixel Mystère — Privacy Policy
-updated: Last updated: 14 December 2026
+updated: Last updated: December 21, 2026
 ---
 
 ## Your privacy, simply explained
@@ -52,6 +52,10 @@ The in-app purchase "Remove ads" (€2.99, one-time) removes the ads. It is paid
 ## Sharing and Links
 
 When you share the result of the daily picture, the App hands one line of text to your device's share sheet (the picture number, the time, the hints used and your streak, never the solution); you choose where to send it, and nothing leaves the App by itself. The links to this policy and to the terms of use open in your browser, under that browser's own privacy rules.
+
+## Videos of our other games
+
+When the app downloads a promotional video of our other games (on Wi-Fi only), our website's server sees the phone's IP address, as in any web request. The app sends no identifier and no data, and Inflexion AI receives nothing.
 
 ## Your Rights
 

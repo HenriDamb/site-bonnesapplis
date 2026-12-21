@@ -1,6 +1,6 @@
 ---
 title: Soleil & Lune — Politique de confidentialité
-updated: Dernière mise à jour : 11 décembre 2026
+updated: Dernière mise à jour : 21 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -62,6 +62,10 @@ Après l'achat, l'Application n'affiche plus de publicité ni ne demande de cons
 ## Partage d'un résultat
 
 L'Application peut ouvrir la feuille de partage de votre appareil avec une ligne de texte qui résume votre résultat (par exemple « Soleil & Lune #12 · 8×8 · 0 indice »). Cette ligne n'est envoyée nulle part par l'Application : c'est à vous de choisir l'application et le destinataire, et le traitement qui suit relève de l'application que vous choisissez.
+
+## Vidéos de nos autres jeux
+
+Lorsque l'application télécharge une vidéo promotionnelle de nos autres jeux (en Wi-Fi seulement), le serveur de notre site voit l'adresse IP du téléphone, comme pour toute requête web. L'application n'envoie aucun identifiant ni aucune donnée, et Inflexion AI ne reçoit rien.
 
 ## Vos droits
 

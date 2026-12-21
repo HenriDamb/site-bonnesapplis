@@ -1,6 +1,6 @@
 ---
 title: Le Revers — Privacy Policy
-updated: Last updated: December 11, 2026
+updated: Last updated: December 21, 2026
 ---
 
 ## Your privacy, simply explained
@@ -62,6 +62,10 @@ After the purchase, the App no longer shows ads, nor asks for advertising consen
 ## Copying a code or a result
 
 The App can copy to your device's clipboard a game code (to replay a game) or the line summarising your result of the day, so that you can paste it where you wish. This copy stays on your device: the App sends it nowhere, and the choice to paste or share it elsewhere is yours.
+
+## Videos of our other games
+
+When the app downloads a promotional video of our other games (on Wi-Fi only), our website's server sees the phone's IP address, as in any web request. The app sends no identifier and no data, and Inflexion AI receives nothing.
 
 ## Your rights
 

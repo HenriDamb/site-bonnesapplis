@@ -1,6 +1,6 @@
 ---
 title: Les Patiences — Politique de confidentialité
-updated: Dernière mise à jour : 18 décembre 2026
+updated: Dernière mise à jour : 21 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -61,6 +61,10 @@ L'achat « Sans publicité » est traité par Apple ou Google ; aucune donnée n
 
 Après l'achat, l'Application n'affiche plus de publicité ni ne demande de consentement publicitaire pour l'afficher.
 
+
+## Vidéos de nos autres jeux
+
+Lorsque l'application télécharge une vidéo promotionnelle de nos autres jeux (en Wi-Fi seulement), le serveur de notre site voit l'adresse IP du téléphone, comme pour toute requête web. L'application n'envoie aucun identifiant ni aucune donnée, et Inflexion AI ne reçoit rien.
 
 ## Vos droits
 

@@ -1,6 +1,6 @@
 ---
 title: Les Dames — Politique de confidentialité
-updated: Dernière mise à jour : 6 décembre 2026
+updated: Dernière mise à jour : 21 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -49,6 +49,10 @@ Google traite ces données en tant que responsable de traitement indépendant. P
 ## Partage et liens
 
 Quand vous partagez le résultat du coup du jour, l'Application ouvre le menu de partage de votre appareil avec un texte d'une ligne (la date et si vous l'avez trouvé, jamais la solution) ; vous choisissez si et où l'envoyer. Les liens vers cette politique et vers les conditions d'utilisation s'ouvrent dans votre navigateur, selon ses propres règles de confidentialité.
+
+## Vidéos de nos autres jeux
+
+Lorsque l'application télécharge une vidéo promotionnelle de nos autres jeux (en Wi-Fi seulement), le serveur de notre site voit l'adresse IP du téléphone, comme pour toute requête web. L'application n'envoie aucun identifiant ni aucune donnée, et Inflexion AI ne reçoit rien.
 
 ## Vos droits
 

@@ -1,6 +1,6 @@
 ---
 title: Soleil & Lune — Privacy Policy
-updated: Last updated: December 11, 2026
+updated: Last updated: December 21, 2026
 ---
 
 ## Your privacy, simply explained
@@ -62,6 +62,10 @@ After the purchase, the App no longer shows ads, nor asks for advertising consen
 ## Sharing a result
 
 The App can open your device's share sheet with a line of text summarising your result (for example "Soleil & Lune #12 · 8×8 · 0 hints"). The App sends this line nowhere itself: you choose the app and the recipient, and what happens next is governed by the app you choose.
+
+## Videos of our other games
+
+When the app downloads a promotional video of our other games (on Wi-Fi only), our website's server sees the phone's IP address, as in any web request. The app sends no identifier and no data, and Inflexion AI receives nothing.
 
 ## Your rights
 

@@ -1,6 +1,6 @@
 ---
 title: Les Cordes — Privacy Policy
-updated: Last updated: December 17, 2026
+updated: Last updated: December 21, 2026
 ---
 
 ## Your privacy, simply explained
@@ -61,6 +61,10 @@ The « No ads » purchase is handled by Apple or Google; no data is sent to us.
 
 After the purchase, the App no longer shows ads, nor asks for advertising consent in order to show them.
 
+
+## Videos of our other games
+
+When the app downloads a promotional video of our other games (on Wi-Fi only), our website's server sees the phone's IP address, as in any web request. The app sends no identifier and no data, and Inflexion AI receives nothing.
 
 ## Your rights
 

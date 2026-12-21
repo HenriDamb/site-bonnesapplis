@@ -1,6 +1,6 @@
 ---
 title: Les Fils — Politique de confidentialité
-updated: Dernière mise à jour : 9 décembre 2026
+updated: Dernière mise à jour : 21 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -61,6 +61,10 @@ Après l'achat, l'Application n'affiche plus de publicité ni ne demande de cons
 ## Partage et liens
 
 Quand vous copiez le résultat du puzzle du jour, l'Application place un texte d'une ligne dans le presse-papiers de votre appareil (la date, le niveau, votre résultat et une rangée de carrés de couleur, jamais votre tracé) ; vous choisissez où le coller, et rien ne quitte l'Application de lui-même. Les liens vers cette politique et vers les conditions d'utilisation s'ouvrent dans votre navigateur, selon ses propres règles de confidentialité.
+
+## Vidéos de nos autres jeux
+
+Lorsque l'application télécharge une vidéo promotionnelle de nos autres jeux (en Wi-Fi seulement), le serveur de notre site voit l'adresse IP du téléphone, comme pour toute requête web. L'application n'envoie aucun identifiant ni aucune donnée, et Inflexion AI ne reçoit rien.
 
 ## Vos droits
 

@@ -1,6 +1,6 @@
 ---
 title: Le Revers — Politique de confidentialité
-updated: Dernière mise à jour : 11 décembre 2026
+updated: Dernière mise à jour : 21 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -62,6 +62,10 @@ Après l'achat, l'Application n'affiche plus de publicité ni ne demande de cons
 ## Copie d'un code ou d'un résultat
 
 L'Application peut copier dans le presse-papiers de votre appareil un code de partie (pour rejouer une partie) ou la ligne qui résume votre résultat du jour, afin que vous puissiez la coller où vous le souhaitez. Cette copie reste sur votre appareil : l'Application ne l'envoie nulle part, et c'est à vous de décider de la coller ou de la partager ailleurs.
+
+## Vidéos de nos autres jeux
+
+Lorsque l'application télécharge une vidéo promotionnelle de nos autres jeux (en Wi-Fi seulement), le serveur de notre site voit l'adresse IP du téléphone, comme pour toute requête web. L'application n'envoie aucun identifiant ni aucune donnée, et Inflexion AI ne reçoit rien.
 
 ## Vos droits
 

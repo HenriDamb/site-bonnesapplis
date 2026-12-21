@@ -1,6 +1,6 @@
 ---
 title: L'Awalé — Politique de confidentialité
-updated: Dernière mise à jour : 5 décembre 2026
+updated: Dernière mise à jour : 21 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -49,6 +49,10 @@ Google traite ces données en tant que responsable de traitement indépendant. P
 ## Partage et liens
 
 L'Application n'a aucune fonction de partage ni aucune fonction sociale. Les liens vers cette politique et vers les conditions d'utilisation s'ouvrent dans votre navigateur, selon ses propres règles de confidentialité.
+
+## Vidéos de nos autres jeux
+
+Lorsque l'application télécharge une vidéo promotionnelle de nos autres jeux (en Wi-Fi seulement), le serveur de notre site voit l'adresse IP du téléphone, comme pour toute requête web. L'application n'envoie aucun identifiant ni aucune donnée, et Inflexion AI ne reçoit rien.
 
 ## Vos droits
 

@@ -1,6 +1,6 @@
 ---
 title: Les Fils / Threadlink — Privacy Policy
-updated: Last updated: December 9, 2026
+updated: Last updated: December 21, 2026
 ---
 
 ## Your privacy, simply explained
@@ -61,6 +61,10 @@ After the purchase, the App no longer shows ads, nor asks for advertising consen
 ## Sharing and links
 
 When you copy the daily puzzle's result, the App puts a one-line text on your device's clipboard (the date, the level, your result and a row of coloured squares, never your drawn paths); you choose where to paste it, and nothing leaves the App by itself. The links to this policy and to the terms of use open in your browser, under its own privacy rules.
+
+## Videos of our other games
+
+When the app downloads a promotional video of our other games (on Wi-Fi only), our website's server sees the phone's IP address, as in any web request. The app sends no identifier and no data, and Inflexion AI receives nothing.
 
 ## Your rights
 
