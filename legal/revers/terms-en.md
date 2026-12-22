@@ -1,11 +1,11 @@
 ---
-title: Le Revers — Terms of Use
-updated: Last updated: December 11, 2026
+title: Retournement — Terms of Use
+updated: Last updated: December 22, 2026
 ---
 
 ## About These Terms
 
-These Terms of Use govern your use of Le Revers ("the App") on Android and iOS. The App is published by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France ("we", "us").
+These Terms of Use govern your use of Retournement ("the App") on Android and iOS. The App is published by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France ("we", "us").
 
 By downloading or using the App, you agree to these Terms. If you do not agree, please do not use the App.
 
@@ -25,7 +25,7 @@ You agree not to:
 
 ## Entertainment Only
 
-Le Revers is a board game played against the computer, for fun. The App involves no real money, no betting and no prizes of any kind.
+Retournement is a board game played against the computer, for fun. The App involves no real money, no betting and no prizes of any kind.
 
 ## Computer Opponent, Puzzles and Hints
 

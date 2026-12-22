@@ -1,6 +1,6 @@
 ---
-title: Le Revers — Privacy Policy
-updated: Last updated: December 21, 2026
+title: Retournement — Privacy Policy
+updated: Last updated: December 22, 2026
 ---
 
 ## Your privacy, simply explained
@@ -11,7 +11,7 @@ updated: Last updated: December 21, 2026
 
 ## Introduction
 
-Le Revers ("the App", "the Game"), is developed and operated by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France. This privacy policy explains how the App handles your information on Android and iOS.
+Retournement ("the App", "the Game"), is developed and operated by Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France. This privacy policy explains how the App handles your information on Android and iOS.
 
 In short: the game itself, computer opponent included, runs on your device, with no account and no server, and Inflexion AI collects nothing. The App is free; it is funded by interstitial ads provided by Google AdMob, which collects some data to show the ads, as described below. A one-time purchase removes these ads.
 
@@ -73,7 +73,7 @@ Under the GDPR, you have the right to access, correct and erase your personal da
 
 ## Children's privacy
 
-Le Revers is a board game against the computer for players aged 13 and over. This game is not directed at children under 13, and Inflexion AI does not knowingly collect any information from them. Ads are limited to content suitable for ages 13 and over.
+Retournement is a board game against the computer for players aged 13 and over. This game is not directed at children under 13, and Inflexion AI does not knowingly collect any information from them. Ads are limited to content suitable for ages 13 and over.
 
 ## Changes to this policy
 

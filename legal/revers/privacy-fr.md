@@ -1,6 +1,6 @@
 ---
-title: Le Revers — Politique de confidentialité
-updated: Dernière mise à jour : 21 décembre 2026
+title: Retournement — Politique de confidentialité
+updated: Dernière mise à jour : 22 décembre 2026
 ---
 
 ## Votre vie privée, simplement
@@ -11,7 +11,7 @@ updated: Dernière mise à jour : 21 décembre 2026
 
 ## Introduction
 
-Le Revers (« l'Application », « le Jeu ») est développé et exploité par Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France. Cette politique de confidentialité explique comment l'Application traite vos informations sur Android et iOS.
+Retournement (« l'Application », « le Jeu ») est développé et exploité par Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France. Cette politique de confidentialité explique comment l'Application traite vos informations sur Android et iOS.
 
 En bref : le jeu lui-même, adversaire ordinateur compris, fonctionne sur votre appareil, sans compte et sans serveur, et Inflexion AI ne collecte rien. L'application est gratuite ; elle est financée par des publicités interstitielles fournies par Google AdMob, qui collecte certaines données pour afficher les annonces, comme décrit ci-dessous. Un achat unique permet de retirer ces publicités.
 
@@ -73,7 +73,7 @@ Au titre du RGPD, vous avez le droit d'accéder à vos données personnelles, de
 
 ## Vie privée des enfants
 
-Le Revers est un jeu de plateau contre l'ordinateur pour les joueurs de 13 ans et plus. Ce jeu ne s'adresse pas aux enfants de moins de 13 ans, et Inflexion AI ne collecte sciemment aucune information auprès d'eux. Les annonces sont limitées aux contenus adaptés aux 13 ans et plus.
+Retournement est un jeu de plateau contre l'ordinateur pour les joueurs de 13 ans et plus. Ce jeu ne s'adresse pas aux enfants de moins de 13 ans, et Inflexion AI ne collecte sciemment aucune information auprès d'eux. Les annonces sont limitées aux contenus adaptés aux 13 ans et plus.
 
 ## Modifications de cette politique
 

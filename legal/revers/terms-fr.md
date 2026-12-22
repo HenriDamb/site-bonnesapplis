@@ -1,11 +1,11 @@
 ---
-title: Le Revers — Conditions d'utilisation
-updated: Dernière mise à jour : 11 décembre 2026
+title: Retournement — Conditions d'utilisation
+updated: Dernière mise à jour : 22 décembre 2026
 ---
 
 ## À propos de ces conditions
 
-Ces conditions d'utilisation régissent votre usage de l'application Le Revers (« l'Application ») sur Android et iOS. L'Application est publiée par Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France (« nous »).
+Ces conditions d'utilisation régissent votre usage de l'application Retournement (« l'Application ») sur Android et iOS. L'Application est publiée par Inflexion AI (SASU), 47 Rue Vivienne, 75002 Paris, France (« nous »).
 
 En téléchargeant ou en utilisant l'Application, vous acceptez ces conditions. Si vous ne les acceptez pas, veuillez ne pas utiliser l'Application.
 
@@ -25,7 +25,7 @@ Vous vous engagez à ne pas :
 
 ## Divertissement uniquement
 
-Le Revers est un jeu de plateau contre l'ordinateur auquel on joue pour s'amuser. L'Application ne comporte ni argent réel, ni pari, ni gain d'aucune sorte.
+Retournement est un jeu de plateau contre l'ordinateur auquel on joue pour s'amuser. L'Application ne comporte ni argent réel, ni pari, ni gain d'aucune sorte.
 
 ## L'adversaire ordinateur, les énigmes et les indices
 
