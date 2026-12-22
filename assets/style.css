@@ -92,19 +92,21 @@ main.home h2 { font-size: clamp(2rem, 4.5vw, 2.75rem); letter-spacing: -0.03em; 
 .hero h1 { font-size: clamp(2.25rem, 5.4vw, 4rem); line-height: 1.04; letter-spacing: -0.035em; margin: 0; }
 .hero .lead { margin: 1.375rem 0 0; max-width: 31.25rem; font-size: 1.1875rem; line-height: 1.55; color: var(--muted); }
 .hero-text > p:not(.eyebrow):not(.lead):not(.actions) { max-width: 31.25rem; color: var(--muted); margin: 1rem 0 0; }
-.hero-screens { flex: 1 1 28.75rem; min-width: 0; display: flex; justify-content: center; align-items: flex-end; }
+.hero-screens { flex: 1 1 28.75rem; min-width: 0; position: relative; aspect-ratio: 1.1; max-width: 33rem; margin: 0 auto; }
 .hero-screens .screen {
-  display: block; height: auto; width: 24%; position: relative; z-index: 1;
-  border: 5px solid var(--ink); border-bottom: 0; border-radius: 1.4rem 1.4rem 0 0; background: var(--ink);
+  display: block; height: auto; position: absolute; border: 5px solid var(--ink); border-radius: 1.5rem; background: var(--ink);
+  box-shadow: 0 12px 36px -10px rgba(17, 19, 24, 0.4);
 }
-.hero-screens .screen + .screen { margin-left: -1.375rem; }
-.hero-screens .screen.tablet { width: 38%; max-width: 15rem; border-width: 5px; border-radius: 1rem 1rem 0 0; margin-left: -1.375rem; z-index: 0; }
-.hero-screens .screen.main { width: 30%; z-index: 2; border-width: 6px; border-bottom: 0; border-radius: 1.75rem 1.75rem 0 0; box-shadow: 0 -10px 40px -10px rgba(17, 19, 24, 0.35); }
+/* A loose, staggered pile: the first screen is in front, the next ones sit behind it. */
+.hero-screens .screen:nth-child(1) { width: 34%; left: 38%; bottom: -14%; z-index: 4; }
+.hero-screens .screen:nth-child(2) { width: 28%; left: 15%; bottom: 26%; z-index: 3; }
+.hero-screens .screen:nth-child(3) { width: 44%; left: 56%; bottom: 20%; z-index: 2; border-radius: 1rem; }
+.hero-screens .screen:nth-child(4) { width: 24%; left: 0; bottom: -3%; z-index: 1; }
 @media (min-width: 48rem) {
   .hero-band { border-radius: 2rem; padding: 4rem 3.5rem 0; gap: 2.5rem; }
   .hero-text { padding-bottom: 4rem; }
-  .hero-screens .screen { width: min(23%, 9rem); border-width: 6px; border-radius: 1.625rem 1.625rem 0 0; }
-  .hero-screens .screen.main { width: min(30%, 12rem); border-width: 7px; border-radius: 2rem 2rem 0 0; }
+  .hero-screens .screen { border-width: 6px; border-radius: 1.75rem; }
+  .hero-screens .screen:nth-child(3) { border-radius: 1.1rem; }
 }
 
 .markers { list-style: none; margin: 0 auto; padding-top: 1.75rem; padding-bottom: 3.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem 2rem; font-size: 0.9375rem; color: var(--muted); }
