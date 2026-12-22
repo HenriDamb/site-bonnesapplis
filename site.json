@@ -14,7 +14,7 @@
   "colorScheme": "light",
   "verification": {"p:domain_verify": "162d18ff7255407d928977f4fbaee6d4"},
   "nav": [{"section": "jeux"}, {"section": "pratique"}, {"home": "philosophie", "label": {"fr": "Notre façon de faire", "en": "How we make them"}}, {"languages": "others", "short": true}],
-  "homeScreens": [{"app": "backgammon"}, {"app": "421", "main": true}, {"app": "yams"}, {"app": "petits-chevaux", "tablet": true}],
+  "homeScreens": [{"app": "backgammon"}, {"app": "421", "main": true}, {"app": "mosaique"}, {"app": "petits-chevaux", "tablet": true}],
   "publisher": {"name": "Inflexion-AI", "siren": "108 232 364", "url": "https://www.inflexion-ai.com/"},
   "sections": [
     {"id": "jeux", "slug": {"fr": "jeux", "en": "games"}, "title": {"fr": "Jeux", "en": "Games"}, "schemaCategory": "GameApplication", "homeApps": ["421", "yams", "backgammon", "petits-chevaux", "dames", "awale", "dominos", "quatre", "rami", "solitaire", "freecell", "mahjong", "sudoku", "demineur", "pixelmystere", "fioles", "serpent", "mosaique"]},
