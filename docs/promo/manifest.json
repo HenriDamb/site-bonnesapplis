@@ -133,7 +133,12 @@
    },
    "ios": "6844723015",
    "android": "com.inflexionai.jacquet",
-   "video": null
+   "video": {
+    "file": "le-jacquet.mp4",
+    "bytes": 238932,
+    "sha256": "905d127db22a294e468848a946b3a881166fcad3bb72b723914cb0aac7c6827a",
+    "seconds": 9.2
+   }
   },
   "petits-chevaux": {
    "name": "Les Petits Chevaux",
@@ -241,7 +246,12 @@
    },
    "ios": "6843008267",
    "android": "com.inflexionai.quatre",
-   "video": null
+   "video": {
+    "file": "quatre-en-ligne.mp4",
+    "bytes": 168934,
+    "sha256": "0fe993d444675c555a51988a7dcf72ed50a79399832a36c906d804cb3c2a806c",
+    "seconds": 9.3
+   }
   },
   "revers": {
    "name": {
@@ -254,7 +264,12 @@
    },
    "ios": null,
    "android": "com.inflexionai.revers",
-   "video": null
+   "video": {
+    "file": "retournement.mp4",
+    "bytes": 98887,
+    "sha256": "45ed86c34650f159603ddffb616b24f2673a74c7cf6f22d811df550d7a722bc1",
+    "seconds": 9.1
+   }
   },
   "moulin": {
    "name": {
@@ -267,7 +282,12 @@
    },
    "ios": null,
    "android": "com.inflexionai.moulin",
-   "video": null
+   "video": {
+    "file": "le-moulin.mp4",
+    "bytes": 158583,
+    "sha256": "0213fe21ebd99aec6738df7d847dbe301af6886aa68989d27c7a80c557384ba9",
+    "seconds": 9.1
+   }
   },
   "dominos": {
    "name": "Les Dominos",
@@ -287,7 +307,12 @@
    },
    "ios": "6840570477",
    "android": "com.inflexionai.dominos",
-   "video": null
+   "video": {
+    "file": "les-dominos.mp4",
+    "bytes": 280236,
+    "sha256": "878c197be79baaec5a9935f2b5b6e4dae5b59bd9722aa609f67ef7894597fa01",
+    "seconds": 9.4
+   }
   },
   "belote": {
    "name": "La Belote",
