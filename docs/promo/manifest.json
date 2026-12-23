@@ -579,7 +579,12 @@
    },
    "ios": null,
    "android": "com.inflexionai.alveoles",
-   "video": null
+   "video": {
+    "file": "les-alveoles.mp4",
+    "bytes": 117330,
+    "sha256": "e9aa4182cfaf8460b8e042d0b3cf4c35aaeea80f993281c4f81dc38ca1bebb7e",
+    "seconds": 9
+   }
   },
   "pigments": {
    "name": {
@@ -673,7 +678,12 @@
    },
    "ios": "6844979009",
    "android": "com.inflexionai.soleillune",
-   "video": null
+   "video": {
+    "file": "soleil-et-lune.mp4",
+    "bytes": 118706,
+    "sha256": "1d891c2f758a09bc37c67d6a593cfb58922f481616c25b6569ef9de05bfbd0ad",
+    "seconds": 9
+   }
   },
   "demineur": {
    "name": "Le Démineur",
@@ -718,7 +728,12 @@
    },
    "ios": "6844102624",
    "android": "com.inflexionai.pixelmystere",
-   "video": null
+   "video": {
+    "file": "pixel-mystere.mp4",
+    "bytes": 72977,
+    "sha256": "885e14a2f6af822d1bfbf79e59773140b8a5d9cc08b27c98b6f446ac27131f0e",
+    "seconds": 9
+   }
   },
   "sillon": {
    "name": {
@@ -769,7 +784,12 @@
    },
    "ios": "6844722709",
    "android": "com.inflexionai.fils",
-   "video": null
+   "video": {
+    "file": "les-fils.mp4",
+    "bytes": 71247,
+    "sha256": "ef523d98087f63ad1d4feb44d4517bc74c1e1b559032ba600124f83ac6aad59e",
+    "seconds": 7.9
+   }
   },
   "fleches": {
    "name": {
@@ -800,7 +820,12 @@
    },
    "ios": null,
    "android": "com.inflexionai.cordes",
-   "video": null
+   "video": {
+    "file": "les-cordes.mp4",
+    "bytes": 64929,
+    "sha256": "230cfd046fe76757bf5b7981ceef927cd8379c12ea4641a98e2b8a2a02e55d90",
+    "seconds": 8.2
+   }
   },
   "passage": {
    "name": {
@@ -813,7 +838,12 @@
    },
    "ios": "6844978197",
    "android": "com.inflexionai.passage",
-   "video": null
+   "video": {
+    "file": "le-passage.mp4",
+    "bytes": 50648,
+    "sha256": "b39763ce39d54a9986e577658f09e79820207e1f01db23824f7c38a7f15319aa",
+    "seconds": 9
+   }
   },
   "portes": {
    "name": {
