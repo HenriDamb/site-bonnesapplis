@@ -307,7 +307,12 @@
    },
    "ios": "6843938299",
    "android": "com.inflexionai.belote",
-   "video": null
+   "video": {
+    "file": "la-belote.mp4",
+    "bytes": 319516,
+    "sha256": "dd58c10df1977c1cca8d0ca028ff01ed1f2f06a705fed156339a4d7bdd9372b3",
+    "seconds": 9
+   }
   },
   "tarot": {
    "name": "Le Tarot",
@@ -327,7 +332,12 @@
    },
    "ios": "6843938804",
    "android": "com.inflexionai.tarot",
-   "video": null
+   "video": {
+    "file": "le-tarot.mp4",
+    "bytes": 488915,
+    "sha256": "b29a8f0765f16cba6c13848f90170de6d62f1dfcba9b78617e891bce8288f7ad",
+    "seconds": 9
+   }
   },
   "president": {
    "name": {
@@ -374,9 +384,9 @@
    "ios": "6843938430",
    "android": "com.inflexionai.rami",
    "video": {
-    "file": "le-rami.mp4",
-    "bytes": 181696,
-    "sha256": "430faa26466add3ea0b387cad30e64f1faa80fed415d43318e2d357833e21fc8",
+    "file": "le-rami-2.mp4",
+    "bytes": 223382,
+    "sha256": "7ee1c98ab1af63bff451522c7ddad532d4d93573b0e56cd8d01f8f2600215bf6",
     "seconds": 9
    }
   },
@@ -506,7 +516,12 @@
    },
    "ios": "6840634006",
    "android": "com.inflexionai.mosaique",
-   "video": null
+   "video": {
+    "file": "la-mosaique.mp4",
+    "bytes": 185435,
+    "sha256": "9760d874308f4519222c001630f61539d4457da9686710501f74834baa7d4c98",
+    "seconds": 9.1
+   }
   },
   "alveoles": {
    "name": {
