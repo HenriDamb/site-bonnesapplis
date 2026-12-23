@@ -83,7 +83,12 @@
    },
    "ios": null,
    "android": "com.inflexionai.dixmille",
-   "video": null
+   "video": {
+    "file": "le-10000.mp4",
+    "bytes": 250912,
+    "sha256": "305d0c932c6dd4de8e8b35500511d77fe3cba40f0887164cc9d39d65f478c6cc",
+    "seconds": 8.9
+   }
   },
   "backgammon": {
    "name": "Le Backgammon",
@@ -916,7 +921,12 @@
    },
    "ios": "6844722972",
    "android": "com.inflexionai.entretienmaison",
-   "video": null
+   "video": {
+    "file": "entretien-de-la-maison.mp4",
+    "bytes": 412890,
+    "sha256": "0806a72f4c53f85a65d2417a2a5a5b5f883da763d8ab9353853a4b42da81bcfc",
+    "seconds": 9.1
+   }
   }
  },
  "targets": {
