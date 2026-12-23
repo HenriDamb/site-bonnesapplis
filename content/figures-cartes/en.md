@@ -7,15 +7,14 @@ Card figures: David Bellot, LGPL 2.1, modified by Inflexion-AI.
 
 The jacks, queens and kings, and the jokers, of our card games come from the French court cards drawn by David Bellot, published on Wikimedia Commons under the GNU LGPL 2.1 (for example [Jack_of_hearts_fr.svg](https://commons.wikimedia.org/wiki/File:Jack_of_hearts_fr.svg)). The aces and the 2 to 10 are drawn by us.
 
-## What changed in version 5
+## What changed in version 6
 
-- New frame for the jacks, queens and kings.
-- Jokers added, red and black.
-- No border on the 2 to 10 cards.
+- New colours on the figures, the jokers, the indexes and the Ace to 10 cards: one blue, one yellow and a single red.
+- Version 5: new frame for the jacks, queens and kings; red and black jokers added; no border on the 2 to 10 cards.
 
 ## Our modifications
 
-- Character names and the original corner index (letter and suit) removed from the drawing; original colours, figures neither turned nor scaled.
+- Character names and the original corner index (letter and suit) removed from the drawing; colours replaced by three shades (blue #2695d3, yellow #f4c458, red #e9283f, version 6), figures neither turned nor scaled.
 - New frame for the figures (version 5): a single thin rectangular frame with square corners, drawn around each figure in place of the old inner frame.
 - Card set to a 2:3 ratio (161.78 × 242.67); the figure kept at its original size, moved 2.655 units to the left, rounded corners, white ground; the original card outline is not carried over.
 - Our index (letter then suit) added at the top left and, turned, at the bottom right, with no box or outline: Playfair Display (OFL licence) converted to outlines, same colours as on our ace to 10 cards (red #b52526, black #221e1c).

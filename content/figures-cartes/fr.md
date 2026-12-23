@@ -9,15 +9,14 @@ Figures de cartes : David Bellot, LGPL 2.1, modifiées par Inflexion-AI.
 
 Les valets, dames et rois, ainsi que les jokers, de nos jeux de cartes viennent des figures françaises dessinées par David Bellot, publiées sur Wikimedia Commons sous la licence GNU LGPL 2.1 (par exemple [Jack_of_hearts_fr.svg](https://commons.wikimedia.org/wiki/File:Jack_of_hearts_fr.svg)). Les as et les cartes de 2 à 10 sont dessinés par nous.
 
-## Ce qui change dans la version 5
+## Ce qui change dans la version 6
 
-- Nouveau cadre pour les valets, dames et rois.
-- Jokers ajoutés, rouge et noir.
-- Plus de bordure sur les cartes de 2 à 10.
+- Nouvelles couleurs sur les figures, les jokers, les index et les cartes de l'as au 10 : un bleu, un jaune et un seul rouge.
+- Version 5 : nouveau cadre pour les valets, dames et rois ; jokers rouge et noir ajoutés ; plus de bordure sur les cartes de 2 à 10.
 
 ## Nos modifications
 
-- Noms des personnages et index d'origine (lettre et symbole) retirés du dessin ; couleurs d'origine, figures ni tournées ni agrandies.
+- Noms des personnages et index d'origine (lettre et symbole) retirés du dessin ; couleurs remplacées par trois teintes (bleu #2695d3, jaune #f4c458, rouge #e9283f, version 6), figures ni tournées ni agrandies.
 - Nouveau cadre des figures (version 5) : un seul cadre rectangulaire, fin et à angles droits, tracé autour de chaque figure à la place de l'ancien cadre intérieur.
 - Format de la carte passé en 2:3 (161,78 × 242,67) ; la figure gardée à sa taille d'origine, déplacée de 2,655 unités vers la gauche, coins arrondis, fond blanc ; le contour de carte d'origine n'est pas repris.
 - Notre index (lettre puis symbole) ajouté en haut à gauche et, retourné, en bas à droite, sans boîte ni liseré : police Playfair Display (licence OFL) convertie en tracés, mêmes couleurs que sur nos cartes de l'as au 10 (rouge #b52526, noir #221e1c).
