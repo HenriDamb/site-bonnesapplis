@@ -375,7 +375,12 @@
    },
    "ios": "6844722454",
    "android": "com.inflexionai.president",
-   "video": null
+   "video": {
+    "file": "le-president.mp4",
+    "bytes": 275975,
+    "sha256": "00c6e8c01f3915641290dfda91aec795a5a14dfd4cf6ea3036bb21e92bd02f12",
+    "seconds": 9
+   }
   },
   "huitamericain": {
    "name": {
@@ -388,7 +393,12 @@
    },
    "ios": "6844979317",
    "android": "com.inflexionai.huitamericain",
-   "video": null
+   "video": {
+    "file": "le-8-americain.mp4",
+    "bytes": 336439,
+    "sha256": "72bbc2de160c70ef0cb2a10ffd6bb8245856efdb987b6e98fc711151ed9a21cd",
+    "seconds": 9
+   }
   },
   "rami": {
    "name": "Le Rami",
@@ -483,7 +493,12 @@
    },
    "ios": "6843938789",
    "android": "com.inflexionai.spider",
-   "video": null
+   "video": {
+    "file": "le-spider.mp4",
+    "bytes": 198572,
+    "sha256": "dee994c679aebf10f12d19ba2d9e687fcf3fcfa0ad716126f78883f4cd2c35f2",
+    "seconds": 9
+   }
   },
   "patiences": {
    "name": {
@@ -496,7 +511,12 @@
    },
    "ios": null,
    "android": "com.inflexionai.patiences",
-   "video": null
+   "video": {
+    "file": "les-patiences.mp4",
+    "bytes": 151502,
+    "sha256": "81fa0ca463b435217958ab9e3d8b73ba71e5a8b360729e250611f221efdb6b9e",
+    "seconds": 9
+   }
   },
   "mahjong": {
    "name": "Le Mahjong",
@@ -849,7 +869,12 @@
    },
    "ios": "6839653590",
    "android": "com.inflexionai.serpent",
-   "video": null
+   "video": {
+    "file": "le-serpent.mp4",
+    "bytes": 118692,
+    "sha256": "cd532e7aeb57ae42e9c04d0b3e0b15d672a87312f64d0d821be678c86ca3d1cf",
+    "seconds": 9
+   }
   },
   "briqueabrac": {
    "name": {
