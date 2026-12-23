@@ -1,0 +1,1337 @@
+{
+ "schema": 1,
+ "generated": "2026-12-23",
+ "videoBase": "https://bonnesapplis.fr/promo/",
+ "links": {
+  "ios": "https://apps.apple.com/app/apple-store/id{id}?pt=128559344&ct={campaign}&mt=8",
+  "android": "https://play.google.com/store/apps/details?id={package}&referrer=utm_source%3Dinflexion-ai%26utm_medium%3Dxpromo%26utm_campaign%3D{campaign}",
+  "campaign": "xp-{from}-{to}"
+ },
+ "languages": [
+  "fr",
+  "en",
+  "de",
+  "es",
+  "it",
+  "pt",
+  "ja",
+  "ko",
+  "zh-Hant",
+  "tr",
+  "pl",
+  "nl"
+ ],
+ "games": {
+  "421": {
+   "name": "Le 421",
+   "tagline": {
+    "fr": "Charge, décharge et nénette",
+    "en": "The bar classic, 1–4 opponents",
+    "de": "Charge, Décharge und Nénette",
+    "es": "Charge, Décharge y Nénette",
+    "it": "Charge, Décharge e Nénette",
+    "pt": "Charge, décharge e nénette",
+    "ja": "Charge・Décharge・Nénette",
+    "ko": "Charge, Décharge, Nénette",
+    "zh-Hant": "Charge、Décharge 與 Nénette",
+    "tr": "Charge, Décharge ve Nénette",
+    "pl": "Charge, Décharge i Nénette",
+    "nl": "Charge, décharge en nénette"
+   },
+   "ios": "6760190825",
+   "android": "com.inflexionai.dicegame421",
+   "video": {
+    "file": "le-421.mp4",
+    "bytes": 430461,
+    "sha256": "838067f936aa4b112e117fb36571fa212cf1f9df488e2ec30e2c5f6adedbfaad",
+    "seconds": 9
+   }
+  },
+  "yams": {
+   "name": "Le Yam's",
+   "tagline": {
+    "fr": "Défi du jour, bots, hors ligne",
+    "en": "Daily challenge, bots, offline",
+    "de": "Tagesduell, Bots, offline",
+    "es": "Reto del día, bots, offline",
+    "it": "Sfida del giorno, bot, offline",
+    "pt": "Desafio do dia, bots, offline",
+    "ja": "デイリーチャレンジ・CPU対戦・オフライン",
+    "ko": "오늘의 도전, 컴퓨터 대결, 오프라인",
+    "zh-Hant": "每日挑戰、對戰電腦、離線玩",
+    "tr": "Günün düellosu, çevrimdışı",
+    "pl": "Wyzwanie dnia, boty, offline",
+    "nl": "Dagduel, bots, offline"
+   },
+   "ios": "6837287772",
+   "android": "com.inflexionai.yams",
+   "video": {
+    "file": "le-yams.mp4",
+    "bytes": 260280,
+    "sha256": "e911f2c375f096a55899a3f748d14806e93e9170df626ce198f0dffcce3ce2c0",
+    "seconds": 9
+   }
+  },
+  "dixmille": {
+   "name": {
+    "fr": "Le 10 000 : jeu de dés",
+    "en": "10,000: Dice Game"
+   },
+   "tagline": {
+    "fr": "Vos règles, des dés honnêtes",
+    "en": "Your house rules, fair dice"
+   },
+   "ios": null,
+   "android": "com.inflexionai.dixmille",
+   "video": null
+  },
+  "backgammon": {
+   "name": "Le Backgammon",
+   "tagline": {
+    "fr": "Plateau en marqueterie",
+    "en": "French marquetry board",
+    "de": "Brett mit Holzintarsien",
+    "es": "Tablero de marquetería",
+    "it": "Tavola in intarsio francese",
+    "pt": "Tabuleiro de marchetaria",
+    "ja": "象嵌細工の盤とCPUで上達",
+    "ko": "상감 세공 보드에서 즐기는 백개먼",
+    "zh-Hant": "法式鑲嵌棋盤，電腦陪您進步",
+    "tr": "Kakma tahta, adil zar",
+    "pl": "Plansza z intarsją",
+    "nl": "Bord met inlegwerk"
+   },
+   "ios": "6838460820",
+   "android": "com.inflexionai.backgammon",
+   "video": {
+    "file": "le-backgammon.mp4",
+    "bytes": 249231,
+    "sha256": "12c25f13a1ec1987311903db8f252b1330dbbf582a4d72095fef3ed52ccb0aeb",
+    "seconds": 9
+   }
+  },
+  "jacquet": {
+   "name": "Le Jacquet",
+   "tagline": {
+    "fr": "Postillon, talon et mars",
+    "en": "Courier, talon and mars",
+    "de": "Kurier, Startstapel und Mars",
+    "es": "Mensajero, talón y mars",
+    "it": "Corriere, pila e mars",
+    "pt": "Mensageiro, pilha e mars",
+    "ja": "先導チェッカー、タロン、ギャモン勝ち",
+    "ko": "선봉 체커, 출발 더미, 마르스",
+    "zh-Hant": "先鋒、起點堆與Mars",
+    "tr": "Öncü, talon ve mars",
+    "pl": "Goniec, stos startowy i mars",
+    "nl": "Koerier, stapel en mars"
+   },
+   "ios": "6844723015",
+   "android": "com.inflexionai.jacquet",
+   "video": null
+  },
+  "petits-chevaux": {
+   "name": "Les Petits Chevaux",
+   "tagline": {
+    "fr": "Dés honnêtes, jeu en famille",
+    "en": "Honest dice, family board game",
+    "de": "Faire Würfel für die Familie",
+    "es": "Dados justos, juego en familia",
+    "it": "Dadi onesti, gioco in famiglia",
+    "pt": "Dados justos, jogo em família",
+    "ja": "公平なサイコロで家族と楽しむ",
+    "ko": "공정한 주사위, 가족 보드게임",
+    "zh-Hant": "公平骰子，全家同樂的棋盤遊戲",
+    "tr": "Adil zar, ailece eğlence",
+    "pl": "Uczciwa kostka, gra rodzinna",
+    "nl": "Eerlijk dobbelen met familie"
+   },
+   "ios": "6840068811",
+   "android": "com.inflexionai.petitschevaux",
+   "video": {
+    "file": "les-petits-chevaux.mp4",
+    "bytes": 170657,
+    "sha256": "c9b621ee03eb396f3c5c8eef9717c9e30a86fded128614fc2e06ff1b41dfc797",
+    "seconds": 9
+   }
+  },
+  "dames": {
+   "name": "Les Dames",
+   "tagline": {
+    "fr": "Le jeu de dames, 10×10 et 8×8",
+    "en": "10×10 and 8×8 draughts",
+    "de": "Echte Regeln, 10×10 und 8×8",
+    "es": "Damas 10×10 y 8×8 oficiales",
+    "it": "Dama internazionale e inglese",
+    "pt": "Damas 10×10 e 8×8 de verdade",
+    "ja": "国際ドラフツ10×10とチェッカー8×8",
+    "ko": "국제 체커 10×10, 영국식 8×8",
+    "zh-Hant": "國際跳棋 10×10 與英式跳棋 8×8",
+    "tr": "10×10 ve 8×8, gerçek kurallar",
+    "pl": "Prawdziwe zasady, 10×10 i 8×8",
+    "nl": "Echte regels, 10×10 en 8×8"
+   },
+   "ios": "6841117102",
+   "android": "com.inflexionai.dames",
+   "video": {
+    "file": "les-dames.mp4",
+    "bytes": 156631,
+    "sha256": "9d1759bc83f2c03300a832bc558d9bd1cea916c985e6dfba287b04b83b73ccf5",
+    "seconds": 9
+   }
+  },
+  "awale": {
+   "name": {
+    "fr": "L'Awalé",
+    "en": "Awalé",
+    "de": "L'Awalé",
+    "es": "L'Awalé",
+    "it": "L'Awalé",
+    "pt": "L'Awalé",
+    "ja": "L'Awalé",
+    "ko": "L'Awalé",
+    "zh-Hant": "L'Awalé",
+    "tr": "L'Awalé",
+    "pl": "L'Awalé",
+    "nl": "L'Awalé"
+   },
+   "tagline": {
+    "fr": "Les vraies règles, 5 niveaux",
+    "en": "Real rules, five levels",
+    "de": "Echte Regeln, 5 Stufen",
+    "es": "Reglas reales, 5 niveles",
+    "it": "Le vere regole, 5 livelli",
+    "pt": "As regras reais, 5 níveis",
+    "ja": "本物のルールで遊ぶ、5段階のCPU",
+    "ko": "진짜 규칙, 5단계 컴퓨터",
+    "zh-Hant": "真正規則，五種電腦等級",
+    "tr": "Gerçek kurallar, 5 seviye",
+    "pl": "Prawdziwe zasady, 5 poziomów",
+    "nl": "De echte regels, 5 niveaus"
+   },
+   "ios": "6841148838",
+   "android": "com.inflexionai.awale",
+   "video": {
+    "file": "l-awale.mp4",
+    "bytes": 197752,
+    "sha256": "bf70c196f2ab13a4414485faf2cbb3a9a101929cdd1c5f140dde1718044e776e",
+    "seconds": 9
+   }
+  },
+  "quatre": {
+   "name": "Quatre en ligne",
+   "tagline": {
+    "fr": "Une énigme par jour, 4 niveaux",
+    "en": "A daily puzzle, four levels",
+    "de": "Tägliches Rätsel, 4 Stufen",
+    "es": "Un enigma al día, 4 niveles",
+    "it": "Un enigma al giorno, 4 livelli",
+    "pt": "Um desafio por dia, 4 níveis",
+    "ja": "毎日のパズルと4段階のCPU対戦",
+    "ko": "하루 한 문제, 4단계 컴퓨터 대전",
+    "zh-Hant": "每日謎題，四種電腦難度",
+    "tr": "Günlük bulmaca, 4 seviye",
+    "pl": "Zagadka dnia, 4 poziomy",
+    "nl": "Elke dag een puzzel, 4 niveaus"
+   },
+   "ios": "6843008267",
+   "android": "com.inflexionai.quatre",
+   "video": null
+  },
+  "revers": {
+   "name": {
+    "fr": "Retournement : jeu de pions",
+    "en": "Turnover: Disc Strategy"
+   },
+   "tagline": {
+    "fr": "5 niveaux, une énigme par jour",
+    "en": "5 levels, a puzzle every day"
+   },
+   "ios": null,
+   "android": "com.inflexionai.revers",
+   "video": null
+  },
+  "moulin": {
+   "name": {
+    "fr": "Le Moulin : jeu de plateau",
+    "en": "Nine Men's Morris: The Mill"
+   },
+   "tagline": {
+    "fr": "Tutoriel, coach, défi du jour",
+    "en": "Tutorial, coach, daily puzzle"
+   },
+   "ios": null,
+   "android": "com.inflexionai.moulin",
+   "video": null
+  },
+  "dominos": {
+   "name": "Les Dominos",
+   "tagline": {
+    "fr": "Pioche, Bloqué et 5 partout",
+    "en": "Draw, Block and All Fives",
+    "de": "Ziehen, Block und Fünfer",
+    "es": "Robo, Bloqueo y Cincos",
+    "it": "Pesca, Blocco e Tutti 5",
+    "pt": "Monte, Tranca e Cincos",
+    "ja": "ドロー、ブロック、オールファイブ",
+    "ko": "뽑기, 블록, 올 파이브",
+    "zh-Hant": "摸牌、封局與湊五三種玩法",
+    "tr": "Çekmeli, Bloke ve Beşli",
+    "pl": "Dobieranie, Blokada, Piątki",
+    "nl": "Trekken, Blokkeren en Vijven"
+   },
+   "ios": "6840570477",
+   "android": "com.inflexionai.dominos",
+   "video": null
+  },
+  "belote": {
+   "name": "La Belote",
+   "tagline": {
+    "fr": "Belote, Coinche, 4 niveaux",
+    "en": "Belote, Coinche, 4 levels",
+    "de": "Belote, Coinche, 4 Stufen",
+    "es": "Belote y Coinche, 4 niveles",
+    "it": "Belote, Coinche, 4 livelli",
+    "pt": "Belote, Coinche, 4 níveis",
+    "ja": "Belote・Coinche、CPUは4段階",
+    "ko": "Belote, Coinche, 4단계 대전",
+    "zh-Hant": "Belote、Coinche，4 級電腦對手",
+    "tr": "Belote, Coinche, 4 seviye",
+    "pl": "Belote, Coinche, 4 poziomy",
+    "nl": "Belote, Coinche, 4 niveaus"
+   },
+   "ios": "6843938299",
+   "android": "com.inflexionai.belote",
+   "video": null
+  },
+  "tarot": {
+   "name": "Le Tarot",
+   "tagline": {
+    "fr": "Le tarot français, 4 niveaux",
+    "en": "French tarot, four levels",
+    "de": "Französisches Tarot, 4 Stufen",
+    "es": "El tarot francés, 4 niveles",
+    "it": "Il tarot francese, 4 livelli",
+    "pt": "3 ou 4 jogadores, 4 níveis",
+    "ja": "3人・4人対応、CPUは4段階",
+    "ko": "프랑스 타로, 4단계 컴퓨터 대전",
+    "zh-Hant": "3 或 4 人，4 級電腦對手",
+    "tr": "4 seviyeli kart oyunu",
+    "pl": "Tarot francuski, 4 poziomy",
+    "nl": "Frans tarot, 4 niveaus"
+   },
+   "ios": "6843938804",
+   "android": "com.inflexionai.tarot",
+   "video": null
+  },
+  "president": {
+   "name": {
+    "fr": "Le Président",
+    "en": "The President"
+   },
+   "tagline": {
+    "fr": "Rôles, échange, règles maison",
+    "en": "Roles, card swap, house rules"
+   },
+   "ios": "6844722454",
+   "android": "com.inflexionai.president",
+   "video": null
+  },
+  "huitamericain": {
+   "name": {
+    "fr": "Le 8 américain",
+    "en": "Crazy Eights: 52-Card Game"
+   },
+   "tagline": {
+    "fr": "Règles maison et donne du jour",
+    "en": "House rules and a daily deal"
+   },
+   "ios": "6844979317",
+   "android": "com.inflexionai.huitamericain",
+   "video": null
+  },
+  "rami": {
+   "name": "Le Rami",
+   "tagline": {
+    "fr": "Combinaisons, jokers, 2 à 4",
+    "en": "Melds, jokers, 2 to 4 players",
+    "de": "Reihen, Joker, 2 bis 4 Spieler",
+    "es": "Combinaciones, comodines, 2-4",
+    "it": "Combinazioni, jolly, 2-4",
+    "pt": "Combinações, coringas, 2 a 4",
+    "ja": "ジョーカー・2〜4人・CPU対戦",
+    "ko": "조커, 2~4명, 조합 카드",
+    "zh-Hant": "鬼牌、組合、2至4人對戰",
+    "tr": "Perler, joker, 2-4 oyuncu",
+    "pl": "Układy, joker, 2–4 graczy",
+    "nl": "Straten, sets, jokers, 2-4"
+   },
+   "ios": "6843938430",
+   "android": "com.inflexionai.rami",
+   "video": {
+    "file": "le-rami.mp4",
+    "bytes": 181696,
+    "sha256": "430faa26466add3ea0b387cad30e64f1faa80fed415d43318e2d357833e21fc8",
+    "seconds": 9
+   }
+  },
+  "solitaire": {
+   "name": "Le Solitaire",
+   "tagline": {
+    "fr": "Donnes gagnables, hors ligne",
+    "en": "Winnable deals, offline play",
+    "de": "Gewinnbare Blätter, offline",
+    "es": "Repartos ganables, offline",
+    "it": "Mani vincibili, anche offline",
+    "pt": "Jogos vencíveis, offline",
+    "ja": "勝てるディール、オフライン対応",
+    "ko": "이길 수 있는 판, 오프라인",
+    "zh-Hant": "每局都能獲勝，離線也能玩",
+    "tr": "Kazanılır dağıtım, çevrimdışı",
+    "pl": "Rozdania do wygrania, offline",
+    "nl": "Winbare deals, offline spelen"
+   },
+   "ios": "6839394436",
+   "android": "com.inflexionai.solitaire",
+   "video": {
+    "file": "le-solitaire.mp4",
+    "bytes": 134413,
+    "sha256": "fa662a05bb7e355ea1e90a9922f883166ce62d8ae2c570dde2a52d782556475f",
+    "seconds": 9
+   }
+  },
+  "freecell": {
+   "name": "Le FreeCell",
+   "tagline": {
+    "fr": "Toutes les donnes se gagnent",
+    "en": "Every deal can be won",
+    "de": "Jedes Blatt ist lösbar",
+    "es": "Todos los repartos se ganan",
+    "it": "Ogni mano si può vincere",
+    "pt": "Todo jogo tem solução",
+    "ja": "すべてのディールが勝てる",
+    "ko": "모든 판을 이길 수 있어요",
+    "zh-Hant": "每副牌局都能獲勝",
+    "tr": "Her dağıtım kazanılabilir",
+    "pl": "Każde rozdanie da się wygrać",
+    "nl": "Elke deal is te winnen"
+   },
+   "ios": "6843938965",
+   "android": "com.inflexionai.freecell",
+   "video": {
+    "file": "le-freecell.mp4",
+    "bytes": 157300,
+    "sha256": "5aaef10ad7da1bacfb34c6c7dccceadfcc5f87084b9ae362da77ae608feb0bd6",
+    "seconds": 9
+   }
+  },
+  "spider": {
+   "name": "Le Spider",
+   "tagline": {
+    "fr": "Donnes gagnables, 1-4 couleurs",
+    "en": "Winnable deals, 1 to 4 suits",
+    "de": "Lösbare Blätter, 1–4 Farben",
+    "es": "Repartos ganables, 1-4 palos",
+    "it": "Mani vincibili, 1-4 semi",
+    "pt": "Jogos vencíveis, 1 a 4 naipes",
+    "ja": "勝てるディール、1〜4スート",
+    "ko": "이길 수 있는 판, 무늬 1~4개",
+    "zh-Hant": "每局可獲勝，1至4種花色",
+    "tr": "Kazanılır dağıtım, 1-4 takım",
+    "pl": "Wygrywalne partie, 1–4 kolory",
+    "nl": "Winbare deals, 1-4 kleuren"
+   },
+   "ios": "6843938789",
+   "android": "com.inflexionai.spider",
+   "video": null
+  },
+  "patiences": {
+   "name": {
+    "fr": "Les Patiences : Pyramide, Golf",
+    "en": "Patience Pairs: Pyramid, Golf"
+   },
+   "tagline": {
+    "fr": "Trois Pics, cartes hors ligne",
+    "en": "TriPeaks card games, offline"
+   },
+   "ios": null,
+   "android": "com.inflexionai.patiences",
+   "video": null
+  },
+  "mahjong": {
+   "name": "Le Mahjong",
+   "tagline": {
+    "fr": "Solitaire en gros caractères",
+    "en": "Large print, always winnable",
+    "de": "Solitär in Großdruck",
+    "es": "Letra grande, siempre ganable",
+    "it": "Tessere a caratteri grandi",
+    "pt": "Paciência com letras grandes",
+    "ja": "大きい文字で遊ぶ麻雀パズル",
+    "ko": "큰 글씨로 즐기는 승리 가능한 판",
+    "zh-Hant": "大字牌面，每局都能過關",
+    "tr": "Büyük yazılı sakin solitaire",
+    "pl": "Pasjans z dużym drukiem",
+    "nl": "Patience met grote letters"
+   },
+   "ios": "6839496634",
+   "android": "com.inflexionai.mahjong",
+   "video": {
+    "file": "le-mahjong.mp4",
+    "bytes": 169012,
+    "sha256": "ef33f0ac1c28ae02591ca5887633ae8954a8ba66841a12180cb5333ad240d9c3",
+    "seconds": 9
+   }
+  },
+  "mosaique": {
+   "name": "La Mosaïque",
+   "tagline": {
+    "fr": "Puzzle de blocs et formes",
+    "en": "Block puzzle & shapes, offline",
+    "de": "Blockpuzzle und Formen",
+    "es": "Puzle de bloques y siluetas",
+    "it": "Puzzle di blocchi e forme",
+    "pt": "Puzzle de blocos e formas",
+    "ja": "ブロックパズルとかたち遊び",
+    "ko": "공정한 뽑기, 60개의 모양",
+    "zh-Hant": "方塊拼圖與造型挑戰",
+    "tr": "Blok bulmaca ve şekiller",
+    "pl": "Puzzle z klockami i kształtami",
+    "nl": "Blokpuzzel en vormen"
+   },
+   "ios": "6840634006",
+   "android": "com.inflexionai.mosaique",
+   "video": null
+  },
+  "alveoles": {
+   "name": {
+    "fr": "Les Alvéoles : tri de couleurs",
+    "en": "Hex Cells: Color Stack Puzzle"
+   },
+   "tagline": {
+    "fr": "Videz le plateau case par case",
+    "en": "Empty the board, cell by cell"
+   },
+   "ios": null,
+   "android": "com.inflexionai.alveoles",
+   "video": null
+  },
+  "pigments": {
+   "name": {
+    "fr": "Les Fioles",
+    "en": "Potion Shelf",
+    "de": "Potion Shelf",
+    "es": "Potion Shelf",
+    "it": "Potion Shelf",
+    "pt": "Potion Shelf",
+    "ja": "Potion Shelf",
+    "ko": "Potion Shelf",
+    "zh-Hant": "Potion Shelf",
+    "tr": "Potion Shelf",
+    "pl": "Potion Shelf",
+    "nl": "Potion Shelf"
+   },
+   "tagline": {
+    "fr": "Niveaux tous solubles",
+    "en": "Every level solvable",
+    "de": "Jedes Level ist lösbar",
+    "es": "Niveles siempre resolubles",
+    "it": "Livelli tutti risolvibili",
+    "pt": "Todo nível tem solução",
+    "ja": "全レベルに検証済みの解法",
+    "ko": "모든 레벨을 풀 수 있어요",
+    "zh-Hant": "每一關都保證有解",
+    "tr": "Her seviye çözülebilir",
+    "pl": "Każdy poziom do rozwiązania",
+    "nl": "Elk level oplosbaar"
+   },
+   "ios": "6844722486",
+   "android": "com.inflexionai.pigments",
+   "video": {
+    "file": "les-fioles.mp4",
+    "bytes": 120383,
+    "sha256": "254f08d88080f35b0a7241ea65c9823e7c68e3dbc33bbf771f20aef2438f9771",
+    "seconds": 9
+   }
+  },
+  "sudoku": {
+   "name": "Le Sudoku",
+   "tagline": {
+    "fr": "Des indices qui expliquent",
+    "en": "Hints that teach the logic",
+    "de": "Tipps, die die Logik erklären",
+    "es": "Pistas que explican la técnica",
+    "it": "Indizi che spiegano",
+    "pt": "Dicas que explicam a lógica",
+    "ja": "理由まで教えるヒント",
+    "ko": "이유를 알려 주는 힌트",
+    "zh-Hant": "無限提示，還會解說技巧",
+    "tr": "Açıklayan sınırsız ipuçları",
+    "pl": "Podpowiedzi, które tłumaczą",
+    "nl": "Tips die de logica uitleggen"
+   },
+   "ios": "6840146714",
+   "android": "com.inflexionai.sudoku",
+   "video": {
+    "file": "le-sudoku.mp4",
+    "bytes": 80292,
+    "sha256": "520ce3fe08b12022ee761b7ade2deb94933f188290f2509c5c4a8d043f5f2026",
+    "seconds": 9
+   }
+  },
+  "couronnes": {
+   "name": {
+    "fr": "Les Couronnes",
+    "en": "Crown Grid"
+   },
+   "tagline": {
+    "fr": "Logique pure, sans deviner",
+    "en": "One crown per row, no guessing"
+   },
+   "ios": "6844978661",
+   "android": "com.inflexionai.couronnes",
+   "video": {
+    "file": "les-couronnes.mp4",
+    "bytes": 109360,
+    "sha256": "7496a29689808bb155d8b1d4670425c563373a954cbd6f2ae2ea1e526460dbc4",
+    "seconds": 9
+   }
+  },
+  "soleillune": {
+   "name": {
+    "fr": "Soleil & Lune",
+    "en": "Day & Night"
+   },
+   "tagline": {
+    "fr": "Sudoku binaire, indices clairs",
+    "en": "Takuzu with hints that explain"
+   },
+   "ios": "6844979009",
+   "android": "com.inflexionai.soleillune",
+   "video": null
+  },
+  "demineur": {
+   "name": "Le Démineur",
+   "tagline": {
+    "fr": "Sans deviner, indices clairs",
+    "en": "No guessing, hints explained",
+    "de": "Ohne Raten, Tipp mit Grund",
+    "es": "Sin adivinar, pistas claras",
+    "it": "Senza azzardi, indizi chiari",
+    "pt": "Sem chute, dicas que explicam",
+    "ja": "運任せなし、理由つきヒント",
+    "ko": "추측 없이 풀고, 힌트로 배워요",
+    "zh-Hant": "免猜邏輯，提示會說明原因",
+    "tr": "Tahminsiz, açıklayan ipuçları",
+    "pl": "Bez zgadywania, z wyjaśnieniem",
+    "nl": "Nooit gokken, hints met uitleg"
+   },
+   "ios": "6842170422",
+   "android": "com.inflexionai.demineur",
+   "video": {
+    "file": "le-demineur.mp4",
+    "bytes": 108533,
+    "sha256": "982e88aaa948c4e3f2f2be134ee6c0e87d5a27bdf1ac24c00b21916000cf149b",
+    "seconds": 9
+   }
+  },
+  "pixelmystere": {
+   "name": "Pixel Mystère",
+   "tagline": {
+    "fr": "Révélez l'image case par case",
+    "en": "Uncover the hidden picture",
+    "de": "Bild Feld für Feld enthüllen",
+    "es": "Descubre la imagen oculta",
+    "it": "Scopri l’immagine nascosta",
+    "pt": "Revele a imagem aos poucos",
+    "ja": "1マスずつ、隠れた絵を見つけよう",
+    "ko": "칸을 채워 숨은 그림을 찾아요",
+    "zh-Hant": "逐格揭曉隱藏的圖案",
+    "tr": "Resmi hücre hücre ortaya çıkar",
+    "pl": "Odkryj ukryty rysunek",
+    "nl": "Onthul het plaatje per vakje"
+   },
+   "ios": "6844102624",
+   "android": "com.inflexionai.pixelmystere",
+   "video": null
+  },
+  "sillon": {
+   "name": {
+    "fr": "Le Sillon",
+    "en": "Furrow"
+   },
+   "tagline": {
+    "fr": "Un chemin par tous les nombres",
+    "en": "One path through every cell"
+   },
+   "ios": "6844978863",
+   "android": "com.inflexionai.sillon",
+   "video": {
+    "file": "le-sillon.mp4",
+    "bytes": 84101,
+    "sha256": "7d620df584eff957fb5ebff66ec25a6c8a4739784abe284cc18c2fdf088d08fe",
+    "seconds": 9
+   }
+  },
+  "fils": {
+   "name": {
+    "fr": "Les Fils",
+    "en": "Threadlink",
+    "de": "Threadlink",
+    "es": "Threadlink",
+    "it": "Threadlink",
+    "pt": "Threadlink",
+    "ja": "Threadlink",
+    "ko": "Threadlink",
+    "zh-Hant": "Threadlink",
+    "tr": "Threadlink",
+    "pl": "Threadlink",
+    "nl": "Threadlink"
+   },
+   "tagline": {
+    "fr": "Reliez les points sans impasse",
+    "en": "Join the dots, no dead ends",
+    "de": "Verbinde Punkte ohne Sackgasse",
+    "es": "Une los puntos sin callejones",
+    "it": "Collega i punti senza vicoli",
+    "pt": "Ligue os pontos sem impasse",
+    "ja": "点をつなぐ、解はひとつだけ",
+    "ko": "막다른 칸 없이 점을 잇는 퍼즐",
+    "zh-Hant": "連起每一對點，不留死路",
+    "tr": "Noktaları çıkmazsız birleştir",
+    "pl": "Połącz punkty bez zaułków",
+    "nl": "Verbind stippen zonder kruisen"
+   },
+   "ios": "6844722709",
+   "android": "com.inflexionai.fils",
+   "video": null
+  },
+  "fleches": {
+   "name": {
+    "fr": "Sens unique : flèches et cubes",
+    "en": "Sens Unique: Arrows & Cubes"
+   },
+   "tagline": {
+    "fr": "Casse-tête sans vies à perdre",
+    "en": "Puzzle with no lives to lose"
+   },
+   "ios": "6846160978",
+   "android": "com.inflexionai.fleches",
+   "video": {
+    "file": "sens-unique.mp4",
+    "bytes": 76952,
+    "sha256": "f2801e64cce1dd192b08e381b730ca4718656faac8308a545f04ea92b3381d80",
+    "seconds": 9
+   }
+  },
+  "cordes": {
+   "name": {
+    "fr": "Les Cordes : puzzle de nœuds",
+    "en": "Taut Ropes: Knot Puzzle"
+   },
+   "tagline": {
+    "fr": "Sans minuteur, hors ligne",
+    "en": "No timer, offline logic"
+   },
+   "ios": null,
+   "android": "com.inflexionai.cordes",
+   "video": null
+  },
+  "passage": {
+   "name": {
+    "fr": "Le Passage",
+    "en": "Slide Out"
+   },
+   "tagline": {
+    "fr": "Blocs coulissants sans impasse",
+    "en": "Sliding blocks, proven minimum"
+   },
+   "ios": "6844978197",
+   "android": "com.inflexionai.passage",
+   "video": null
+  },
+  "portes": {
+   "name": {
+    "fr": "Les Portes : blocs de couleur",
+    "en": "Color Gates: Block Slide"
+   },
+   "tagline": {
+    "fr": "Casse-tête sans chrono",
+    "en": "No-timer puzzle"
+   },
+   "ios": null,
+   "android": "com.inflexionai.portes",
+   "video": null
+  },
+  "cube": {
+   "name": "Cubique",
+   "tagline": {
+    "fr": "Démontez, dans le bon ordre",
+    "en": "Take apart, in the right order"
+   },
+   "ios": null,
+   "android": "com.inflexionai.cube",
+   "video": null
+  },
+  "lettrines": {
+   "name": {
+    "fr": "Les Lettrines",
+    "en": "Type Hunt"
+   },
+   "tagline": {
+    "fr": "Grandes lettres, sans chrono",
+    "en": "Big letters, a grid every day"
+   },
+   "ios": "6844979551",
+   "android": "com.inflexionai.lettrines",
+   "video": null
+  },
+  "serpent": {
+   "name": "Le Serpent",
+   "tagline": {
+    "fr": "Snake plein écran, sans bord",
+    "en": "Full-screen snake, no edges",
+    "de": "Snake im Vollbild, ohne Rand",
+    "es": "Snake sin bordes en pantalla",
+    "it": "Snake senza bordi, full screen",
+    "pt": "Snake em tela cheia, sem borda",
+    "ja": "端のない全画面スネーク",
+    "ko": "전체 화면, 테두리 없는 정원",
+    "zh-Hant": "全螢幕無邊界，對戰電腦",
+    "tr": "Kenarsız tam ekran yılan",
+    "pl": "Snake bez krawędzi, cały ekran",
+    "nl": "Snake op heel het scherm"
+   },
+   "ios": "6839653590",
+   "android": "com.inflexionai.serpent",
+   "video": null
+  },
+  "briqueabrac": {
+   "name": {
+    "fr": "Brique à Brac",
+    "en": "Brick-a-Brac: Paddle & Ball"
+   },
+   "tagline": {
+    "fr": "Raquette, balle et 150 niveaux",
+    "en": "Paddle, ball and 150 levels"
+   },
+   "ios": "6844979624",
+   "android": "com.inflexionai.briqueabrac",
+   "video": null
+  },
+  "garanties": {
+   "name": {
+    "fr": "Track Garantie",
+    "en": "Track Warranty",
+    "de": "Track Garantie",
+    "es": "Track Garantía",
+    "it": "Track Garanzia",
+    "pt": "Track Garantia",
+    "ja": "Track 保証",
+    "ko": "Track 보증",
+    "zh-Hant": "Track 保固",
+    "tr": "Track Garanti",
+    "pl": "Track Gwarancja",
+    "nl": "Track Garantie"
+   },
+   "tagline": {
+    "fr": "Tickets de caisse et rappels",
+    "en": "Receipts and reminders",
+    "de": "Kassenbons und Erinnerungen",
+    "es": "Tickets de compra y avisos",
+    "it": "Scontrini e promemoria",
+    "pt": "Recibos e lembretes",
+    "ja": "レシートの保管と期限リマインダー",
+    "ko": "영수증 보관과 알림",
+    "zh-Hant": "收據保存與到期提醒",
+    "tr": "Fişler ve hatırlatmalar",
+    "pl": "Paragony i przypomnienia",
+    "nl": "Kassabonnen en herinneringen"
+   },
+   "ios": "6844259125",
+   "android": "com.inflexionai.garanties",
+   "video": null
+  },
+  "carnetvoiture": {
+   "name": {
+    "fr": "Carnet de la voiture",
+    "en": "Car Logbook: Fuel & Costs",
+    "de": "Fahrzeug-Logbuch",
+    "es": "Diario del coche",
+    "it": "Diario dell’auto",
+    "pt": "Diário do Carro",
+    "ja": "クルマ手帳",
+    "ko": "차량 기록장",
+    "zh-Hant": "愛車日誌",
+    "tr": "Araç Defteri",
+    "pl": "Dziennik Auta",
+    "nl": "Autologboek"
+   },
+   "tagline": {
+    "fr": "Pleins, frais et entretien",
+    "en": "Fill-ups, costs, servicing",
+    "de": "Tanken, Kosten, Wartung",
+    "es": "Repostajes, gastos y taller",
+    "it": "Pieni, spese e tagliandi",
+    "pt": "Abastecimento, gastos, revisão",
+    "ja": "給油・費用・整備をかんたん記録",
+    "ko": "주유, 비용, 정비를 한곳에",
+    "zh-Hant": "加油、支出與保養紀錄",
+    "tr": "Yakıt, gider ve bakım kaydı",
+    "pl": "Tankowania, koszty i serwis",
+    "nl": "Tanken, kosten en onderhoud"
+   },
+   "ios": "6844722771",
+   "android": "com.inflexionai.carnetvoiture",
+   "video": null
+  },
+  "entretienmaison": {
+   "name": {
+    "fr": "Entretien de la maison",
+    "en": "Home Notebook",
+    "de": "Wartung rund ums Haus",
+    "es": "Mantenimiento del hogar",
+    "it": "Manutenzione della casa",
+    "pt": "Manutenção da casa",
+    "ja": "住まいのメンテナンス",
+    "ko": "우리 집 관리",
+    "zh-Hant": "居家維護保養",
+    "tr": "Ev Bakım Takibi",
+    "pl": "Konserwacja domu",
+    "nl": "Huisonderhoud"
+   },
+   "tagline": {
+    "fr": "Rappels, papiers, historique",
+    "en": "Reminders, papers, history",
+    "de": "Erinnerungen, Belege, Verlauf",
+    "es": "Avisos, facturas e historial",
+    "it": "Scadenze, documenti, storico",
+    "pt": "Lembretes, notas, histórico",
+    "ja": "リマインダー・書類・履歴",
+    "ko": "알림, 서류, 기록",
+    "zh-Hant": "提醒、單據、紀錄",
+    "tr": "Hatırlatıcı, belge, geçmiş",
+    "pl": "Terminy, dokumenty, historia",
+    "nl": "Herinneringen en papieren"
+   },
+   "ios": "6844722972",
+   "android": "com.inflexionai.entretienmaison",
+   "video": null
+  }
+ },
+ "targets": {
+  "421": [
+   "dixmille",
+   "desmenteurs",
+   "yams",
+   "manille",
+   "jacquet"
+  ],
+  "yams": [
+   "dixmille",
+   "421",
+   "pokerdas",
+   "rami",
+   "backgammon"
+  ],
+  "dixmille": [
+   "421",
+   "yams",
+   "pokerdas",
+   "manille",
+   "dames"
+  ],
+  "desmenteurs": [
+   "421",
+   "dixmille",
+   "pokerdas",
+   "petits-chevaux",
+   "damedepique"
+  ],
+  "pokerdas": [
+   "dixmille",
+   "desmenteurs",
+   "yams",
+   "serpent",
+   "awale"
+  ],
+  "backgammon": [
+   "jacquet",
+   "petits-chevaux",
+   "moulin",
+   "bridge",
+   "desmenteurs"
+  ],
+  "jacquet": [
+   "backgammon",
+   "dames",
+   "moulin",
+   "421",
+   "rami"
+  ],
+  "petits-chevaux": [
+   "backgammon",
+   "jacquet",
+   "quatre",
+   "pouilleux",
+   "serpent"
+  ],
+  "dames": [
+   "moulin",
+   "awale",
+   "revers",
+   "barbu",
+   "yams"
+  ],
+  "awale": [
+   "revers",
+   "quatre",
+   "dames",
+   "bridge",
+   "serpent"
+  ],
+  "quatre": [
+   "awale",
+   "revers",
+   "dames",
+   "huitamericain",
+   "desmenteurs"
+  ],
+  "revers": [
+   "awale",
+   "quatre",
+   "moulin",
+   "damedepique",
+   "pokerdas"
+  ],
+  "moulin": [
+   "dames",
+   "awale",
+   "revers",
+   "belote",
+   "421"
+  ],
+  "dominos": [
+   "petits-chevaux",
+   "quatre",
+   "jacquet",
+   "nainjaune",
+   "mahjong"
+  ],
+  "belote": [
+   "tarot",
+   "barbu",
+   "manille",
+   "dominos",
+   "patiences"
+  ],
+  "tarot": [
+   "belote",
+   "barbu",
+   "manille",
+   "dominos",
+   "solitaire"
+  ],
+  "manille": [
+   "tarot",
+   "belote",
+   "barbu",
+   "dominos",
+   "spider"
+  ],
+  "barbu": [
+   "tarot",
+   "belote",
+   "damedepique",
+   "yams",
+   "backgammon"
+  ],
+  "damedepique": [
+   "bridge",
+   "tarot",
+   "manille",
+   "patiences",
+   "petits-chevaux"
+  ],
+  "bridge": [
+   "damedepique",
+   "crapette",
+   "president",
+   "backgammon",
+   "serpent"
+  ],
+  "president": [
+   "huitamericain",
+   "pouilleux",
+   "nainjaune",
+   "dominos",
+   "solitaire"
+  ],
+  "huitamericain": [
+   "president",
+   "pouilleux",
+   "nainjaune",
+   "petits-chevaux",
+   "spider"
+  ],
+  "pouilleux": [
+   "nainjaune",
+   "huitamericain",
+   "president",
+   "dixmille",
+   "moulin"
+  ],
+  "rami": [
+   "crapette",
+   "barbu",
+   "pouilleux",
+   "jacquet",
+   "desmenteurs"
+  ],
+  "nainjaune": [
+   "pouilleux",
+   "huitamericain",
+   "president",
+   "quatre",
+   "freecell"
+  ],
+  "crapette": [
+   "rami",
+   "belote",
+   "tarot",
+   "patiences",
+   "pokerdas"
+  ],
+  "solitaire": [
+   "patiences",
+   "spider",
+   "freecell",
+   "crapette",
+   "cube"
+  ],
+  "freecell": [
+   "solitaire",
+   "patiences",
+   "spider",
+   "demineur",
+   "huitamericain"
+  ],
+  "spider": [
+   "solitaire",
+   "patiences",
+   "freecell",
+   "crapette",
+   "fleches"
+  ],
+  "patiences": [
+   "solitaire",
+   "spider",
+   "freecell",
+   "passage",
+   "rami"
+  ],
+  "mahjong": [
+   "alveoles",
+   "mosaique",
+   "pigments",
+   "portes",
+   "dominos"
+  ],
+  "mosaique": [
+   "alveoles",
+   "mahjong",
+   "pigments",
+   "cordes",
+   "lettrines"
+  ],
+  "alveoles": [
+   "mosaique",
+   "pigments",
+   "mahjong",
+   "perles",
+   "soleillune"
+  ],
+  "pigments": [
+   "alveoles",
+   "mahjong",
+   "mosaique",
+   "perles",
+   "fils"
+  ],
+  "sudoku": [
+   "sillon",
+   "couronnes",
+   "demineur",
+   "familles",
+   "alveoles"
+  ],
+  "couronnes": [
+   "soleillune",
+   "sudoku",
+   "sillon",
+   "lettrines",
+   "mahjong"
+  ],
+  "soleillune": [
+   "couronnes",
+   "sudoku",
+   "cube",
+   "familles",
+   "mosaique"
+  ],
+  "demineur": [
+   "sudoku",
+   "sillon",
+   "fleches",
+   "briqueabrac",
+   "pigments"
+  ],
+  "pixelmystere": [
+   "demineur",
+   "fleches",
+   "soleillune",
+   "lettrines",
+   "alveoles"
+  ],
+  "sillon": [
+   "sudoku",
+   "couronnes",
+   "demineur",
+   "freecell",
+   "briqueabrac"
+  ],
+  "fils": [
+   "cordes",
+   "fleches",
+   "pixelmystere",
+   "perles",
+   "pigments"
+  ],
+  "fleches": [
+   "sillon",
+   "soleillune",
+   "fils",
+   "passage",
+   "solitaire"
+  ],
+  "cordes": [
+   "fils",
+   "portes",
+   "cube",
+   "passage",
+   "mosaique"
+  ],
+  "passage": [
+   "portes",
+   "cube",
+   "cordes",
+   "pixelmystere",
+   "spider"
+  ],
+  "portes": [
+   "passage",
+   "cordes",
+   "cube",
+   "pixelmystere",
+   "mahjong"
+  ],
+  "cube": [
+   "couronnes",
+   "passage",
+   "soleillune",
+   "sudoku",
+   "portes"
+  ],
+  "lettrines": [
+   "familles",
+   "perles",
+   "briqueabrac",
+   "fils",
+   "alveoles"
+  ],
+  "familles": [
+   "lettrines",
+   "briqueabrac",
+   "perles",
+   "couronnes",
+   "freecell"
+  ],
+  "perles": [
+   "lettrines",
+   "familles",
+   "briqueabrac",
+   "pigments",
+   "pixelmystere"
+  ],
+  "serpent": [
+   "briqueabrac",
+   "familles",
+   "lettrines",
+   "bridge",
+   "revers"
+  ],
+  "briqueabrac": [
+   "serpent",
+   "perles",
+   "familles",
+   "mosaique",
+   "cordes"
+  ],
+  "garanties": [
+   "carnetvoiture",
+   "entretienmaison",
+   "caseparcase",
+   "copienette",
+   "premierbudget"
+  ],
+  "carnetvoiture": [
+   "entretienmaison",
+   "garanties",
+   "premierbudget",
+   "pilepoil",
+   "pretaenvoyer"
+  ],
+  "entretienmaison": [
+   "carnetvoiture",
+   "garanties",
+   "premierbudget",
+   "caseparcase",
+   "copienette"
+  ],
+  "premierbudget": [
+   "carnetvoiture",
+   "entretienmaison",
+   "garanties",
+   "pilepoil",
+   "pretaenvoyer"
+  ],
+  "copienette": [
+   "caseparcase",
+   "pretaenvoyer",
+   "garanties",
+   "pilepoil",
+   "carnetvoiture"
+  ],
+  "pretaenvoyer": [
+   "pilepoil",
+   "copienette",
+   "caseparcase",
+   "entretienmaison",
+   "premierbudget"
+  ],
+  "pilepoil": [
+   "pretaenvoyer",
+   "caseparcase",
+   "copienette",
+   "carnetvoiture",
+   "entretienmaison"
+  ],
+  "caseparcase": [
+   "copienette",
+   "garanties",
+   "pilepoil",
+   "pretaenvoyer",
+   "premierbudget"
+  ]
+ }
+}
