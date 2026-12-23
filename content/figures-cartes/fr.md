@@ -13,6 +13,7 @@ Les valets, dames et rois, ainsi que les jokers, de nos jeux de cartes viennent 
 
 - Nouvelles couleurs sur les figures, les jokers, les index et les cartes de l'as au 10 : un bleu, un jaune et un seul rouge.
 - Nouveau joker noir : costume gris foncé, petit cœur et petit carreau rouges, grelots bleus et jaunes ; grelots du joker rouge aussi en bleu et jaune.
+- Jokers redessinés au format et dans le cadre des figures.
 - Version 5 : nouveau cadre pour les valets, dames et rois ; jokers rouge et noir ajoutés ; plus de bordure sur les cartes de 2 à 10.
 
 ## Nos modifications
