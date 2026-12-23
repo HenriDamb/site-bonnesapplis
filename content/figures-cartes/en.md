@@ -12,6 +12,7 @@ The jacks, queens and kings, and the jokers, of our card games come from the Fre
 - New colours on the figures, the jokers, the indexes and the Ace to 10 cards: one blue, one yellow and a single red.
 - New black joker: dark grey clothes, small red heart and diamond, blue and yellow bells; the red joker's bells are blue and yellow too.
 - Jokers redrawn on the courts' format and frame.
+- Figures and jokers fitted to the card width: the same frame margin on all four sides.
 - Version 5: new frame for the jacks, queens and kings; red and black jokers added; no border on the 2 to 10 cards.
 
 ## Our modifications
