@@ -856,7 +856,12 @@
    },
    "ios": null,
    "android": "com.inflexionai.portes",
-   "video": null
+   "video": {
+    "file": "les-portes.mp4",
+    "bytes": 77261,
+    "sha256": "0e1fbc6d7162bc9a906877f0c9b48b35d0d2346bb3ca8b519e77a763509977a8",
+    "seconds": 9
+   }
   },
   "cube": {
    "name": "Cubique",
@@ -866,7 +871,12 @@
    },
    "ios": null,
    "android": "com.inflexionai.cube",
-   "video": null
+   "video": {
+    "file": "cubique.mp4",
+    "bytes": 82382,
+    "sha256": "b5be591e07c8819dd3670d1b147abd7db177a5e64efb0ab28194489635c26a73",
+    "seconds": 9
+   }
   },
   "lettrines": {
    "name": {
@@ -879,7 +889,12 @@
    },
    "ios": "6844979551",
    "android": "com.inflexionai.lettrines",
-   "video": null
+   "video": {
+    "file": "les-lettrines.mp4",
+    "bytes": 46019,
+    "sha256": "0ff5caada02e899bf361bc21db9a63c5c2e6d6ae24e30093b0287ed91a1b3a39",
+    "seconds": 8.1
+   }
   },
   "serpent": {
    "name": "Le Serpent",
@@ -917,7 +932,12 @@
    },
    "ios": "6844979624",
    "android": "com.inflexionai.briqueabrac",
-   "video": null
+   "video": {
+    "file": "brique-a-brac.mp4",
+    "bytes": 193446,
+    "sha256": "4b896a50e713c928aebd57382f3ef89fd40fd0b6a166376ad7fc9339557ed57e",
+    "seconds": 9
+   }
   },
   "garanties": {
    "name": {
@@ -950,7 +970,12 @@
    },
    "ios": "6844259125",
    "android": "com.inflexionai.garanties",
-   "video": null
+   "video": {
+    "file": "track-garantie.mp4",
+    "bytes": 400158,
+    "sha256": "cfb095df197c1edbb9d7d29b631498b7f010595a239cd0a78bb2989e8339a385",
+    "seconds": 8.7
+   }
   },
   "carnetvoiture": {
    "name": {
@@ -983,7 +1008,12 @@
    },
    "ios": "6844722771",
    "android": "com.inflexionai.carnetvoiture",
-   "video": null
+   "video": {
+    "file": "carnet-de-la-voiture.mp4",
+    "bytes": 403992,
+    "sha256": "37970997776b290685fa2ec8ce7281e98e6daf0f29d466a1f7b3a4a745fb46da",
+    "seconds": 8.5
+   }
   },
   "entretienmaison": {
    "name": {
