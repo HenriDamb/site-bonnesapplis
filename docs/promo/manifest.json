@@ -247,10 +247,10 @@
    "ios": "6843008267",
    "android": "com.inflexionai.quatre",
    "video": {
-    "file": "quatre-en-ligne.mp4",
-    "bytes": 168934,
-    "sha256": "0fe993d444675c555a51988a7dcf72ed50a79399832a36c906d804cb3c2a806c",
-    "seconds": 9.3
+    "file": "quatre-en-ligne-2.mp4",
+    "bytes": 147770,
+    "sha256": "105185609a611a3cb01f418635364669954dd8d8b2244273b20ea880dc37da20",
+    "seconds": 9
    }
   },
   "revers": {
@@ -857,9 +857,9 @@
    "ios": null,
    "android": "com.inflexionai.portes",
    "video": {
-    "file": "les-portes.mp4",
-    "bytes": 77261,
-    "sha256": "0e1fbc6d7162bc9a906877f0c9b48b35d0d2346bb3ca8b519e77a763509977a8",
+    "file": "les-portes-2.mp4",
+    "bytes": 156694,
+    "sha256": "cb0a246dc3397cbbc697aacbe26630fb3de1ee21158284d8391f6c07ab97780e",
     "seconds": 9
    }
   },
@@ -907,7 +907,12 @@
    },
    "ios": null,
    "android": "com.inflexionai.perles",
-   "video": null
+   "video": {
+    "file": "petites-perles.mp4",
+    "bytes": 557928,
+    "sha256": "b6f21e35b7efb0ed49961cd80bcb2091078764e09f2fced9b393f28430963e33",
+    "seconds": 9
+   }
   },
   "serpent": {
    "name": "Le Serpent",
@@ -928,9 +933,9 @@
    "ios": "6839653590",
    "android": "com.inflexionai.serpent",
    "video": {
-    "file": "le-serpent.mp4",
-    "bytes": 118692,
-    "sha256": "cd532e7aeb57ae42e9c04d0b3e0b15d672a87312f64d0d821be678c86ca3d1cf",
+    "file": "le-serpent-2.mp4",
+    "bytes": 563152,
+    "sha256": "a75a28618351a5ba1e88399d866fb8f65cfd8d1cabae9cb09a0d3fb72c9ba535",
     "seconds": 9
    }
   },
