@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "videoBase": "https://bonnesapplis.fr/promo/",
  "links": {
   "ios": "https://apps.apple.com/app/apple-store/id{id}?pt=128559344&ct={campaign}&mt=8",
@@ -895,6 +895,19 @@
     "sha256": "0ff5caada02e899bf361bc21db9a63c5c2e6d6ae24e30093b0287ed91a1b3a39",
     "seconds": 8.1
    }
+  },
+  "perles": {
+   "name": {
+    "fr": "Petites Perles : coloriage",
+    "en": "Little Beads: Colour by Number"
+   },
+   "tagline": {
+    "fr": "Colorie par numéros, en perles",
+    "en": "Colour fuse-bead pictures"
+   },
+   "ios": null,
+   "android": "com.inflexionai.perles",
+   "video": null
   },
   "serpent": {
    "name": "Le Serpent",
